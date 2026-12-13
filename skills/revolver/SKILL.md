@@ -18,8 +18,8 @@ disable-model-invocation: true
    evidence, route a material human-owned choice with evidence, alternatives, recommendation and consequences
    through active participants to the highest one, and name missing evidence. Only the highest active
    participant asks the user through a native picker, recommendation first, with meaningful alternatives,
-   consequences and free text. Suppress duplicate pending questions; if unavailable, route to a capable
-   parent or retain it pending. Continue independent work; do not advance dependent review while waiting.
+   consequences and free text. Suppress duplicate pending questions. If unavailable, route to a capable
+   parent or retain it pending. Continue independent work. Do not advance dependent review while waiting.
    Silence is not approval.
 4. After a rotation that fixed something, rebuild the stances against the current target and rotate
    again. Stop after a quiet rotation or three.

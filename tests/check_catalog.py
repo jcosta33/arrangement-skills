@@ -1,17 +1,25 @@
 #!/usr/bin/env python3
-"""Check catalog structure and isolated copies; does not simulate a skill runtime."""
+"""Check catalog structure and isolated copies. This does not run a skill harness."""
 from pathlib import Path
 import re
 import shutil
+import sys
 import tempfile
+from urllib.parse import unquote, urlsplit
 
+if sys.flags.optimize:
+    raise SystemExit('Run without Python optimization so checks execute')
 ROOT = Path(__file__).resolve().parents[1]
 coord = {'orchestrate', 'delegate', 'work'}
 other = {'bulletproof', 'dissect', 'settle', 'panel', 'revolver', 'drill', 'debloat', 'despaghettify'}
 expected = coord | other
 skills = ROOT / 'skills'
-assert {p.name for p in skills.iterdir() if p.is_dir()} == expected
+assert {p.name for p in skills.iterdir() if p.is_dir()} == expected, 'skill inventory'
 readme = (ROOT / 'README.md').read_text()
+for dest in re.findall(r'(?<!!)\[[^\]]+\]\(([^)]+)\)', readme):
+    url = urlsplit(dest)
+    if not url.scheme and not url.netloc and url.path:
+        assert (ROOT / unquote(url.path)).exists(), f'broken README link: {dest}'
 for name in sorted(expected):
     folder = skills / name
     payload = (folder / 'SKILL.md').read_text()
@@ -20,7 +28,8 @@ for name in sorted(expected):
     assert re.search(r'^description: .+', front, re.M), name
     assert ('disable-model-invocation: true' in front) == (name in other), name
     meta = (folder / 'agents/openai.yaml').read_text()
-    assert ('allow_implicit_invocation: true' in meta) == (name in coord), name
+    values = re.findall(r'^\s*allow_implicit_invocation:\s*(\S+)\s*$', meta, re.M)
+    assert values == (['true'] if name in coord else ['false']), f'{name}: policy value'
     assert f'skills/{name}/SKILL.md' in readme, name
     with tempfile.TemporaryDirectory() as tmp:
         target = Path(tmp) / name
@@ -29,9 +38,8 @@ for name in sorted(expected):
         assert (target / 'agents/openai.yaml').read_text() == meta
         if name in coord:
             assert 'Assignment brief' in payload and name in front
-            assert 'native picker' in payload and 'Silence' in payload or 'silence' in payload
+            assert 'native picker' in payload.lower() and 'silence' in payload.lower(), name
             assert 'one tier below' in payload
-        # No sibling skill may be a required dependency.
         assert not re.search(r'load (?:and follow )?(?:orchestrate|delegate|work|delivery-\w+)', payload, re.I)
 for path in [*skills.rglob('*.md'), *skills.rglob('*.yaml'), ROOT / 'README.md', ROOT / 'AGENTS.md', ROOT / 'docs/decisions/0001-workflow-catalog.md', ROOT / 'evals/coordination.md']:
     text = path.read_text()
