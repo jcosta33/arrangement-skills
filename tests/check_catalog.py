@@ -10,7 +10,8 @@ from urllib.parse import unquote, urlsplit
 if sys.flags.optimize:
     raise SystemExit('Run without Python optimization so checks execute')
 ROOT = Path(__file__).resolve().parents[1]
-coord = {'orchestrate', 'delegate', 'work'}
+receivers = {'orchestrate': ['delegate', 'work'], 'delegate': ['work'], 'work': []}
+coord = set(receivers)
 other = {'bulletproof', 'dissect', 'settle', 'panel', 'revolver', 'drill', 'debloat', 'despaghettify'}
 expected = coord | other
 skills = ROOT / 'skills'
@@ -40,7 +41,13 @@ for name in sorted(expected):
         assert (target / 'agents/openai.yaml').read_text() == meta
         assert (target / 'LICENSE').read_bytes() == license_bytes
         if name in coord:
-            assert 'Assignment brief' in payload and name in front
+            description = next(line for line in front.splitlines() if line.startswith('description:'))
+            assert 'Assignment brief' in description and re.search(rf'\b{name}\b', description), name
+            blocks = re.findall(r'^### Assignment brief\n\n((?:>[^\n]*\n)+)', payload, re.M)
+            assert len(blocks) == payload.splitlines().count('### Assignment brief'), name
+            actual = [re.findall(r'load and follow `([a-z-]+)`', block) for block in blocks]
+            assert sorted(actual) == [[target] for target in receivers[name]], (name, actual)
+            assert all('unavailable' in block and 'stop' in block.lower() for block in blocks), name
             assert 'native picker' in payload.lower() and 'silence' in payload.lower(), name
             assert 'one tier below' in payload
         assert not re.search(r'load (?:and follow )?(?:orchestrate|delegate|work|delivery-\w+)', payload, re.I)
