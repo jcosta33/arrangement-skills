@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Check catalog structure and isolated copies; does not simulate a skill runtime."""
+from pathlib import Path
+import re
+import shutil
+import tempfile
+
+ROOT = Path(__file__).resolve().parents[1]
+coord = {'orchestrate', 'delegate', 'work'}
+other = {'bulletproof', 'dissect', 'settle', 'panel', 'revolver', 'drill', 'debloat', 'despaghettify'}
+expected = coord | other
+skills = ROOT / 'skills'
+assert {p.name for p in skills.iterdir() if p.is_dir()} == expected
+readme = (ROOT / 'README.md').read_text()
+for name in sorted(expected):
+    folder = skills / name
+    payload = (folder / 'SKILL.md').read_text()
+    front = payload.split('---', 2)[1]
+    assert re.search(r'^name: ' + name + r'$', front, re.M), name
+    assert re.search(r'^description: .+', front, re.M), name
+    assert ('disable-model-invocation: true' in front) == (name in other), name
+    meta = (folder / 'agents/openai.yaml').read_text()
+    assert ('allow_implicit_invocation: true' in meta) == (name in coord), name
+    assert f'skills/{name}/SKILL.md' in readme, name
+    with tempfile.TemporaryDirectory() as tmp:
+        target = Path(tmp) / name
+        shutil.copytree(folder, target)
+        assert (target / 'SKILL.md').read_text() == payload
+        assert (target / 'agents/openai.yaml').read_text() == meta
+        if name in coord:
+            assert 'Assignment brief' in payload and name in front
+            assert 'native picker' in payload and 'Silence' in payload or 'silence' in payload
+            assert 'one tier below' in payload
+        # No sibling skill may be a required dependency.
+        assert not re.search(r'load (?:and follow )?(?:orchestrate|delegate|work|delivery-\w+)', payload, re.I)
+for path in [*skills.rglob('*.md'), *skills.rglob('*.yaml'), ROOT / 'README.md', ROOT / 'AGENTS.md', ROOT / 'docs/decisions/0001-workflow-catalog.md', ROOT / 'evals/coordination.md']:
+    text = path.read_text()
+    assert not re.search(r'delivery-(?:coder|worker|lead|manager)', text, re.I), path
+    assert not re.search(r'\b(?:gpt-[\w.\-]+|Astra|Sol|Terra|Luna|Fable)\b', text, re.I), path
+    assert '/Volumes/' not in text and '/Users/' not in text, path
+for group in ('Coordination', 'Reasoning', 'Review', 'Design and improvement'):
+    assert group in readme
+print('PASS: 11 skills, metadata, links, isolation copies and active-content constraints')
