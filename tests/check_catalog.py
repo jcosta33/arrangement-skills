@@ -16,6 +16,7 @@ expected = coord | other
 skills = ROOT / 'skills'
 assert {p.name for p in skills.iterdir() if p.is_dir()} == expected, 'skill inventory'
 readme = (ROOT / 'README.md').read_text()
+license_bytes = (ROOT / 'LICENSE').read_bytes()
 for dest in re.findall(r'(?<!!)\[[^\]]+\]\(([^)]+)\)', readme):
     url = urlsplit(dest)
     if not url.scheme and not url.netloc and url.path:
@@ -27,15 +28,17 @@ for name in sorted(expected):
     assert re.search(r'^name: ' + name + r'$', front, re.M), name
     assert re.search(r'^description: .+', front, re.M), name
     assert ('disable-model-invocation: true' in front) == (name in other), name
+    assert (folder / 'LICENSE').read_bytes() == license_bytes, f'{name}: license notice'
     meta = (folder / 'agents/openai.yaml').read_text()
-    values = re.findall(r'^\s*allow_implicit_invocation:\s*(\S+)\s*$', meta, re.M)
-    assert values == (['true'] if name in coord else ['false']), f'{name}: policy value'
+    value = 'true' if name in coord else 'false'
+    assert meta.strip() == f'policy:\n  allow_implicit_invocation: {value}', f'{name}: policy layout'
     assert f'skills/{name}/SKILL.md' in readme, name
     with tempfile.TemporaryDirectory() as tmp:
         target = Path(tmp) / name
         shutil.copytree(folder, target)
         assert (target / 'SKILL.md').read_text() == payload
         assert (target / 'agents/openai.yaml').read_text() == meta
+        assert (target / 'LICENSE').read_bytes() == license_bytes
         if name in coord:
             assert 'Assignment brief' in payload and name in front
             assert 'native picker' in payload.lower() and 'silence' in payload.lower(), name

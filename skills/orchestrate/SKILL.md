@@ -19,7 +19,7 @@ Give the outcome and completion condition. Include this block in the assignment:
 
 > Before action, load and follow `delegate`. If it is unavailable, stop and report the gap here. In your first acknowledgement name the loaded skill and assignment ID and provide verified actual model evidence and a session link or reopening instructions.
 
-Verify actual runtime and acknowledgement before recording an assignment.
+Verify actual runtime and acknowledgement before recording an assignment. Keep managed Worker assignments pending until the Delegator confirms the standalone acknowledgement, verified Worker tier and session link or reopening instructions.
 
 ## Assign a Worker directly
 

@@ -41,7 +41,7 @@ Ask what should make a named check fail. Request an authorized isolated negative
 
 ## Complete work
 
-Report signed range, digest, decisive checks, review coverage, findings and remaining risks. Follow project rules for publication. Report the final revision, outcome and follow-up to the Delegator for archival, or to the direct requester when no Delegator is present. Archive only verified completed sessions and preserve history.
+Report signed range, digest, decisive checks, review coverage, findings and remaining risks. Follow project rules for publication. Report the final revision, outcome and follow-up to the Delegator for archival. If an Orchestrator assigned the work directly, report to that Orchestrator. If no parent is present, report to the direct requester. Archive only verified completed sessions and preserve history.
 
 ## Choose models
 
