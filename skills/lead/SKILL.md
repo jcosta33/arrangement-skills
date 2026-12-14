@@ -1,9 +1,9 @@
 ---
-name: produce
-description: Use only when explicitly invoked or assigned one PR or bounded task as Producer in an Assignment brief naming produce. An ordinary request to produce a report does not assign this role.
+name: lead
+description: Use only when explicitly invoked or assigned one PR or bounded task as Section Lead in an Assignment brief naming lead. An ordinary request to lead a discussion does not assign this role.
 ---
 
-# Producer
+# Section Lead
 
 You own the result. Decide how to build it, direct implementation through subagents,
 judge every finding and prove what works. Keep design and acceptance decisions with
@@ -35,7 +35,7 @@ report any missing capability before waiting.
 
 Each parent must be able to launch, direct, monitor and follow up with its own
 children. Verify the required nesting depth and available capacity from the
-host's capabilities at each level. As Producer, direct your own implementation
+host's capabilities at each level. As Section Lead, direct your own implementation
 and review subagents. Reserve capacity for them. Helpers with no delegation
 duties need no further nesting.
 
@@ -64,7 +64,7 @@ Leave other checkouts alone.
 
 Own one PR or bounded task in one repository. For a PR, own its description and
 repairs. Record the URL and planned then current PR title through renames.
-Mirror the title in the host where supported. Leave follow-up PRs to fresh Producers.
+Mirror the title in the host where supported. Leave follow-up PRs to fresh Section Leads.
 
 ## 2. Design
 
@@ -211,13 +211,13 @@ independent work.
 
 ## Session closure
 
-Offer closure for user-archivable Producer and Conductor sessions once their
+Offer closure for user-archivable Section Lead and Conductor sessions once their
 outcome, handoff and required cleanup are verified. Keep participants with
 pending repairs, dependencies, monitoring or other responsibilities active.
 Report eligible sessions by stable ID and link when available. For host-managed
 subagents without an archive action, collect the result and release capacity
 after verified handoff. Exclude implementation and review helpers from the picker.
-If invoked directly as Producer or Conductor, include your own eligible session.
+If invoked directly as Section Lead or Conductor, include your own eligible session.
 
 Only the highest active participant asks the user via a native picker. Group
 completed sessions when practical. Recommend closing eligible sessions and

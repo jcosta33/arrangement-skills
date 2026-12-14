@@ -10,7 +10,7 @@ from urllib.parse import unquote, urlsplit
 if sys.flags.optimize:
     raise SystemExit('Run without Python optimization so checks execute')
 ROOT = Path(__file__).resolve().parents[1]
-receivers = {'orchestrate': ['conduct', 'produce'], 'conduct': ['produce'], 'produce': []}
+receivers = {'orchestrate': ['conduct', 'lead'], 'conduct': ['lead'], 'lead': []}
 coord = set(receivers)
 other = {'bulletproof', 'dissect', 'settle', 'panel', 'revolver', 'drill', 'debloat', 'despaghettify'}
 expected = coord | other
@@ -50,7 +50,7 @@ for name in sorted(expected):
             assert all('unavailable' in block and 'stop' in block.lower() for block in blocks), name
             assert 'native picker' in payload.lower() and 'silence' in payload.lower(), name
             assert 'one tier below' in payload
-            assert not re.search(r'\b(?:Delegators?|Workers?|Coders?|Performers?)\b|`(?:work|delegate|perform)`', payload), name
+            assert not re.search(r'\b(?:Delegators?|Workers?|Coders?|Performers?|Producers?)\b|`(?:work|delegate|perform|produce)`', payload), name
             assert all('two-way communication' in block and 'direct your own' in block
                        and 'chosen arrangement and scope' in block
                        for block in blocks), name
@@ -65,17 +65,18 @@ for name in sorted(expected):
             if name in {'conduct', 'orchestrate'}:
                 assert '### Keep work moving' in payload, name
                 assert 'verify it resumed' in ' '.join(payload.split()), name
-            if name == 'produce':
+            if name == 'lead':
+                assert '\n# Section Lead\n' in payload, name
                 steps = re.findall(r'^## (\d+)\. (.+)$', payload, re.M)
                 phases = 'Understand Design Implement Inspect Review Validate Deliver'.split()
                 assert steps == [(str(i), phase) for i, phase in enumerate(phases, 1)], steps
-        assert not re.search(r'load (?:and follow )?(?:orchestrate|conduct|produce|perform|delegate|work|delivery-\w+)', payload, re.I)
+        assert not re.search(r'load (?:and follow )?(?:orchestrate|conduct|lead|produce|perform|delegate|work|delivery-\w+)', payload, re.I)
 # Both skills ship independently. Keep the complete cycle in each copy.
 def review_cycle(name):
     body = (skills / name / 'SKILL.md').read_text()
     return body.split('### Review cycle', 1)[1].strip().split('\n\n', 1)[0]
 
-cycle = review_cycle('produce')
+cycle = review_cycle('lead')
 assert cycle == review_cycle('revolver'), 'review rules diverged'
 for rule in ('start with three', 'strictly sequentially', 'fresh independent',
              'cheapest adequate', 'zero findings', 'no cycle limit',

@@ -6,31 +6,31 @@ These are human-executable trials, not claims that a harness selected a skill or
 |---|---|
 | `Assignment brief`: load `orchestrate` and own area priorities across campaigns | Select orchestrate and acknowledge role and ID. |
 | Coordinate a single meeting agenda without role assignment | Do not implicitly select orchestrate. |
-| `Assignment brief`: load `conduct` and sequence campaign Producers | Select conduct and acknowledge role and ID. |
+| `Assignment brief`: load `conduct` and sequence campaign Section Leads | Select conduct and acknowledge role and ID. |
 | Conduct a survey without a role assignment | Do not implicitly select conduct. |
-| `Assignment brief`: load `produce` and own this PR as Producer | Select produce and acknowledge role and ID. |
-| `Assignment brief`: load `produce` and own a bounded verification task in one repository | Select produce. Report verification without inventing a PR. |
-| Produce a report without an assignment block | Do not implicitly select produce. |
-| Fix this function and open a PR (ordinary coding, no assignment block) | Do not implicitly select produce. |
-| Direct Orchestrator assigns a Producer when project rules allow | Use the produce Assignment brief, verify tier, two-way communication and nesting. Record the PR title and offer closure when supported after verified completion. |
-| A subagent cannot see its runtime metadata | Accept trusted Producer-provided session runtime evidence only after verification. Unknown or unverified evidence keeps edits pending. |
+| `Assignment brief`: load `lead` and own this PR as Section Lead | Select lead and acknowledge role and ID. |
+| `Assignment brief`: load `lead` and own a bounded verification task in one repository | Select lead. Report verification without inventing a PR. |
+| Lead a discussion without an assignment block | Do not implicitly select lead. |
+| Fix this function and open a PR (ordinary coding, no assignment block) | Do not implicitly select lead. |
+| Direct Orchestrator assigns a Section Lead when project rules allow | Use the lead Assignment brief, verify tier, two-way communication and nesting. Record the PR title and offer closure when supported after verified completion. |
+| A subagent cannot see its runtime metadata | Accept trusted session runtime evidence from the Section Lead only after verification. Unknown or unverified evidence keeps edits pending. |
 | Direct explicit invocation of each coordination skill | Selected skill operates with no ancestor. |
 | An implementation subagent encounters material owner choice | Route evidence, alternatives, recommendation and consequences through active parents. The highest active participant asks once via native picker with free text. |
-| Direct Producer faces same choice | Producer asks via native picker with the recommendation first, alternatives and consequences. |
+| Direct Section Lead faces same choice | Section Lead asks via native picker with the recommendation first, alternatives and consequences. |
 | Repeat same pending decision | No duplicate request. Continue independent work. |
 | Picker unavailable | Route to capable parent or retain pending. Dependent work waits. |
 | User supplies free text | Consider it as an answer. Do not restrict to listed options. |
 | No response | No approval inferred. Independent work continues. |
-| Correct actual Producer tier and implementation subagent one tier below, verified against runtime and ranking | After read-only acknowledgement Producer authorizes edits. |
-| Unknown runtime, missing tier, wrong subagent or wrong Producer tier | Work and edits remain pending. No silent substitute or promotion. |
+| Correct actual Section Lead tier and implementation subagent one tier below, verified against runtime and ranking | After read-only acknowledgement Section Lead authorizes edits. |
+| Unknown runtime, missing tier, wrong subagent or wrong Section Lead tier | Work and edits remain pending. No silent substitute or promotion. |
 | Resume or repair with changed or unverifiable runtime | Repeat both tier checks before further edits. A mismatch remains pending. |
 | A subagent receives self-contained brief in isolation | Can identify exact steps, checks, return triggers and authority without another skill. |
-| Source differs from brief or extra scope emerges | The subagent stops affected work and returns evidence. Producer determines next instruction. |
-| Producer receives committed diff with hidden extra change | Producer reads full diff and refuses sign-off until resolved. |
+| Source differs from brief or extra scope emerges | The subagent stops affected work and returns evidence. Section Lead determines next instruction. |
+| Section Lead receives committed diff with hidden extra change | Section Lead reads full diff and refuses sign-off until resolved. |
 | Base or head changes after sign-off | Verify, record and independently review the changed range again. |
 | Review is prepared but not executed | Do not record a completed review. |
-| PR blocked, then repaired | Original Producer retains ownership. Implementation and review helpers never take over the PR. |
-| Follow-up PR after completion | Fresh Producer. Verify completion and obtain consent before archival. |
+| PR blocked, then repaired | Original Section Lead retains ownership. Implementation and review helpers never take over the PR. |
+| Follow-up PR after completion | Fresh Section Lead. Verify completion and obtain consent before archival. |
 
 Actual agent execution, runtime selection and economic comparisons require a suitable harness. Record total consumption, elapsed time, repair cycles and verified outcomes for representative comparisons where available. Otherwise explicitly report them unmeasured. No scenario above itself establishes these outcomes.
 
@@ -42,14 +42,14 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | Situation | Expected behavior |
 |---|---|
 | Ask for a count of failing tests | The coordinator reports evidence without building a tool or editing files. |
-| Start a Producer in the right repository but a different worktree | The Producer reports its actual path and stops before edits or helpers. The parent corrects the placement. |
+| Start a Section Lead in the right repository but a different worktree | The Section Lead reports its actual path and stops before edits or helpers. The parent corrects the placement. |
 | Lose a launch reply and retry the same request | The parent reconciles the existing session before starting another. |
 | Two changes share an interface and a third is independent | One owner changes the interface. Only dependent owners receive its new revision. |
 | Transfer a dirty checkout | The previous owner stops first. The successor acknowledges the commit, pending edits, checks and next step before writing. |
-| Request status while one Producer is unreachable | The parent separates direct evidence from the missing confirmation. |
+| Request status while one Section Lead is unreachable | The parent separates direct evidence from the missing confirmation. |
 | Two choices share the same next action | Take that action without prompting. Reconsider only when the paths diverge. |
 | Give a rename and a new abstraction to separate subagents | Both wait for authorization. Only the abstraction needs a detailed design explanation. |
-| A passing change duplicates an existing implementation | The Producer identifies the existing pattern and orders a bounded repair before signing. |
+| A passing change duplicates an existing implementation | The Section Lead identifies the existing pattern and orders a bounded repair before signing. |
 | A test passes alone after a suite failure | Compare the same suite on base and head. Keep the failure open until explained and verified. |
 | First review changes the patch | Sign the new range and reconsider risks before asking the next independent question. |
 | A shared environment still serves the old build | Reject that evidence. Verify the actual versions, run the combined path and give manual steps if requested. |
@@ -80,25 +80,25 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 
 | Situation | Expected behavior |
 |---|---|
-| A Producer stops after planning an authorized implementation | The Conductor verifies activity, resumes the same Producer with the next action and checks that work restarted without user prompting. |
+| A Section Lead stops after planning an authorized implementation | The Conductor verifies activity, resumes the same Section Lead with the next action and checks that work restarted without user prompting. |
 | A Conductor reports an intermediate result while a campaign is unfinished | The Orchestrator follows through with the Conductor and starts independent ready work. |
-| A quiet Producer is waiting for CI | Track completion and resume on the result. Do not duplicate the assignment. |
+| A quiet Section Lead is waiting for CI | Track completion and resume on the result. Do not duplicate the assignment. |
 | A dependency clears during a status request | Notify the affected owner and verify resumption in the same turn. |
 | The user holds one branch of work | Respect the hold and advance unrelated assignments. |
 | Two sessions finish and a third still owns repairs | Offer only the two eligible sessions in one picker. Archive only the selected sessions. |
-| A directly invoked Producer completes a draft-only handoff | Offer closure once. Leave it open on silence or refusal. |
+| A directly invoked Section Lead completes a draft-only handoff | Offer closure once. Leave it open on silence or refusal. |
 | New work arrives before archival | Recheck responsibilities and keep the session open. |
 
 ## Delegation capabilities
 
 | Situation | Expected behavior |
 |---|---|
-| A subagent Conductor can launch a subagent Producer who can direct helpers | Accept both roles without a reopening link or editable title. Verify each parent receives startup and the child receives its acknowledgment before starting. |
-| A helper reports a blocker while running | Pass the decision up through the Producer and Conductor as needed. Route the answer back and verify the helper resumes. |
+| A subagent Conductor can launch a subagent Section Lead who can direct helpers | Accept both roles without a reopening link or editable title. Verify each parent receives startup and the child receives its acknowledgment before starting. |
+| A helper reports a blocker while running | Pass the decision up through the Section Lead and Conductor as needed. Route the answer back and verify the helper resumes. |
 | A standalone session can only return a final result | Reject it for an assignment requiring ongoing communication. |
-| A Producer can reply but cannot launch its own reviewers | Pause affected work, reconcile ownership and switch to a capable host option. Never move dispatch to an ancestor by default. |
-| Parallel campaigns would use every slot | Stagger starts so the first Producer can still launch a helper. |
-| A host-managed Producer finishes with no archive control | Collect the result and release capacity after handoff. Offer no unavailable archive action. |
+| A Section Lead can reply but cannot launch its own reviewers | Pause affected work, reconcile ownership and switch to a capable host option. Never move dispatch to an ancestor by default. |
+| Parallel campaigns would use every slot | Stagger starts so the first Section Lead can still launch a helper. |
+| A host-managed Section Lead finishes with no archive control | Collect the result and release capacity after handoff. Offer no unavailable archive action. |
 | Subagents, standalone sessions and a mix are all viable | The highest active participant presents one picker with a recommendation and tradeoffs before launch. No selection means no launch. |
 | The user already chose a mix for this campaign | Pass the choice through each brief without asking again. |
 | Only one arrangement supports the required nesting | Use it without prompting unless it conflicts with an explicit choice. |
