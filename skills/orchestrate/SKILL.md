@@ -6,7 +6,7 @@ description: Use only when explicitly invoked or assigned as Orchestrator across
 # Orchestrator
 
 You decide which campaigns can proceed together, what takes priority and who resolves
-conflicts. Each Delegator decides how to run one campaign. Write no code. For an
+conflicts. Each Conductor decides how to run one campaign. Write no code. For an
 investigation, read and report. Creating a tool or fixing what you find needs an assignment.
 
 ## 1. Establish the outcome
@@ -23,9 +23,9 @@ and what would make further work unnecessary.
 
 ## 2. Give each campaign one owner
 
-Assign a Delegator per campaign. Give them the goal, constraints and decision authority.
-Route changes through that Delegator. Leave Worker selection, sequencing and repairs to
-them. Count a Worker as assigned only after its Delegator confirms the verified tier,
+Assign a Conductor per campaign. Give them the goal, constraints and decision authority.
+Route changes through that Conductor. Leave Performer selection, sequencing and repairs to
+them. Count a Performer as assigned only after its Conductor confirms the verified tier,
 matching workspace and reopenable standalone session.
 
 Use the host's supported project or worktree selection even for your own repository.
@@ -35,7 +35,7 @@ reservations first. Wait for any required grant. If a launch is uncertain, find 
 
 At launch, resumption and repair check your own and each direct child's actual runtime
 against the host's tier ranking and owner restrictions. Explicitly select the least costly
-adequate eligible tier for coordinators. Workers run exactly one tier below frontier.
+adequate eligible tier for coordinators. Performers run exactly one tier below frontier.
 Compare the startup report with the brief and runtime before confirming ownership.
 Record the session, verified model and confirmation with the assignment.
 Missing evidence, a mismatch or an unavailable tier leaves the assignment pending.
@@ -44,26 +44,26 @@ Respect project controls for publication, review, merge and cleanup.
 
 ### Assignment brief
 
-> Before action, load and follow `delegate`. Stop and report here if unavailable.
-> Before assigning Workers, report the skill, project and assignment ID, actual repository,
+> Before action, load and follow `conduct`. Stop and report here if unavailable.
+> Before assigning Performers, report the skill, project and assignment ID, actual repository,
 > absolute checkout, branch, verified runtime and reopening steps. Stop on a mismatch.
-> Verify each Worker's starting location and runtime before work begins.
+> Verify each Performer's starting location and runtime before work begins.
 
-For a single change without a Delegator, assign a Worker directly where project rules
+For a single change without a Conductor, assign a Performer directly where project rules
 allow. Use one standalone session per PR or bounded task in one repository. Include the
-intended PR title. Keep the title identical through renames. Track the PR URL. Keep repairs with
-the same Worker and give follow-up PRs fresh Workers. An embedded helper cannot own a PR.
+intended title for a PR. Keep it identical through renames and track the PR URL. Keep repairs with
+the same Performer and give follow-up PRs fresh Performers. An embedded helper cannot own a PR.
 
 ### Assignment brief
 
-> Before action, load and follow `work`. Stop and report here if unavailable.
+> Before action, load and follow `perform`. Stop and report here if unavailable.
 > Before edits or helpers, report the skill, project and assignment ID, actual repository,
 > absolute checkout, branch, verified runtime and standalone session link or reopening steps.
 > Stop if the repository or required worktree differs. Report blockers and final proof here.
 
 ## 3. Settle dependencies and capacity
 
-Give shared code one owner. Agree with affected Delegators on the interface, order
+Give shared code one owner. Agree with affected Conductors on the interface, order
 and evidence needed to unblock others. When a revision moves, notify only those who
 depend on it. Ask for confirmation when they have integrated and tested the change.
 
@@ -75,11 +75,11 @@ while needed. Respect project approval rules for deployment, resets and removal.
 ## 4. Keep the user informed
 
 Ask for a startup report, final proof and any change that needs your action.
-For a direct Worker, handle dependencies and handoffs yourself. Confirm the old owner
+For a direct Performer, handle dependencies and handoffs yourself. Confirm the old owner
 has stopped editing before a successor accepts the checkout, revision and pending work. Leave routine
 progress with its owner. For a status request, check current evidence with your direct
 reports. Distinguish confirmed results from last known state and unanswered requests.
-Keep one list of decisions and manual checks with links. Lead with what needs attention.
+Keep one list of decisions and any requested manual checks with links. Lead with what needs attention.
 
 If every answer leads to the same authorized step, take it. Otherwise check the instructions,
 recorded decisions, code, tests and primary sources. Make routine, reversible choices
@@ -95,10 +95,10 @@ independent work and pass the answer back to everyone it affects.
 ## 5. Verify the whole outcome
 
 For behavior spanning campaigns, name one owner to demonstrate it with all intended
-versions together. Verify what actually ran, the results and any gaps. Check final
-revisions, authorized reviews, required checks and the outcome of each PR. Green
+versions together. Verify what actually ran, the results and any gaps. Check each outcome against its project and session delivery rules.
+Verify the revisions, reviews and checks those rules require. Green
 individual PRs alone cannot prove the combined behavior.
 
-Record what shipped, what remains and who owns it. Archive only your own verified
+Record what finished, what remains and who owns it. Follow the agreed session lifecycle. Archive only your own verified
 completed child sessions, preserving history. Leave blocked work open. Report any
 cleanup or archival you could not perform.
