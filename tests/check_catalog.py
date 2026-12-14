@@ -51,6 +51,16 @@ for name in sorted(expected):
             assert 'native picker' in payload.lower() and 'silence' in payload.lower(), name
             assert 'one tier below' in payload
             assert not re.search(r'\b(?:Delegators?|Workers?|Coders?|Performers?)\b|`(?:work|delegate|perform)`', payload), name
+            assert all('two-way communication' in block and 'direct your own' in block
+                       and 'chosen arrangement and scope' in block
+                       for block in blocks), name
+            for rule in ('A subagent or a standalone session can own a role',
+                         'two-way communication', 'required nesting depth',
+                         'If several options qualify', 'native picker before launch',
+                         'pass it down in each brief', 'If only one option qualifies',
+                         'launch, direct, monitor and follow up'):
+                assert rule in ' '.join(payload.split()), (name, rule)
+            assert 'standalone session link' not in payload and 'reopenable standalone' not in payload, name
             assert 'Archive only with explicit consent' in payload, name
             if name in {'conduct', 'orchestrate'}:
                 assert '### Keep work moving' in payload, name

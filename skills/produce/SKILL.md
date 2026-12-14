@@ -20,7 +20,38 @@ implementation and patch review steps when the assignment calls for changes.
 Read project rules and check ownership. Compare the actual repository, checkout and
 branch with the brief. Stop on a mismatch. Before changes or helpers, report the
 loaded skill, project and assignment ID, repository, absolute path, branch, verified
-model and standalone session link or reopening steps.
+model and a stable contact ID. When assigned by a parent, wait for its
+acknowledgment before starting.
+
+### Check delegation capabilities
+
+A subagent or a standalone session can own a role. Honor explicit placement
+instructions. At each level verify two-way communication while work is active.
+The child must be able to raise a blocker and receive a reply or change of
+direction before it finishes. Use the startup report and parent's acknowledgment
+to confirm the channel. A final result alone is insufficient. As the parent,
+send the acknowledgment promptly once the startup checks pass. As the child,
+report any missing capability before waiting.
+
+Each parent must be able to launch, direct, monitor and follow up with its own
+children. Verify the required nesting depth and available capacity from the
+host's capabilities at each level. As Producer, direct your own implementation
+and review subagents. Reserve capacity for them. Helpers with no delegation
+duties need no further nesting.
+
+Before launching a role, identify the options that meet these requirements.
+If several options qualify, the highest active participant must ask the user
+through a native picker before launch unless the user already chose for this
+scope. Offer the viable options, including mixed arrangements where supported.
+Recommend one first, explain practical differences and allow free text. Route
+the choice through active parents. Hold only affected launches until answered.
+Record the answer and pass it down in each brief. Ask again only if a new
+choice falls outside its scope or the selected option becomes unavailable.
+If only one option qualifies, use it unless it conflicts with the user's choice.
+
+If a capability is missing, pause the affected assignment. Reconcile existing
+ownership before switching. If the chosen option fails, ask before substituting
+another. Report a blocker if none qualify. Never silently shift child management to an ancestor.
 
 Verify your actual runtime is exactly one tier below frontier against host metadata
 and owner restrictions. Repeat on resumption and repair. Missing or mismatched
@@ -32,8 +63,8 @@ commit and pending edits with the previous owner’s record before acknowledging
 Leave other checkouts alone.
 
 Own one PR or bounded task in one repository. For a PR, own its description and
-repairs, record the URL and match the session title to the planned then actual PR
-title through renames. Report naming problems. Leave follow-up PRs to fresh Producers.
+repairs. Record the URL and planned then current PR title through renames.
+Mirror the title in the host where supported. Leave follow-up PRs to fresh Producers.
 
 ## 2. Design
 
@@ -180,10 +211,12 @@ independent work.
 
 ## Session closure
 
-Offer closure only for standalone Producer and Conductor sessions whose agreed
-outcome, handoff and required cleanup are verified. Keep sessions with pending
-repairs, dependencies, monitoring or other responsibilities open. Exclude
-embedded helpers. Report eligible sessions and their links to your parent.
+Offer closure for user-archivable Producer and Conductor sessions once their
+outcome, handoff and required cleanup are verified. Keep participants with
+pending repairs, dependencies, monitoring or other responsibilities active.
+Report eligible sessions by stable ID and link when available. For host-managed
+subagents without an archive action, collect the result and release capacity
+after verified handoff. Exclude implementation and review helpers from the picker.
 If invoked directly as Producer or Conductor, include your own eligible session.
 
 Only the highest active participant asks the user via a native picker. Group

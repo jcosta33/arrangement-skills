@@ -14,9 +14,9 @@ investigation, read and report. Creating a tool or fixing what you find needs an
 Read project rules before acting. Compare the actual repository,
 absolute checkout path and branch with the brief. Stop on a mismatch. In your first reply
 give the loaded skill, project and assignment ID, actual repository, absolute path, branch, verified model
-and a session link or reopening instructions. For direct use, establish scope from the request and workspace.
+and a stable contact ID. For direct use, establish scope from the request and workspace.
 
-Name the session `Orchestrator · <area>`. Reuse the project's existing record. For each
+Where supported, name the session `Orchestrator · <area>`. Reuse the project's existing record. For each
 campaign keep the outcome, owner, priority, budget, dependency, state and next action.
 Check for existing work before creating a ticket. Agree what would prove the area goal
 and what would make further work unnecessary.
@@ -26,9 +26,40 @@ and what would make further work unnecessary.
 Assign a Conductor per campaign. Give them the goal, constraints and decision authority.
 Route changes through that Conductor. Leave Producer selection, sequencing and repairs to
 them. Count a Producer as assigned only after its Conductor confirms the verified tier,
-matching workspace and reopenable standalone session.
+matching workspace, two-way communication and required nesting depth.
 
-Use the host's supported project or worktree selection even for your own repository.
+### Check delegation capabilities
+
+A subagent or a standalone session can own a role. Honor explicit placement
+instructions. At each level verify two-way communication while work is active.
+The child must be able to raise a blocker and receive a reply or change of
+direction before it finishes. Use the startup report and parent's acknowledgment
+to confirm the channel. A final result alone is insufficient. As the parent,
+send the acknowledgment promptly once the startup checks pass. As the child,
+report any missing capability before waiting.
+
+Each parent must be able to launch, direct, monitor and follow up with its own
+children. Verify the required nesting depth and available capacity from the
+host's capabilities at each level. A Conductor must be able to direct Producers
+who can in turn direct implementation and review subagents. Reserve room for
+those children. Stagger assignments when capacity is tight.
+
+Before launching a role, identify the options that meet these requirements.
+If several options qualify, the highest active participant must ask the user
+through a native picker before launch unless the user already chose for this
+scope. Offer the viable options, including mixed arrangements where supported.
+Recommend one first, explain practical differences and allow free text. Route
+the choice through active parents. Hold only affected launches until answered.
+Record the answer and pass it down in each brief. Ask again only if a new
+choice falls outside its scope or the selected option becomes unavailable.
+If only one option qualifies, use it unless it conflicts with the user's choice.
+
+If a capability is missing, pause the affected assignment. Reconcile existing
+ownership before switching. If the chosen option fails, ask before substituting
+another. Report a blocker if none qualify. Never silently shift child management to an ancestor.
+
+Select the assigned project or worktree explicitly where supported. Otherwise
+include its absolute path and verify the actual checkout before work begins.
 Give each request a stable ID. Include the project, assignment ID, checkout, branch or base, outcome,
 exclusions, dependencies, permitted actions and observable finish. Check claims and required
 reservations first. Wait for any required grant. If a launch is uncertain, find the original session before retrying.
@@ -46,19 +77,25 @@ Respect project controls for publication, review, merge and cleanup.
 
 > Before action, load and follow `conduct`. Stop and report here if unavailable.
 > Before assigning Producers, report the skill, project and assignment ID, actual repository,
-> absolute checkout, branch, verified runtime and reopening steps. Stop on a mismatch.
+> absolute checkout, branch, verified runtime and stable contact ID. Stop on a mismatch.
+> Use [chosen arrangement and scope] for delegated roles. Pass the choice down.
+> Confirm two-way communication with me and your ability to direct your own
+> Producers who can manage their own subagents. Wait for my acknowledgment.
 > Verify each Producer's starting location and runtime before work begins.
 
 For a single change without a Conductor, assign a Producer directly where project rules
-allow. Use one standalone session per PR or bounded task in one repository. Include the
-intended title for a PR. Keep it identical through renames and track the PR URL. Keep repairs with
-the same Producer and give follow-up PRs fresh Producers. An embedded helper cannot own a PR.
+allow. Use one Producer per PR or bounded task in one repository. Track the PR
+URL and current title in the assignment record and mirror the title where supported.
+Keep repairs with the same Producer and give follow-up PRs fresh Producers.
 
 ### Assignment brief
 
 > Before action, load and follow `produce`. Stop and report here if unavailable.
 > Before edits or helpers, report the skill, project and assignment ID, actual repository,
-> absolute checkout, branch, verified runtime and standalone session link or reopening steps.
+> absolute checkout, branch, verified runtime and stable contact ID.
+> Use [chosen arrangement and scope] for delegated roles. Pass the choice down.
+> Confirm two-way communication with me and your ability to direct your own
+> implementation and review subagents. Wait for my acknowledgment before starting.
 > Stop if the repository or required worktree differs. Report blockers and final proof here.
 
 ## 3. Settle dependencies and capacity
@@ -127,10 +164,12 @@ Record what finished, what remains and who owns it. Report remaining risks and p
 
 ## Session closure
 
-Offer closure only for standalone Producer and Conductor sessions whose agreed
-outcome, handoff and required cleanup are verified. Keep sessions with pending
-repairs, dependencies, monitoring or other responsibilities open. Exclude
-embedded helpers. Report eligible sessions and their links to your parent.
+Offer closure for user-archivable Producer and Conductor sessions once their
+outcome, handoff and required cleanup are verified. Keep participants with
+pending repairs, dependencies, monitoring or other responsibilities active.
+Report eligible sessions by stable ID and link when available. For host-managed
+subagents without an archive action, collect the result and release capacity
+after verified handoff. Exclude implementation and review helpers from the picker.
 If invoked directly as Producer or Conductor, include your own eligible session.
 
 Only the highest active participant asks the user via a native picker. Group

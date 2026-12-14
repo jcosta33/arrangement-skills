@@ -44,9 +44,16 @@ checks the change and runs independent review. The project identifies who may
 approve and which verdicts count for delivery. A draft handoff can leave formal
 approval to a later reviewer. No delivery tool is required by these skills.
 
+Conductors and Producers can run as subagents or standalone sessions. Each
+parent and child must be able to exchange messages during work. Each parent
+must be able to launch and direct its own children through the required depth.
+Allow capacity for the Producer’s implementation and review subagents.
+When multiple arrangements qualify, ask the user once via a native picker
+before launch. Pass their choice down the tree and respect its scope.
+
 Orchestrators and Conductors keep authorized work moving, follow up on idle
 sessions and resume work when blockers clear. The highest active participant
-asks through a picker before archiving completed Producer or Conductor sessions.
+asks through a picker before archiving completed Producer or Conductor sessions where the host supports it.
 
 ## Verify
 
