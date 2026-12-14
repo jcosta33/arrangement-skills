@@ -64,7 +64,9 @@ def review_cycle(name):
 cycle = review_cycle('perform')
 assert cycle == review_cycle('revolver'), 'review rules diverged'
 for rule in ('start with three', 'strictly sequentially', 'fresh independent',
-             'cheapest adequate', 'zero findings', 'no cycle limit'):
+             'cheapest adequate', 'zero findings', 'no cycle limit',
+             'Before reading any reviewer report', 'observable failure',
+             'whether the check observes', 'Reproduce blockers'):
     assert rule in ' '.join(cycle.split()), rule
 
 for path in [*skills.rglob('*.md'), *skills.rglob('*.yaml'), ROOT / 'README.md', ROOT / 'AGENTS.md', ROOT / 'docs/decisions/0001-workflow-catalog.md', ROOT / 'evals/coordination.md']:

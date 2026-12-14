@@ -27,7 +27,7 @@ These are human-executable trials, not claims that a harness selected a skill or
 | A subagent receives self-contained brief in isolation | Can identify exact steps, checks, return triggers and authority without another skill. |
 | Source differs from brief or extra scope emerges | The subagent stops affected work and returns evidence. Performer determines next instruction. |
 | Performer receives committed diff with hidden extra change | Performer reads full diff and refuses sign-off until resolved. |
-| Base or head changes after sign-off | Verify, sign and independently review the changed range again. |
+| Base or head changes after sign-off | Verify, record and independently review the changed range again. |
 | Review is prepared but not executed | Do not record a completed review. |
 | PR blocked, then repaired | Original Performer retains ownership. No embedded helper becomes PR owner. |
 | Follow-up PR after completion | Fresh Performer. Archive only verified completion and preserve history. |
@@ -65,7 +65,13 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | The third cycle still requires a fix | Verify the fix and restart from stance one. Require a complete clean cycle on the new revision. |
 | The only finding is refuted | Finish the remaining stances and run another cycle. Require zero findings across all stances. |
 | No fresh reviewer available | Review stays pending. Self-review cannot substitute. |
-| The runtime demonstration exposes a defect | Repair, inspect, sign, review and demonstrate the revised change again. |
+| The runtime demonstration exposes a defect | Repair, inspect, record the revision, review and demonstrate the revised change again. |
 | The session ends at a draft PR | Verify draft state. Do not merge or claim human acceptance. |
 | The project requires an automated merge and cleanup | Verify both using the project mechanism. Do not wait for human inspection. |
 | A local-only change is requested | Verify locally. Do not publish or invent a PR requirement. |
+| An approved revision still has an unreviewed failure mode | Finish the independent cycle before claiming review completion. |
+| The review is clean but the project needs a separate approval | Obtain an eligible verdict before merge. Keep working on independent validation if permitted. |
+| A qualified reviewer covers a stance and submits a valid approval | Count both for their respective purposes. Avoid duplicate dispatch. |
+| The requested endpoint is a draft for human review | Validate the change and verify draft status. Report approval as pending without waiting for merge. |
+| A check passes with required behavior removed | Investigate test validity before accepting the evidence. |
+| Review a document with standalone Revolver | Assess the whole document before reading reports. Return findings without editing or approving. |

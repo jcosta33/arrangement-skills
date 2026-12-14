@@ -99,6 +99,10 @@ versions together. Verify what actually ran, the results and any gaps. Check eac
 Verify the revisions, reviews and checks those rules require. Green
 individual PRs alone cannot prove the combined behavior.
 
+Check review completion and required approvals separately for each assignment.
+Reuse current evidence. Request another review only for a changed target, a
+coverage gap or a project requirement. Keep combined behavior checks distinct.
+
 Record what finished, what remains and who owns it. Follow the agreed session lifecycle. Archive only your own verified
 completed child sessions, preserving history. Leave blocked work open. Report any
 cleanup or archival you could not perform.

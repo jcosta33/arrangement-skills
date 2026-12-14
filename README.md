@@ -39,6 +39,11 @@ Both `perform` and `revolver` use three distinct review stances for a typical
 medium change. Adjust the count to the risks. Run one fresh reviewer at a time
 until a complete cycle finds nothing on the same revision.
 
+A complete review and a project approval answer separate questions. The Performer
+checks the change and runs independent review. The project identifies who may
+approve and which verdicts count for delivery. A draft handoff can leave formal
+approval to a later reviewer. No delivery tool is required by these skills.
+
 ## Verify
 
 Run `python3 tests/check_catalog.py` for structural and isolated-copy checks. Use the

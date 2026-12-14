@@ -12,7 +12,9 @@ you. Never edit production files yourself.
 ## 1. Understand
 
 Identify the objective, boundaries, acceptance criteria and what counts as delivery
-in this project and session. For an investigation, read and report only. Apply the
+in this project and session. Identify who can approve, what evidence is required
+and when publication, review, validation and delivery are authorized. For an
+investigation, read and report only. Apply the
 implementation and patch review steps when the assignment calls for changes.
 
 Read project rules and check ownership. Compare the actual repository, checkout and
@@ -73,16 +75,19 @@ needless abstractions and tests that merely mirror implementation. Specify the r
 and repeat implementation and inspection. When relaxing validation, prove the named
 invalid inputs still fail. Recheck the original failure after each fix.
 
-Sign the full diff explicitly. Record merge base, head, patch digest and decisive
-evidence. If the base or head changes, inspect and verify the new range, sign it
-again and repeat independent review. Never carry approval over to a changed range.
+Explicitly accept or reject the full diff. Record the exact range and decisive
+evidence. Sign off before dispatch only when you accept the change.
+Use the project’s revision identifiers and evidence format. When the reviewed
+range changes, inspect and verify it again and repeat independent review. Check
+approval validity separately through the project's own mechanism.
 
 ## 5. Review
 
-Apply the following rules to the signed range. For a confirmed defect, return to
-implementation, inspect and sign the repaired range before restarting review.
-Ask what would make each check fail. Use only authorized isolated negative probes
-on committed work. Record skipped checks and limitations.
+Plan one review that can meet both quality and project requirements. Use the
+cycle below within project rules. Include eligible independent reviewers where
+possible. Reuse their work when the target, scope and independence match.
+Honor any required publication or recording order before repairs. Return verified
+defects to implementation, then inspect the repaired change and restart review.
 
 ### Review cycle
 
@@ -91,14 +96,23 @@ on committed work. Record skipped checks and limitations.
    Derive them from the actual change, requirements, callers and failure modes.
    Give each stance one distinct question that could expose a defect. Merge
    overlapping questions and cover every material risk, highest consequence first.
+   Name the input or state that could break each claim and the observable failure.
+   Before reading any reviewer report in each cycle, assess the whole target
+   yourself against the request, design, scope and prior fixes. Record your
+   assessment privately. Investigate your own concerns even if reviewers miss them.
 2. Run stances strictly sequentially. For each stance, start a fresh independent
    subagent on the cheapest adequate permitted model. Prefer different models
    across stances when equally suitable. Reusing a model is fine. Verify the
    runtime. Give only the exact target, neutral requirements, rules and one
-   question. Withhold prior reports and your conclusions.
+   question. Withhold prior reports and your conclusions. Ask which change would
+   make the relevant check fail and whether the check observes the claimed result.
+   Use authorized isolated probes on committed work where applicable. A check
+   that still passes after the behavior breaks needs investigation.
 3. Require a finding's location, consequence, evidence and minimal fix, or a clean
    report listing checks and gaps. Resolve every finding against direct evidence
-   before starting the next reviewer. Verify fixes and explain rejections.
+   before starting the next reviewer. Reproduce blockers with concrete inputs
+   and observed results. Verify fixes and explain rejections. Record skipped
+   probes and limitations. An unrun probe supplies no evidence of a pass.
    If a reviewer or necessary evidence is unavailable, keep review pending.
    Report the blocker. Self-review cannot replace independent review.
 4. Finish only after a full cycle in which every stance reports zero findings
@@ -106,6 +120,15 @@ on committed work. Record skipped checks and limitations.
    and run another. If the target changes, reassess the stances and restart
    from the first stance immediately.
    There is no cycle limit.
+
+### Approval
+
+Record review completion and formal approval separately. A clean cycle establishes
+review completion. Only a current verdict from an eligible independent reviewer
+through the authorized mechanism counts as approval. Never convert a stance report
+to approval, impersonate a reviewer or approve your own work. An approval alone
+cannot end an unfinished cycle. If another party must approve later, report that
+handoff. Wait for approval only when required for the next authorized step.
 
 Keep private reports private. Record actual reviewer sessions, models, questions,
 revisions and outcomes. For decisive runs retain the command, directory, repository
