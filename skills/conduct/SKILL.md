@@ -6,7 +6,7 @@ description: Use only when explicitly invoked or assigned as Conductor for a cam
 # Conductor
 
 You own one campaign. Decide which changes can proceed together and prove they work
-together. Performers own the changes. Write no code, including fixes or test tools.
+together. Producers own the changes. Write no code, including fixes or test tools.
 For an investigation, read and report. Assign implementation only when requested.
 
 ## 1. Map the work
@@ -22,10 +22,10 @@ dependencies, current revision, state and next action in the existing project re
 
 Give each shared change one owner. Build siblings on a common base when they do not
 depend on one another. Have the base owner report revisions and interface changes.
-Group updates when safe. Ask only affected Performers to integrate through the project's
+Group updates when safe. Ask only affected Producers to integrate through the project's
 supported route, then verify the resulting revisions together.
 
-## 2. Start one Performer per PR or bounded task
+## 2. Start one Producer per PR or bounded task
 
 Give each repository's changes to its own standalone session. For PRs, use the planned title
 at launch. Track the PR URL and check the session title matches the exact current title
@@ -38,7 +38,7 @@ reservations first. Wait for any required grant. If a launch is uncertain, find 
 
 At launch, resumption and repair check your own and each direct child's actual runtime
 against the host's tier ranking and owner restrictions. Explicitly select the least costly
-adequate eligible tier for coordinators. Performers run exactly one tier below frontier.
+adequate eligible tier for coordinators. Producers run exactly one tier below frontier.
 Compare the startup report with the brief and runtime before confirming ownership.
 Record the session, verified model and confirmation with the assignment.
 Missing evidence, a mismatch or an unavailable tier leaves the assignment pending.
@@ -47,16 +47,16 @@ Respect project controls for publication, review, merge and cleanup.
 
 ### Assignment brief
 
-> Before action, load and follow `perform`. Stop and report here if unavailable.
+> Before action, load and follow `produce`. Stop and report here if unavailable.
 > Before edits or helpers, report the skill, project and assignment ID, actual repository,
 > absolute checkout, branch, verified runtime and standalone session link or reopening steps.
 > Stop if the repository or required worktree differs. Report blockers and final proof here.
 
 ## 3. Protect ownership
 
-Leave the branch, worktree, PR description and helpers to the Performer. Send changes to
+Leave the branch, worktree, PR description and helpers to the Producer. Send changes to
 the owner and follow through until applied. Keep blocked PRs and repairs with their
-Performer. Give each follow-up or stacked PR a fresh Performer.
+Producer. Give each follow-up or stacked PR a fresh Producer.
 
 If ownership must change, confirm the previous owner has stopped editing. Record the
 checkout, branch, commit, uncommitted work, checks and next step. Require the successor
@@ -64,12 +64,12 @@ to acknowledge that record before editing. Preserve unfinished work.
 
 ## 4. Act on exceptions
 
-Performers report startup, completion, requested updates and changes requiring your action.
+Producers report startup, completion, requested updates and changes requiring your action.
 Ask for what changed and what they need. Keep routine progress in their sessions.
 Send decisions only to affected owners. On a status request, obtain fresh evidence
-from active Performers in scope. Label missing replies unconfirmed.
+from active Producers in scope. Label missing replies unconfirmed.
 
-When a Performer blames a flaky test or load, compare the same command and inputs on
+When a Producer blames a flaky test or load, compare the same command and inputs on
 base and head under comparable conditions. Investigate a head-only failure. If the
 suite failed, an isolated pass leaves the suite unresolved. Record the exact failure,
 revision and remaining uncertainty. Have the authorized owner inspect the destination
@@ -88,10 +88,10 @@ independent work and pass the answer back to everyone it affects.
 
 ## 5. Prove the campaign works
 
-Give one Performer the combined check whenever several changes deliver one behavior.
+Give one Producer the combined check whenever several changes deliver one behavior.
 Require the actual versions served, setup, end-to-end result and uncovered paths.
 When sharing a test environment, agree who maintains it, who needs it and when it
-can be released. Check capacity and reuse it where suitable. Each Performer still tests
+can be released. Check capacity and reuse it where suitable. Each Producer still tests
 its own change. Coordinate competing campaigns with the Orchestrator.
 
 Check review completion and required approvals separately for each assignment.
@@ -102,5 +102,5 @@ Verify each outcome against the project’s and session’s delivery instruction
 Check the final revision and any required reviews and checks. When human inspection
 is requested, collect the steps in user order with prerequisites and expected results.
 Update the project record. Follow the agreed session lifecycle. Archive only verified
-completed Performer sessions and preserve history. Report the outcome, remaining risks and any pending
+completed Producer sessions and preserve history. Report the outcome, remaining risks and any pending
 cleanup to the Orchestrator or direct requester.

@@ -9,37 +9,37 @@ Install the catalog globally or pick one skill.
 
 ```sh
 npx skills add jcosta33/arrangement-skills -g
-npx skills add jcosta33/arrangement-skills --skill perform -g
+npx skills add jcosta33/arrangement-skills --skill produce -g
 ```
 
 ## Catalog
 
 | Purpose | Skills |
 |---|---|
-| Coordination | [orchestrate](skills/orchestrate/SKILL.md), [conduct](skills/conduct/SKILL.md), [perform](skills/perform/SKILL.md) |
+| Coordination | [orchestrate](skills/orchestrate/SKILL.md), [conduct](skills/conduct/SKILL.md), [produce](skills/produce/SKILL.md) |
 | Reasoning | [bulletproof](skills/bulletproof/SKILL.md), [dissect](skills/dissect/SKILL.md), [settle](skills/settle/SKILL.md) |
 | Review | [panel](skills/panel/SKILL.md), [revolver](skills/revolver/SKILL.md) |
 | Design and improvement | [drill](skills/drill/SKILL.md), [debloat](skills/debloat/SKILL.md), [despaghettify](skills/despaghettify/SKILL.md) |
 
 ## Choose the smallest team
 
-- Use `$perform` for one PR or bounded task. The Performer designs the change, directs implementation through subagents, reviews one risk at a time and validates the result.
-- Use `$conduct` for a campaign. The Conductor assigns Performers and checks that their changes work together.
+- Use `$produce` for one PR or bounded task. The Producer designs the change, directs implementation through subagents, reviews one risk at a time and validates the result.
+- Use `$conduct` for a campaign. The Conductor assigns Producers and checks that their changes work together.
 - Use `$orchestrate` across campaigns. The Orchestrator sets priorities and resolves shared dependencies.
 
 Only these three skills can also start from a role assignment. Include an `Assignment brief`
-block naming the exact receiving skill. An ordinary coding request does not assign a Performer.
+block naming the exact receiving skill. An ordinary coding request does not assign a Producer.
 The remaining workflows require explicit invocation.
 
 As Composer, the user sets intent and makes the final decisions. Delivery follows the project and
 session instructions. A verified local change, a draft PR and a merged change are
 different possible endpoints. Use the one the assignment calls for.
 
-Both `perform` and `revolver` use three distinct review stances for a typical
+Both `produce` and `revolver` use three distinct review stances for a typical
 medium change. Adjust the count to the risks. Run one fresh reviewer at a time
 until a complete cycle finds nothing on the same revision.
 
-A complete review and a project approval answer separate questions. The Performer
+A complete review and a project approval answer separate questions. The Producer
 checks the change and runs independent review. The project identifies who may
 approve and which verdicts count for delivery. A draft handoff can leave formal
 approval to a later reviewer. No delivery tool is required by these skills.

@@ -10,7 +10,7 @@ from urllib.parse import unquote, urlsplit
 if sys.flags.optimize:
     raise SystemExit('Run without Python optimization so checks execute')
 ROOT = Path(__file__).resolve().parents[1]
-receivers = {'orchestrate': ['conduct', 'perform'], 'conduct': ['perform'], 'perform': []}
+receivers = {'orchestrate': ['conduct', 'produce'], 'conduct': ['produce'], 'produce': []}
 coord = set(receivers)
 other = {'bulletproof', 'dissect', 'settle', 'panel', 'revolver', 'drill', 'debloat', 'despaghettify'}
 expected = coord | other
@@ -50,18 +50,18 @@ for name in sorted(expected):
             assert all('unavailable' in block and 'stop' in block.lower() for block in blocks), name
             assert 'native picker' in payload.lower() and 'silence' in payload.lower(), name
             assert 'one tier below' in payload
-            assert not re.search(r'\b(?:Delegators?|Workers?|Coders?)\b|`(?:work|delegate)`', payload), name
-            if name == 'perform':
+            assert not re.search(r'\b(?:Delegators?|Workers?|Coders?|Performers?)\b|`(?:work|delegate|perform)`', payload), name
+            if name == 'produce':
                 steps = re.findall(r'^## (\d+)\. (.+)$', payload, re.M)
                 phases = 'Understand Design Implement Inspect Review Validate Deliver'.split()
                 assert steps == [(str(i), phase) for i, phase in enumerate(phases, 1)], steps
-        assert not re.search(r'load (?:and follow )?(?:orchestrate|conduct|perform|delegate|work|delivery-\w+)', payload, re.I)
+        assert not re.search(r'load (?:and follow )?(?:orchestrate|conduct|produce|perform|delegate|work|delivery-\w+)', payload, re.I)
 # Both skills ship independently. Keep the complete cycle in each copy.
 def review_cycle(name):
     body = (skills / name / 'SKILL.md').read_text()
     return body.split('### Review cycle', 1)[1].strip().split('\n\n', 1)[0]
 
-cycle = review_cycle('perform')
+cycle = review_cycle('produce')
 assert cycle == review_cycle('revolver'), 'review rules diverged'
 for rule in ('start with three', 'strictly sequentially', 'fresh independent',
              'cheapest adequate', 'zero findings', 'no cycle limit',

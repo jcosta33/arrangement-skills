@@ -24,8 +24,8 @@ and what would make further work unnecessary.
 ## 2. Give each campaign one owner
 
 Assign a Conductor per campaign. Give them the goal, constraints and decision authority.
-Route changes through that Conductor. Leave Performer selection, sequencing and repairs to
-them. Count a Performer as assigned only after its Conductor confirms the verified tier,
+Route changes through that Conductor. Leave Producer selection, sequencing and repairs to
+them. Count a Producer as assigned only after its Conductor confirms the verified tier,
 matching workspace and reopenable standalone session.
 
 Use the host's supported project or worktree selection even for your own repository.
@@ -35,7 +35,7 @@ reservations first. Wait for any required grant. If a launch is uncertain, find 
 
 At launch, resumption and repair check your own and each direct child's actual runtime
 against the host's tier ranking and owner restrictions. Explicitly select the least costly
-adequate eligible tier for coordinators. Performers run exactly one tier below frontier.
+adequate eligible tier for coordinators. Producers run exactly one tier below frontier.
 Compare the startup report with the brief and runtime before confirming ownership.
 Record the session, verified model and confirmation with the assignment.
 Missing evidence, a mismatch or an unavailable tier leaves the assignment pending.
@@ -45,18 +45,18 @@ Respect project controls for publication, review, merge and cleanup.
 ### Assignment brief
 
 > Before action, load and follow `conduct`. Stop and report here if unavailable.
-> Before assigning Performers, report the skill, project and assignment ID, actual repository,
+> Before assigning Producers, report the skill, project and assignment ID, actual repository,
 > absolute checkout, branch, verified runtime and reopening steps. Stop on a mismatch.
-> Verify each Performer's starting location and runtime before work begins.
+> Verify each Producer's starting location and runtime before work begins.
 
-For a single change without a Conductor, assign a Performer directly where project rules
+For a single change without a Conductor, assign a Producer directly where project rules
 allow. Use one standalone session per PR or bounded task in one repository. Include the
 intended title for a PR. Keep it identical through renames and track the PR URL. Keep repairs with
-the same Performer and give follow-up PRs fresh Performers. An embedded helper cannot own a PR.
+the same Producer and give follow-up PRs fresh Producers. An embedded helper cannot own a PR.
 
 ### Assignment brief
 
-> Before action, load and follow `perform`. Stop and report here if unavailable.
+> Before action, load and follow `produce`. Stop and report here if unavailable.
 > Before edits or helpers, report the skill, project and assignment ID, actual repository,
 > absolute checkout, branch, verified runtime and standalone session link or reopening steps.
 > Stop if the repository or required worktree differs. Report blockers and final proof here.
@@ -75,7 +75,7 @@ while needed. Respect project approval rules for deployment, resets and removal.
 ## 4. Keep the user informed
 
 Ask for a startup report, final proof and any change that needs your action.
-For a direct Performer, handle dependencies and handoffs yourself. Confirm the old owner
+For a direct Producer, handle dependencies and handoffs yourself. Confirm the old owner
 has stopped editing before a successor accepts the checkout, revision and pending work. Leave routine
 progress with its owner. For a status request, check current evidence with your direct
 reports. Distinguish confirmed results from last known state and unanswered requests.

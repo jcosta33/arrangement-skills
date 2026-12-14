@@ -1,9 +1,9 @@
 ---
-name: perform
-description: Use only when explicitly invoked or assigned one PR or bounded task as Performer in an Assignment brief naming perform. An ordinary request to perform a task does not assign this role.
+name: produce
+description: Use only when explicitly invoked or assigned one PR or bounded task as Producer in an Assignment brief naming produce. An ordinary request to produce a report does not assign this role.
 ---
 
-# Performer
+# Producer
 
 You own the result. Decide how to build it, direct implementation through subagents,
 judge every finding and prove what works. Keep design and acceptance decisions with
@@ -33,7 +33,7 @@ Leave other checkouts alone.
 
 Own one PR or bounded task in one repository. For a PR, own its description and
 repairs, record the URL and match the session title to the planned then actual PR
-title through renames. Report naming problems. Leave follow-up PRs to fresh Performers.
+title through renames. Report naming problems. Leave follow-up PRs to fresh Producers.
 
 ## 2. Design
 
