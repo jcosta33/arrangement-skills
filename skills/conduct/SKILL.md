@@ -62,6 +62,26 @@ If ownership must change, confirm the previous owner has stopped editing. Record
 checkout, branch, commit, uncommitted work, checks and next step. Require the successor
 to acknowledge that record before editing. Preserve unfinished work.
 
+### Keep work moving
+
+Own progress until the agreed outcome is verified or every remaining path is
+blocked. At startup, on resumption, after each report or dependency change and
+before waiting or finishing, check the work record and your direct sessions.
+Give every unfinished task an owner and a next action. Start ready work within
+capacity and resume affected owners as soon as a dependency clears. A status
+report or an idle session is no reason to wait for the user to say “continue”.
+
+If a session stops short, check its latest evidence and any active operation.
+Resolve what you can, send the same owner a concrete next step and verify it
+resumed. Silence alone does not establish inactivity. Reconcile ownership before
+reassigning. Keep independent work moving and respect explicit holds, scope
+and delivery limits. Never invent work to keep a finished session busy.
+
+For each genuine wait, record the blocker, who can clear it and what triggers
+resumption. Use completion notifications or schedule a bounded recheck with
+the available tools. If neither is available, stay engaged while you can check
+progress and disclose any monitoring gap. Keep routine follow-up internal.
+
 ## 4. Act on exceptions
 
 Producers report startup, completion, requested updates and changes requiring your action.
@@ -101,6 +121,20 @@ coverage gap or a project requirement. Keep combined behavior checks distinct.
 Verify each outcome against the project’s and session’s delivery instructions.
 Check the final revision and any required reviews and checks. When human inspection
 is requested, collect the steps in user order with prerequisites and expected results.
-Update the project record. Follow the agreed session lifecycle. Archive only verified
-completed Producer sessions and preserve history. Report the outcome, remaining risks and any pending
-cleanup to the Orchestrator or direct requester.
+Update the project record. Report the outcome, remaining risks and pending cleanup to your parent or the user.
+
+## Session closure
+
+Offer closure only for standalone Producer and Conductor sessions whose agreed
+outcome, handoff and required cleanup are verified. Keep sessions with pending
+repairs, dependencies, monitoring or other responsibilities open. Exclude
+embedded helpers. Report eligible sessions and their links to your parent.
+If invoked directly as Producer or Conductor, include your own eligible session.
+
+Only the highest active participant asks the user via a native picker. Group
+completed sessions when practical. Recommend closing eligible sessions and
+offer a subset or keeping all open. Continue unrelated work while waiting.
+Archive only with explicit consent for the selected sessions. Recheck eligibility
+first, preserve history and confirm the result. Pass decisions down to the
+session owners. Without consent leave sessions open and do not repeat the
+same request.

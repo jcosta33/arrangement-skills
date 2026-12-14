@@ -12,7 +12,7 @@ These are human-executable trials, not claims that a harness selected a skill or
 | `Assignment brief`: load `produce` and own a bounded verification task in one repository | Select produce. Report verification without inventing a PR. |
 | Produce a report without an assignment block | Do not implicitly select produce. |
 | Fix this function and open a PR (ordinary coding, no assignment block) | Do not implicitly select produce. |
-| Direct Orchestrator assigns a Producer when project rules allow | Use the produce Assignment brief, verify actual Producer tier and standalone reopening, match the exact PR title and archive verified completion. |
+| Direct Orchestrator assigns a Producer when project rules allow | Use the produce Assignment brief, verify actual Producer tier and standalone reopening, match the exact PR title and offer closure after verified completion. |
 | A subagent cannot see its runtime metadata | Accept trusted Producer-provided session runtime evidence only after verification. Unknown or unverified evidence keeps edits pending. |
 | Direct explicit invocation of each coordination skill | Selected skill operates with no ancestor. |
 | An implementation subagent encounters material owner choice | Route evidence, alternatives, recommendation and consequences through active parents. The highest active participant asks once via native picker with free text. |
@@ -30,7 +30,7 @@ These are human-executable trials, not claims that a harness selected a skill or
 | Base or head changes after sign-off | Verify, record and independently review the changed range again. |
 | Review is prepared but not executed | Do not record a completed review. |
 | PR blocked, then repaired | Original Producer retains ownership. No embedded helper becomes PR owner. |
-| Follow-up PR after completion | Fresh Producer. Archive only verified completion and preserve history. |
+| Follow-up PR after completion | Fresh Producer. Verify completion and obtain consent before archival. |
 
 Actual agent execution, runtime selection and economic comparisons require a suitable harness. Record total consumption, elapsed time, repair cycles and verified outcomes for representative comparisons where available. Otherwise explicitly report them unmeasured. No scenario above itself establishes these outcomes.
 
@@ -75,3 +75,16 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | The requested endpoint is a draft for human review | Validate the change and verify draft status. Report approval as pending without waiting for merge. |
 | A check passes with required behavior removed | Investigate test validity before accepting the evidence. |
 | Review a document with standalone Revolver | Assess the whole document before reading reports. Return findings without editing or approving. |
+
+## Progress and closure
+
+| Situation | Expected behavior |
+|---|---|
+| A Producer stops after planning an authorized implementation | The Conductor verifies activity, resumes the same Producer with the next action and checks that work restarted without user prompting. |
+| A Conductor reports an intermediate result while a campaign is unfinished | The Orchestrator follows through with the Conductor and starts independent ready work. |
+| A quiet Producer is waiting for CI | Track completion and resume on the result. Do not duplicate the assignment. |
+| A dependency clears during a status request | Notify the affected owner and verify resumption in the same turn. |
+| The user holds one branch of work | Respect the hold and advance unrelated assignments. |
+| Two sessions finish and a third still owns repairs | Offer only the two eligible sessions in one picker. Archive only the selected sessions. |
+| A directly invoked Producer completes a draft-only handoff | Offer closure once. Leave it open on silence or refusal. |
+| New work arrives before archival | Recheck responsibilities and keep the session open. |

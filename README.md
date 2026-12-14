@@ -44,6 +44,10 @@ checks the change and runs independent review. The project identifies who may
 approve and which verdicts count for delivery. A draft handoff can leave formal
 approval to a later reviewer. No delivery tool is required by these skills.
 
+Orchestrators and Conductors keep authorized work moving, follow up on idle
+sessions and resume work when blockers clear. The highest active participant
+asks through a picker before archiving completed Producer or Conductor sessions.
+
 ## Verify
 
 Run `python3 tests/check_catalog.py` for structural and isolated-copy checks. Use the

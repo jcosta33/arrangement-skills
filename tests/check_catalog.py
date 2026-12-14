@@ -51,6 +51,10 @@ for name in sorted(expected):
             assert 'native picker' in payload.lower() and 'silence' in payload.lower(), name
             assert 'one tier below' in payload
             assert not re.search(r'\b(?:Delegators?|Workers?|Coders?|Performers?)\b|`(?:work|delegate|perform)`', payload), name
+            assert 'Archive only with explicit consent' in payload, name
+            if name in {'conduct', 'orchestrate'}:
+                assert '### Keep work moving' in payload, name
+                assert 'verify it resumed' in ' '.join(payload.split()), name
             if name == 'produce':
                 steps = re.findall(r'^## (\d+)\. (.+)$', payload, re.M)
                 phases = 'Understand Design Implement Inspect Review Validate Deliver'.split()
