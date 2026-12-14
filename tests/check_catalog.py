@@ -70,6 +70,12 @@ for name in sorted(expected):
                 steps = re.findall(r'^## (\d+)\. (.+)$', payload, re.M)
                 phases = 'Understand Design Implement Inspect Review Validate Deliver'.split()
                 assert steps == [(str(i), phase) for i, phase in enumerate(phases, 1)], steps
+                validation = payload.split('## 6. Validate', 1)[1].split('## 7. Deliver', 1)[0]
+                for rule in ('both automated coverage and manual testing',
+                             'manually exercise the changed behavior',
+                             'even when no human inspection is requested',
+                             'until both checks pass'):
+                    assert rule in ' '.join(validation.split()), rule
         assert not re.search(r'load (?:and follow )?(?:orchestrate|conduct|lead|produce|perform|delegate|work|delivery-\w+)', payload, re.I)
 # Both skills ship independently. Keep the complete cycle in each copy.
 def review_cycle(name):

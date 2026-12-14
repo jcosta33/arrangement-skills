@@ -65,6 +65,10 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | The third cycle still requires a fix | Verify the fix and restart from stance one. Require a complete clean cycle on the new revision. |
 | The only finding is refuted | Finish the remaining stances and run another cycle. Require zero findings across all stances. |
 | No fresh reviewer available | Review stays pending. Self-review cannot substitute. |
+| All automated checks pass and no human inspection was requested | Exercise the reviewed change manually and record the observed result separately before claiming validation. |
+| A manual check succeeds but regression coverage is missing | Close the test gap, review the revised change and repeat both checks. |
+| A command-line tool has no graphical interface | Invoke the built command with representative inputs and inspect its output and effects independently of the test suite. |
+| The changed behavior cannot be exercised after setup attempts | Record the missing manual evidence and keep validation incomplete even with green CI. |
 | The runtime demonstration exposes a defect | Repair, inspect, record the revision, review and demonstrate the revised change again. |
 | The session ends at a draft PR | Verify draft state. Do not merge or claim human acceptance. |
 | The project requires an automated merge and cleanup | Verify both using the project mechanism. Do not wait for human inspection. |

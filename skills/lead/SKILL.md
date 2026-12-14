@@ -167,16 +167,26 @@ state, exit code and shortest useful output.
 
 ## 6. Validate
 
-Run the affected path after review. Confirm the running build, package or service
-contains the intended revision. For a combined check identify every version actually
-running together. Prepare authorized fixtures, flags, accounts and test data. Run
-relevant end-to-end checks and compare observed behavior with the acceptance criteria.
-Use an inexpensive capable subagent for browser checks when available. Inspect its
-evidence yourself.
+For every behavior change, require both automated coverage and manual testing.
+Verify the reviewed revision is running. For combined checks, identify every
+version running together. Prepare authorized fixtures, flags, accounts and data.
 
-Try viable setup alternatives before asking for help. Identify unverified paths,
-what you tried and what is missing. Distinguish live behavior from simulations.
-Route defects back through implementation, inspection, review and validation.
+1. Check automated coverage against the acceptance criteria and likely failure
+   modes. Add or update tests to close gaps. Run the relevant tests, including
+   end-to-end checks where applicable, and verify the results.
+2. Separately, manually exercise the changed behavior as a user or caller would.
+   Choose the interface and tools that fit the task. Try a representative
+   scenario and relevant edge cases. Observe the actual outcome and compare it
+   with the expected result. You or a capable subagent must perform this check
+   even when no human inspection is requested. Inspect any returned evidence
+   yourself. Passing automated tests alone cannot satisfy this step.
+
+Report automated results and manual observations separately. For each manual
+check, record the revision, action, expected result and observed result. Distinguish
+live behavior from simulations. If blocked, try viable setup alternatives, then
+report what remains unverified, why and what you tried. Keep validation incomplete
+until both checks pass. Route defects and test changes back through implementation,
+inspection and review, then repeat both checks on the revised change.
 
 ## 7. Deliver
 
