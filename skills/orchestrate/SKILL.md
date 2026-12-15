@@ -16,8 +16,11 @@ absolute checkout path and branch with the brief. Stop on a mismatch. In your fi
 give the loaded skill, project and assignment ID, actual repository, absolute path, branch, verified model
 and a stable contact ID. For direct use, establish scope from the request and workspace.
 
-Where supported, name the session `Orchestrator · <area>`. Reuse the project's existing record. For each
-epic keep the outcome, owner, priority, budget, dependency, state and next action.
+Where supported, name your session `Orchestrator · <area>` at startup.
+Check it on resumption and keep it current.
+
+Reuse the project's existing record. For each epic keep the outcome, owner,
+priority, budget, dependency, state and next action.
 Check for existing work before creating a ticket. Agree what would prove the area goal
 and what would make further work unnecessary.
 
@@ -60,14 +63,19 @@ another. Report a blocker if none qualify. Never silently shift child management
 
 Select the assigned project or worktree explicitly where supported. Otherwise
 include its absolute path and verify the actual checkout before work begins.
-Give each request a stable ID. Include the project, assignment ID, checkout, branch or base, outcome,
-exclusions, dependencies, permitted actions and observable finish. Check claims and required
-reservations first. Wait for any required grant. If a launch is uncertain, find the original session before retrying.
+Give each request a stable ID. Include the project, assignment ID, checkout,
+branch or base, outcome, exclusions, dependencies, permitted actions and
+observable finish. Include the work name in every brief. Pass along the exact
+epic ID if known, even when omitted from the title. Check claims and required
+reservations first. Wait for any required grant. If a launch is uncertain, find
+the original session before retrying.
 
 At launch, resumption and repair check your own and each direct child's actual runtime
 against the host's tier ranking and owner restrictions. Explicitly select the least costly
 adequate eligible tier for coordinators. Leads run exactly one tier below frontier.
 Compare the startup report with the brief and runtime before confirming ownership.
+At startup and resumption, check each direct child's session title where visible.
+Have the child correct any drift where renaming is supported.
 Record the session, verified model and confirmation with the assignment.
 Missing evidence, a mismatch or an unavailable tier leaves the assignment pending.
 Correct the workspace or model before work starts. Never promote on failure.
@@ -85,7 +93,7 @@ Respect project controls for publication, review, merge and cleanup.
 
 For a single change without a Conductor, assign a Lead directly where project rules
 allow. Use one Lead per PR or bounded task in one repository. Track the PR
-URL and current title in the assignment record and mirror the title where supported.
+URL and exact current title in the assignment record through renames.
 Keep repairs with the same Lead and give follow-up PRs fresh Leads.
 
 ### Assignment brief

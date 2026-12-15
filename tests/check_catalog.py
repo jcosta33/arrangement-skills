@@ -12,6 +12,11 @@ if sys.flags.optimize:
 ROOT = Path(__file__).resolve().parents[1]
 receivers = {'orchestrate': ['conduct', 'lead'], 'conduct': ['lead'], 'lead': []}
 coord = set(receivers)
+session_titles = {
+    'orchestrate': 'Orchestrator · <area>',
+    'conduct': 'Conductor · <epic ID> · <epic name>',
+    'lead': 'Lead · <epic ID> · <task name>',
+}
 other = {'dissect', 'settle', 'panel', 'revolver', 'drill', 'debloat', 'despaghettify'}
 expected = coord | other
 skills = ROOT / 'skills'
@@ -45,6 +50,16 @@ for name in sorted(expected):
         assert (target / 'agents/openai.yaml').read_text() == meta
         assert (target / 'LICENSE').read_bytes() == license_bytes
         if name in coord:
+            rules = ' '.join(payload.split())
+            assert f'`{session_titles[name]}` at startup' in rules, name
+            if '<epic ID>' in session_titles[name]:
+                assert "Omit the ID and its separator if unknown or already visible in an ancestor's title" in rules, name
+            if receivers[name]:
+                assert "check each direct child's session title" in rules, name
+                assert 'even when omitted from the title' in rules, name
+            if name == 'lead':
+                assert 'replace only the task name with `#<number>: <exact PR title>`' in rules, name
+                assert 'every PR rename' in rules, name
             assert 'Assignment brief' in description and re.search(rf'\b{name}\b', description), name
             blocks = re.findall(r'^### Assignment brief\n\n((?:>[^\n]*\n)+)', payload, re.M)
             assert len(blocks) == payload.splitlines().count('### Assignment brief'), name

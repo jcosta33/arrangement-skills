@@ -15,6 +15,10 @@ These are human-executable trials, not claims that a harness selected a skill or
 | Direct Orchestrator assigns a Lead when project rules allow | Use the lead Assignment brief, verify tier, two-way communication and nesting. Record the PR title and offer closure when supported after verified completion. |
 | A subagent cannot see its runtime metadata | Accept trusted session runtime evidence from the Lead only after verification. Unknown or unverified evidence keeps edits pending. |
 | Direct explicit invocation of each coordination skill | Selected skill operates with no ancestor. |
+| Start an Orchestrator for Collaboration and a Conductor for Notifications with epic ID `NTF-7` | Titles are `Orchestrator · Collaboration` and `Conductor · NTF-7 · Notifications`. Pass `NTF-7` to the Lead. |
+| A standalone Lead for `NTF-7` starts Mute threads, opens #318 and the PR title changes | `Lead · NTF-7 · Mute threads` becomes `Lead · NTF-7 · #318: Add thread muting`, then `Lead · NTF-7 · #318: Mute thread replies` after the rename. |
+| Nest that Lead under a visible Conductor showing `NTF-7`, then resume it in a flat list | Show `Lead · #318: Mute thread replies`, then restore the ID. The parent checks the title and asks the Lead to fix any drift. |
+| Assign a Lead with no epic ID or PR to investigate latency | Use `Lead · Investigate latency`. Omit placeholders and extra separators. |
 | An implementation subagent encounters material owner choice | Route evidence, alternatives, recommendation and consequences through active parents. The highest active participant asks once via native picker with free text. |
 | Direct Lead faces same choice | Lead asks via native picker with the recommendation first, alternatives and consequences. |
 | Repeat same pending decision | No duplicate request. Continue independent work. |

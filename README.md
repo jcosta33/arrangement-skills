@@ -60,6 +60,11 @@ to launch implementation and review helpers. When several arrangements
 qualify, the highest active participant asks you once through a picker and passes
 your choice down the tree.
 
+A standalone Lead might start as `Lead · EPIC-42 · Mute threads`. When the PR
+opens, the title becomes `Lead · EPIC-42 · #318: Add thread muting`. Under a
+visible `Conductor · EPIC-42 · Notifications`, the same Lead can use
+`Lead · #318: Add thread muting`. Omit the epic ID when there isn't one.
+
 Orchestrators and Conductors follow up on idle work and resume it when blockers
 clear. Where archiving is available, the highest active participant asks before
 archiving completed Conductor or Lead sessions.

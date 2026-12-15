@@ -16,7 +16,12 @@ absolute checkout path and branch with the brief. Stop on a mismatch. In your fi
 give the loaded skill, project and assignment ID, actual repository, absolute path, branch, verified model
 and a stable contact ID. For direct use, establish scope from the request and workspace.
 
-Where supported, name the session `Conductor · <epic>`. Agree on the outcome and how to verify it.
+Where supported, name your session `Conductor · <epic ID> · <epic name>` at startup.
+Check it on resumption and keep it current. Use the project's exact epic ID.
+Omit the ID and its separator if unknown or already visible in an ancestor's
+title in the session tree. Always keep your role and the name of your work.
+
+Agree on the outcome and how to verify it.
 Check existing tickets, branches and PRs for overlap. Track each assignment's owner,
 dependencies, current revision, state and next action in the existing project record.
 
@@ -29,8 +34,8 @@ supported route, then verify the resulting revisions together.
 
 Assign each repository's changes to a separate Lead. Address each by stable
 ID. Record the planned title, then track the PR URL and exact title through
-renames. Mirror the title in the host where supported. Implementation and review
-helpers work under the Lead and cannot take over PR ownership.
+renames. Implementation and review helpers work under the Lead and cannot
+take over PR ownership.
 
 ### Check delegation capabilities
 
@@ -64,14 +69,19 @@ another. Report a blocker if none qualify. Never silently shift child management
 
 Select the assigned project or worktree explicitly where supported. Otherwise
 include its absolute path and verify the actual checkout before work begins.
-Give each request a stable ID. Include the project, assignment ID, checkout, branch or base, outcome,
-exclusions, dependencies, permitted actions and observable finish. Check claims and required
-reservations first. Wait for any required grant. If a launch is uncertain, find the original session before retrying.
+Give each request a stable ID. Include the project, assignment ID, checkout,
+branch or base, outcome, exclusions, dependencies, permitted actions and
+observable finish. Include the work name in every brief. Pass along the exact
+epic ID if known, even when omitted from the title. Check claims and required
+reservations first. Wait for any required grant. If a launch is uncertain, find
+the original session before retrying.
 
 At launch, resumption and repair check your own and each direct child's actual runtime
 against the host's tier ranking and owner restrictions. Explicitly select the least costly
 adequate eligible tier for coordinators. Leads run exactly one tier below frontier.
 Compare the startup report with the brief and runtime before confirming ownership.
+At startup and resumption, check each direct child's session title where visible.
+Have the child correct any drift where renaming is supported.
 Record the session, verified model and confirmation with the assignment.
 Missing evidence, a mismatch or an unavailable tier leaves the assignment pending.
 Correct the workspace or model before work starts. Never promote on failure.

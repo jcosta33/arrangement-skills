@@ -23,6 +23,13 @@ loaded skill, project and assignment ID, repository, absolute path, branch, veri
 model and a stable contact ID. When assigned by a parent, wait for its
 acknowledgment before starting.
 
+Where supported, name your session `Lead · <epic ID> · <task name>` at startup.
+Check it on resumption and keep it current. Use the project's exact epic ID.
+Omit the ID and its separator if unknown or already visible in an ancestor's
+title in the session tree. Always keep your role and the name of your work.
+Once a PR exists, replace only the task name with `#<number>: <exact PR title>`.
+Update it on every PR rename.
+
 ### Check delegation capabilities
 
 A subagent or a standalone session can own a role. Honor explicit placement
@@ -63,8 +70,8 @@ commit and pending edits with the previous owner’s record before acknowledging
 Leave other checkouts alone.
 
 Own one PR or bounded task in one repository. For a PR, own its description and
-repairs. Record the URL and planned then current PR title through renames.
-Mirror the title in the host where supported. Leave follow-up PRs to fresh Leads.
+repairs. Record the planned title, then keep the PR URL and exact title current
+through renames. Leave follow-up PRs to fresh Leads.
 
 ## 2. Design
 
