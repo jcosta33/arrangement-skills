@@ -69,7 +69,7 @@ for name in sorted(expected):
                 assert '### Keep work moving' in payload, name
                 assert 'verify it resumed' in ' '.join(payload.split()), name
             if name == 'lead':
-                assert '\n# Section Lead\n' in payload, name
+                assert '\n# Lead\n' in payload, name
                 steps = re.findall(r'^## (\d+)\. (.+)$', payload, re.M)
                 phases = 'Understand Design Implement Inspect Review Validate Deliver'.split()
                 assert steps == [(str(i), phase) for i, phase in enumerate(phases, 1)], steps

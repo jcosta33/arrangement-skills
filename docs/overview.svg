@@ -1,129 +1,129 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 816" width="1120" height="816" role="img" aria-labelledby="title description">
-  <title id="title">Composition · Delegation for a filtered CSV export</title>
-  <desc id="description">The Composer sets the goal. Two Orchestrators each coordinate two Conductors. Each Conductor directs two Section Leads. Each Section Lead directs implementation, runs sequential reviews and verifies the result.</desc>
+  <title id="title">Composition · Delegation for a music player</title>
+  <desc id="description">You direct two Orchestrators. Each coordinates two Conductors, each with two Leads. Each card shows the role above its session name.</desc>
   <style>
-    text { font-family: Arial, Helvetica, sans-serif; fill: #f1f3f6; text-anchor: middle }
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; fill: #eaeaea; text-anchor: middle }
     .label { font-size: 18px; font-weight: 700; letter-spacing: 2px }
-    .role { font-size: 24px; font-weight: 600 }
-    .note { font-size: 20px; fill: #bcc5cf }
-    .accent { fill: #a4c1dd }
-    .box { fill: #20252b; stroke: #515a65; stroke-width: 1.5 }
-    .link { fill: none; stroke: #94a8bc; stroke-width: 2.5; stroke-linejoin: round }
+    .role { fill: #ff994d; font-size: 22px; font-weight: 600 }
+    .accent { fill: #ff994d }
+    .note { fill: #c8c0b9; font-size: 20px }
+    .wire { fill: none; stroke: #b88868; stroke-width: 2.5; stroke-linejoin: round }
   </style>
-  <rect width="1120" height="816" rx="12" fill="#14171b"/>
+  <rect width="1120" height="816" rx="12" fill="#020100"/>
   <g class="label">
-    <path d="M37 36v10m7-16v22m7-28v34m7-26v18m7-22v26m7-18v10" fill="none" stroke="#a4c1dd" stroke-width="4" stroke-linecap="round"/>
+    <path d="M37 36v10m7-16v22m7-28v34m7-26v18m7-22v26m7-18v10" fill="none" stroke="#ff994d" stroke-width="4" stroke-linecap="round"/>
     <text x="93" y="48" class="accent" style="text-anchor:start">COMPOSITION / DELEGATION</text>
-    <text x="1085" y="48" style="text-anchor:end;fill:#bcc5cf">FILTERED CSV EXPORT</text>
+    <text x="1085" y="48" style="text-anchor:end;fill:#c8c0b9">MUSIC PLAYER</text>
   </g>
-  <path d="M34 78H1086M34 682H1086" stroke="#393f47" stroke-width="1.5"/>
+  <path d="M34 78H1086" stroke="#39332e" stroke-width="1.5"/>
 
-  <!-- Each parent has two children in this example. -->
-  <g class="link">
+  <!-- The branches show one example, with two children per parent. -->
+  <g class="wire">
     <path d="M560 173V199M288 225V199H832V225"/>
     <path d="M288 301V327M152 353V327H424V353"/>
     <path d="M832 301V327M696 353V327H968V353"/>
   </g>
   <g transform="translate(560 97)">
-    <rect class="box" x="-183" width="366" height="76" rx="6"/>
-    <text class="role" y="32">Composer · You</text>
-    <text class="note" y="59">Choose the outcome</text>
+    <rect x="-183" width="366" height="76" rx="8" fill="#27231f" stroke="#ff994d" stroke-width="1.8"/>
+    <text class="role" y="32">Composer</text>
+    <text class="note" y="59">You</text>
   </g>
   <g font-size="21" font-weight="600">
-    <path class="link" d="M50 106v54m-8-8 8 8 8-8M1070 160v-54m-8 8 8-8 8 8"/>
+    <path class="wire" d="M50 106v54m-8-8 8 8 8-8M1070 160v-54m-8 8 8-8 8 8"/>
     <text class="accent" x="192" y="128">Briefs go down</text>
     <text class="note" x="192" y="155" font-weight="400">Goals and constraints</text>
     <text class="accent" x="928" y="128">Questions go up</text>
     <text class="note" x="928" y="155" font-weight="400">Only if unresolved</text>
   </g>
   <g transform="translate(288 225)">
-    <rect class="box" x="-172" width="344" height="76" rx="6"/>
-    <text class="role" y="32">Orchestrator</text>
-    <text class="note" y="59">Export service</text>
+    <rect x="-188" width="376" height="76" rx="7" fill="#1c1917" stroke="#805435" stroke-width="1.5"/>
+    <text class="role" y="31">Orchestrator</text>
+    <text font-size="20" y="58">Playback</text>
   </g>
   <g transform="translate(832 225)">
-    <rect class="box" x="-172" width="344" height="76" rx="6"/>
-    <text class="role" y="32">Orchestrator</text>
-    <text class="note" y="59">Reporting app</text>
+    <rect x="-188" width="376" height="76" rx="7" fill="#1c1917" stroke="#805435" stroke-width="1.5"/>
+    <text class="role" y="31">Orchestrator</text>
+    <text font-size="20" y="58">Library</text>
   </g>
 
-  <!-- Filtering -->
+  <!-- Seeking -->
   <g transform="translate(152 353)">
-    <rect class="box" x="-121" width="242" height="76" rx="6"/>
-    <text class="role" y="32">Conductor</text>
-    <text class="note" y="59">Filtering</text>
+    <rect x="-126" width="252" height="76" rx="7" fill="#13110f" stroke="#5d4736" stroke-width="1.5"/>
+    <text class="role" y="31">Conductor</text>
+    <text font-size="20" y="58">Seeking</text>
   </g>
-  <path class="link" d="M152 429v20H46V613h23m-23-102h23"/>
+  <path class="wire" d="M152 429v20H46V613h23m-23-102h23"/>
   <g transform="translate(171 473)">
-    <rect class="box" x="-102" width="204" height="76" rx="6"/>
-    <text class="role" y="32">Section Lead</text>
-    <text class="note" y="59">Parse date ranges</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
+    <text class="role" y="31">Lead</text>
+    <text font-size="20" y="58">Seek by time</text>
   </g>
   <g transform="translate(171 575)">
-    <rect class="box" x="-102" width="204" height="76" rx="6"/>
-    <text class="role" y="32">Section Lead</text>
-    <text class="note" y="59">Select rows</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
+    <text class="role" y="31">Lead</text>
+    <text font-size="20" y="58">Add rewind button</text>
   </g>
 
-  <!-- CSV output -->
+  <!-- Queue -->
   <g transform="translate(424 353)">
-    <rect class="box" x="-121" width="242" height="76" rx="6"/>
-    <text class="role" y="32">Conductor</text>
-    <text class="note" y="59">CSV output</text>
+    <rect x="-126" width="252" height="76" rx="7" fill="#13110f" stroke="#5d4736" stroke-width="1.5"/>
+    <text class="role" y="31">Conductor</text>
+    <text font-size="20" y="58">Queue</text>
   </g>
-  <path class="link" d="M424 429v20H318V613h23m-23-102h23"/>
+  <path class="wire" d="M424 429v20H318V613h23m-23-102h23"/>
   <g transform="translate(443 473)">
-    <rect class="box" x="-102" width="204" height="76" rx="6"/>
-    <text class="role" y="32">Section Lead</text>
-    <text class="note" y="59">Map columns</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
+    <text class="role" y="31">Lead</text>
+    <text font-size="20" y="58">Play next</text>
   </g>
   <g transform="translate(443 575)">
-    <rect class="box" x="-102" width="204" height="76" rx="6"/>
-    <text class="role" y="32">Section Lead</text>
-    <text class="note" y="59">Escape fields</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
+    <text class="role" y="31">Lead</text>
+    <text font-size="20" y="58">Reorder songs</text>
   </g>
 
-  <!-- Report controls -->
+  <!-- Controls -->
   <g transform="translate(696 353)">
-    <rect class="box" x="-121" width="242" height="76" rx="6"/>
-    <text class="role" y="32">Conductor</text>
-    <text class="note" y="59">Report controls</text>
+    <rect x="-126" width="252" height="76" rx="7" fill="#13110f" stroke="#5d4736" stroke-width="1.5"/>
+    <text class="role" y="31">Conductor</text>
+    <text font-size="20" y="58">Search</text>
   </g>
-  <path class="link" d="M696 429v20H590V613h23m-23-102h23"/>
+  <path class="wire" d="M696 429v20H590V613h23m-23-102h23"/>
   <g transform="translate(715 473)">
-    <rect class="box" x="-102" width="204" height="76" rx="6"/>
-    <text class="role" y="32">Section Lead</text>
-    <text class="note" y="59">Add date picker</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
+    <text class="role" y="31">Lead</text>
+    <text font-size="20" y="58">Index tracks</text>
   </g>
   <g transform="translate(715 575)">
-    <rect class="box" x="-102" width="204" height="76" rx="6"/>
-    <text class="role" y="32">Section Lead</text>
-    <text class="note" y="59">Show active range</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
+    <text class="role" y="31">Lead</text>
+    <text font-size="20" y="58">Match artist names</text>
   </g>
 
-  <!-- Downloads -->
+  <!-- Playlists -->
   <g transform="translate(968 353)">
-    <rect class="box" x="-121" width="242" height="76" rx="6"/>
-    <text class="role" y="32">Conductor</text>
-    <text class="note" y="59">Downloads</text>
+    <rect x="-126" width="252" height="76" rx="7" fill="#13110f" stroke="#5d4736" stroke-width="1.5"/>
+    <text class="role" y="31">Conductor</text>
+    <text font-size="20" y="58">Playlists</text>
   </g>
-  <path class="link" d="M968 429v20H862V613h23m-23-102h23"/>
+  <path class="wire" d="M968 429v20H862V613h23m-23-102h23"/>
   <g transform="translate(987 473)">
-    <rect class="box" x="-102" width="204" height="76" rx="6"/>
-    <text class="role" y="32">Section Lead</text>
-    <text class="note" y="59">Start export</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
+    <text class="role" y="31">Lead</text>
+    <text font-size="20" y="58">Save a playlist</text>
   </g>
   <g transform="translate(987 575)">
-    <rect class="box" x="-102" width="204" height="76" rx="6"/>
-    <text class="role" y="32">Section Lead</text>
-    <text class="note" y="59">Show progress</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
+    <text class="role" y="31">Lead</text>
+    <text font-size="20" y="58">Share a playlist</text>
   </g>
 
-  <text class="label accent" x="560" y="724">INSIDE EACH SECTION LEAD’S TASK</text>
+  <path d="M34 682H1086" stroke="#39332e" stroke-width="1.5"/>
+  <text class="label accent" x="560" y="724">INSIDE EACH LEAD’S TASK</text>
   <g font-size="22">
     <text x="186" y="774">Direct implementation</text>
     <text x="560" y="774">Review one risk at a time</text>
     <text x="934" y="774">Verify the result</text>
   </g>
-  <path class="link" d="M340 766h42m-9-8 9 8-9 8M738 766h42m-9-8 9 8-9 8"/>
+  <path class="wire" d="M340 766h42m-9-8 9 8-9 8M738 766h42m-9-8 9 8-9 8"/>
 </svg>

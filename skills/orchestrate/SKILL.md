@@ -24,8 +24,8 @@ and what would make further work unnecessary.
 ## 2. Give each campaign one owner
 
 Assign a Conductor per campaign. Give them the goal, constraints and decision authority.
-Route changes through that Conductor. Leave Section Lead selection, sequencing and repairs to
-them. Count a Section Lead as assigned only after its Conductor confirms the verified tier,
+Route changes through that Conductor. Leave Lead selection, sequencing and repairs to
+them. Count a Lead as assigned only after its Conductor confirms the verified tier,
 matching workspace, two-way communication and required nesting depth.
 
 ### Check delegation capabilities
@@ -40,7 +40,7 @@ report any missing capability before waiting.
 
 Each parent must be able to launch, direct, monitor and follow up with its own
 children. Verify the required nesting depth and available capacity from the
-host's capabilities at each level. A Conductor must be able to direct Section Leads
+host's capabilities at each level. A Conductor must be able to direct Leads
 who can in turn direct implementation and review subagents. Reserve room for
 those children. Stagger assignments when capacity is tight.
 
@@ -66,7 +66,7 @@ reservations first. Wait for any required grant. If a launch is uncertain, find 
 
 At launch, resumption and repair check your own and each direct child's actual runtime
 against the host's tier ranking and owner restrictions. Explicitly select the least costly
-adequate eligible tier for coordinators. Section Leads run exactly one tier below frontier.
+adequate eligible tier for coordinators. Leads run exactly one tier below frontier.
 Compare the startup report with the brief and runtime before confirming ownership.
 Record the session, verified model and confirmation with the assignment.
 Missing evidence, a mismatch or an unavailable tier leaves the assignment pending.
@@ -76,17 +76,17 @@ Respect project controls for publication, review, merge and cleanup.
 ### Assignment brief
 
 > Before action, load and follow `conduct`. Stop and report here if unavailable.
-> Before assigning Section Leads, report the skill, project and assignment ID, actual repository,
+> Before assigning Leads, report the skill, project and assignment ID, actual repository,
 > absolute checkout, branch, verified runtime and stable contact ID. Stop on a mismatch.
 > Use [chosen arrangement and scope] for delegated roles. Pass the choice down.
 > Confirm two-way communication with me and your ability to direct your own
-> Section Leads who can manage their own subagents. Wait for my acknowledgment.
-> Verify each Section Lead's starting location and runtime before work begins.
+> Leads who can manage their own subagents. Wait for my acknowledgment.
+> Verify each Lead's starting location and runtime before work begins.
 
-For a single change without a Conductor, assign a Section Lead directly where project rules
-allow. Use one Section Lead per PR or bounded task in one repository. Track the PR
+For a single change without a Conductor, assign a Lead directly where project rules
+allow. Use one Lead per PR or bounded task in one repository. Track the PR
 URL and current title in the assignment record and mirror the title where supported.
-Keep repairs with the same Section Lead and give follow-up PRs fresh Section Leads.
+Keep repairs with the same Lead and give follow-up PRs fresh Leads.
 
 ### Assignment brief
 
@@ -132,7 +132,7 @@ progress and disclose any monitoring gap. Keep routine follow-up internal.
 ## 4. Keep the user informed
 
 Ask for a startup report, final proof and any change that needs your action.
-For a direct Section Lead, handle dependencies and handoffs yourself. Confirm the old owner
+For a direct Lead, handle dependencies and handoffs yourself. Confirm the old owner
 has stopped editing before a successor accepts the checkout, revision and pending work. Leave routine
 progress with its owner. For a status request, check current evidence with your direct
 reports. Distinguish confirmed results from last known state and unanswered requests.
@@ -164,13 +164,13 @@ Record what finished, what remains and who owns it. Report remaining risks and p
 
 ## Session closure
 
-Offer closure for user-archivable Section Lead and Conductor sessions once their
+Offer closure for user-archivable Lead and Conductor sessions once their
 outcome, handoff and required cleanup are verified. Keep participants with
 pending repairs, dependencies, monitoring or other responsibilities active.
 Report eligible sessions by stable ID and link when available. For host-managed
 subagents without an archive action, collect the result and release capacity
 after verified handoff. Exclude implementation and review helpers from the picker.
-If invoked directly as Section Lead or Conductor, include your own eligible session.
+If invoked directly as Lead or Conductor, include your own eligible session.
 
 Only the highest active participant asks the user via a native picker. Group
 completed sessions when practical. Recommend closing eligible sessions and
