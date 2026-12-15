@@ -12,7 +12,7 @@ if sys.flags.optimize:
 ROOT = Path(__file__).resolve().parents[1]
 receivers = {'orchestrate': ['conduct', 'lead'], 'conduct': ['lead'], 'lead': []}
 coord = set(receivers)
-other = {'bulletproof', 'dissect', 'settle', 'panel', 'revolver', 'drill', 'debloat', 'despaghettify'}
+other = {'dissect', 'settle', 'panel', 'revolver', 'drill', 'debloat', 'despaghettify'}
 expected = coord | other
 skills = ROOT / 'skills'
 assert {p.name for p in skills.iterdir() if p.is_dir()} == expected, 'skill inventory'
@@ -97,4 +97,4 @@ for path in [*skills.rglob('*.md'), *skills.rglob('*.yaml'), ROOT / 'README.md',
     assert '/Volumes/' not in text and '/Users/' not in text, path
 for group in ('Coordination', 'Reasoning', 'Review', 'Design and improvement'):
     assert group in readme
-print('PASS: 11 skills, metadata, links, isolation copies and active-content constraints')
+print(f'PASS: {len(expected)} skills, metadata, links, isolation copies and active-content constraints')

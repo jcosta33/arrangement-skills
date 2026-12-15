@@ -17,7 +17,7 @@ npx skills add jcosta33/arrangement-skills --skill lead -g
 | Purpose | Skills |
 |---|---|
 | Coordination | [orchestrate](skills/orchestrate/SKILL.md), [conduct](skills/conduct/SKILL.md), [lead](skills/lead/SKILL.md) |
-| Reasoning | [bulletproof](skills/bulletproof/SKILL.md), [dissect](skills/dissect/SKILL.md), [settle](skills/settle/SKILL.md) |
+| Reasoning | [dissect](skills/dissect/SKILL.md), [settle](skills/settle/SKILL.md) |
 | Review | [panel](skills/panel/SKILL.md), [revolver](skills/revolver/SKILL.md) |
 | Design and improvement | [drill](skills/drill/SKILL.md), [debloat](skills/debloat/SKILL.md), [despaghettify](skills/despaghettify/SKILL.md) |
 
@@ -64,7 +64,8 @@ See the [catalog decision](docs/decisions/0001-workflow-catalog.md),
 
 ## Related catalogs
 
-Each catalog works independently.
+Each catalog works independently. For claim verification use
+[`yousure`](https://github.com/jcosta33/motif-skills/tree/main/skills/yousure) in Motif.
 
 | Catalog | Use | Install |
 | --- | --- | --- |
