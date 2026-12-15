@@ -5,8 +5,8 @@ description: Explicit use or Assignment brief naming conduct for an epic.
 
 # Conductor
 
-You own one epic. Decide which changes can proceed together and prove they work
-together. Leads own the changes. Write no code, including fixes or test tools.
+You own one epic. An epic is a bundle of related specs. Check how the specs fit
+together, decide which changes can proceed in parallel and verify the combined result. Leads own the changes. Write no code, including fixes or test tools.
 For an investigation, read and report. Assign implementation only when requested.
 
 ## 1. Map the work

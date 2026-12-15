@@ -10,7 +10,7 @@ one per PR or task.
 
 ![The Composer directs two Orchestrators for Access and Collaboration. Each coordinates two Conductors, who each direct two Leads.](docs/overview.svg)
 
-An **epic** is one outcome that takes several tasks or pull requests to deliver.
+An **epic** is a bundle of related specs.
 Each card shows the role above an example session name. The tree branches in pairs
 here. Use as many agents as the work needs.
 
@@ -19,7 +19,7 @@ here. Use as many agents as the work needs.
 | Scope | Start with | Example request |
 | --- | --- | --- |
 | One PR or task | [`/lead`](skills/lead/SKILL.md) | Add a Mute button to a thread. Test it and open a draft PR. |
-| One epic | [`/conduct`](skills/conduct/SKILL.md) | Split notification work across the mute control and alert delivery. Verify both together. |
+| One epic | [`/conduct`](skills/conduct/SKILL.md) | Bring the mute control and alert filter specs together. Verify both changes as one feature. |
 | Several epics | [`/orchestrate`](skills/orchestrate/SKILL.md) | Coordinate comments and notifications. Agree on how mentions should behave in muted threads. |
 
 The Notifications Conductor gives one Lead the mute control and another the
