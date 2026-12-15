@@ -2,29 +2,30 @@
 
 **You’re the Composer.** You choose the outcome and where the work should stop.
 Start with the smallest team that can get you there. A single pull request usually
-needs only `$lead`.
+needs only `/lead`.
 
 You can direct **several Orchestrators**. Each Orchestrator coordinates
-**several Conductors**, one per campaign. Each Conductor directs **several Leads**,
+**several Conductors**, one per epic. Each Conductor directs **several Leads**,
 one per PR or task.
 
-![The Composer directs Playback and Library Orchestrators. Each coordinates two Conductors, who each direct two Leads. Briefs go down and unresolved questions go up.](docs/overview.svg)
+![The Composer directs two Orchestrators for Access and Collaboration. Each coordinates two Conductors, who each direct two Leads.](docs/overview.svg)
 
-Each card shows the role above an example session name. The pairs illustrate
-how work splits at each level. Team size depends on the task.
+An **epic** is one outcome that takes several tasks or pull requests to deliver.
+Each card shows the role above an example session name. The tree branches in pairs
+here. Use as many agents as the work needs.
 
 ## Coordination · Where to start
 
 | Scope | Start with | Example request |
 | --- | --- | --- |
-| One PR or task | [`$lead`](skills/lead/SKILL.md) | Add a ten-second rewind button. Test it and open a draft PR. |
-| One campaign | [`$conduct`](skills/conduct/SKILL.md) | Split seeking between the playback engine and the controls. Test them together. |
-| Several campaigns | [`$orchestrate`](skills/orchestrate/SKILL.md) | Coordinate seeking and queue changes. Make sure rewinding at the start of a song never skips to the previous one. |
+| One PR or task | [`/lead`](skills/lead/SKILL.md) | Add a Mute button to a thread. Test it and open a draft PR. |
+| One epic | [`/conduct`](skills/conduct/SKILL.md) | Split notification work across the mute control and alert delivery. Verify both together. |
+| Several epics | [`/orchestrate`](skills/orchestrate/SKILL.md) | Coordinate comments and notifications. Agree on how mentions should behave in muted threads. |
 
-The Seeking Conductor assigns one Lead to implement seeking by time and
-another to add the rewind button. The Conductor verifies that pressing the
-button changes the audio position. The Playback Orchestrator resolves any
-conflict with the Queue campaign.
+The Notifications Conductor gives one Lead the mute control and another the
+alert filter. The Conductor verifies that muting a thread stops alerts. The
+Collaboration Orchestrator coordinates with the Comments Conductor to
+resolve what happens when someone mentions a muted participant.
 
 **Briefs travel down.** Give each participant an outcome, boundaries and a way to
 tell when the job is done. **Questions travel up.** Each parent checks the evidence
@@ -36,12 +37,12 @@ decision to you through a picker.
 1. **Design and direct.** The Lead chooses the approach, gives a helper precise
    edits and reads the resulting diff. Helpers work inside the task.
 2. **Review one risk at a time.** For a typical change, choose about three distinct
-   questions. For rewind, check time bounds, queue behavior and keyboard access.
+   questions. For muting, check per-user isolation, alert delivery and keyboard access.
    Use one fresh reviewer at a time. Verify each finding and repeat until a full
    cycle produces no findings on the same revision. Adjust the count to the change.
 3. **Verify the behavior.** Run automated checks and exercise the change manually.
-   For example, rewind from six seconds into a song. Listen for the start of
-   the same song and confirm that the queue stayed in place.
+   Mute one thread, then reply from another account. Confirm that the reply
+   stays visible and alerts still arrive for other threads.
 4. **Deliver as agreed.** The endpoint might be a verified local change, a draft PR
    or a merge. The project decides which approvals count. Completing the review
    cycle alone grants no permission to merge.
@@ -99,4 +100,4 @@ Each catalog works independently. For claim verification use
 | Catalog | Use | Install |
 | --- | --- | --- |
 | [jam-skills](https://github.com/jcosta33/jam-skills) | Short conversational tasks such as judging a proposal or reporting progress. | `npx skills add jcosta33/jam-skills -g` |
-| [corpus-skills](https://github.com/jcosta33/corpus-skills) | Durable Markdown specs, audits, research and campaign plans. | `npx skills add jcosta33/corpus-skills -g` |
+| [corpus-skills](https://github.com/jcosta33/corpus-skills) | Durable Markdown specs, audits, research and epics. | `npx skills add jcosta33/corpus-skills -g` |

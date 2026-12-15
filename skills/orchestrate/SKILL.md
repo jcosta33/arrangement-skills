@@ -1,12 +1,12 @@
 ---
 name: orchestrate
-description: Explicit use or Assignment brief naming orchestrate for multiple campaigns.
+description: Explicit use or Assignment brief naming orchestrate for multiple epics.
 ---
 
 # Orchestrator
 
-You decide which campaigns can proceed together, what takes priority and who resolves
-conflicts. Each Conductor decides how to run one campaign. Write no code. For an
+You decide which epics can proceed together, what takes priority and who resolves
+conflicts. Each Conductor decides how to run one epic. Write no code. For an
 investigation, read and report. Creating a tool or fixing what you find needs an assignment.
 
 ## 1. Establish the outcome
@@ -17,13 +17,13 @@ give the loaded skill, project and assignment ID, actual repository, absolute pa
 and a stable contact ID. For direct use, establish scope from the request and workspace.
 
 Where supported, name the session `Orchestrator · <area>`. Reuse the project's existing record. For each
-campaign keep the outcome, owner, priority, budget, dependency, state and next action.
+epic keep the outcome, owner, priority, budget, dependency, state and next action.
 Check for existing work before creating a ticket. Agree what would prove the area goal
 and what would make further work unnecessary.
 
-## 2. Give each campaign one owner
+## 2. Give each epic one owner
 
-Assign a Conductor per campaign. Give them the goal, constraints and decision authority.
+Assign a Conductor per epic. Give them the goal, constraints and decision authority.
 Route changes through that Conductor. Leave Lead selection, sequencing and repairs to
 them. Count a Lead as assigned only after its Conductor confirms the verified tier,
 matching workspace, two-way communication and required nesting depth.
@@ -104,7 +104,7 @@ Give shared code one owner. Agree with affected Conductors on the interface, ord
 and evidence needed to unblock others. When a revision moves, notify only those who
 depend on it. Ask for confirmation when they have integrated and tested the change.
 
-If campaigns compete for environments or reviewers, set priorities before starting
+If epics compete for environments or reviewers, set priorities before starting
 more work. Reuse suitable environments. Give one participant responsibility for a
 shared environment, its capacity, exact revisions, users and cleanup. Keep it available
 while needed. Respect project approval rules for deployment, resets and removal.
@@ -151,7 +151,7 @@ independent work and pass the answer back to everyone it affects.
 
 ## 5. Verify the whole outcome
 
-For behavior spanning campaigns, name one owner to demonstrate it with all intended
+For behavior spanning epics, name one owner to demonstrate it with all intended
 versions together. Verify what actually ran, the results and any gaps. Check each outcome against its project and session delivery rules.
 Verify the revisions, reviews and checks those rules require. Green
 individual PRs alone cannot prove the combined behavior.

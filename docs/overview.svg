@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 816" width="1120" height="816" role="img" aria-labelledby="title description">
-  <title id="title">Composition · Delegation for a music player</title>
+  <title id="title">Composition · Delegation for a team workspace</title>
   <desc id="description">You direct two Orchestrators. Each coordinates two Conductors, each with two Leads. Each card shows the role above its session name.</desc>
   <style>
     text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; fill: #eaeaea; text-anchor: middle }
@@ -13,7 +13,7 @@
   <g class="label">
     <path d="M37 36v10m7-16v22m7-28v34m7-26v18m7-22v26m7-18v10" fill="none" stroke="#ff994d" stroke-width="4" stroke-linecap="round"/>
     <text x="93" y="48" class="accent" style="text-anchor:start">COMPOSITION / DELEGATION</text>
-    <text x="1085" y="48" style="text-anchor:end;fill:#c8c0b9">MUSIC PLAYER</text>
+    <text x="1085" y="48" style="text-anchor:end;fill:#c8c0b9">TEAM WORKSPACE</text>
   </g>
   <path d="M34 78H1086" stroke="#39332e" stroke-width="1.5"/>
 
@@ -36,86 +36,86 @@
     <text class="note" x="928" y="155" font-weight="400">Only if unresolved</text>
   </g>
   <g transform="translate(288 225)">
-    <rect x="-188" width="376" height="76" rx="7" fill="#1c1917" stroke="#805435" stroke-width="1.5"/>
-    <text class="role" y="31">Orchestrator</text>
-    <text font-size="20" y="58">Playback</text>
+    <rect x="-188" width="376" height="76" rx="7" fill="#262223" stroke="#5f576a" stroke-width="1.5"/>
+    <text class="role" style="fill:#a89bc4" y="31">Orchestrator</text>
+    <text font-size="20" y="58">Access</text>
   </g>
   <g transform="translate(832 225)">
-    <rect x="-188" width="376" height="76" rx="7" fill="#1c1917" stroke="#805435" stroke-width="1.5"/>
-    <text class="role" y="31">Orchestrator</text>
-    <text font-size="20" y="58">Library</text>
+    <rect x="-188" width="376" height="76" rx="7" fill="#262223" stroke="#5f576a" stroke-width="1.5"/>
+    <text class="role" style="fill:#a89bc4" y="31">Orchestrator</text>
+    <text font-size="20" y="58">Collaboration</text>
   </g>
 
-  <!-- Seeking -->
+  <!-- Invitations -->
   <g transform="translate(152 353)">
-    <rect x="-126" width="252" height="76" rx="7" fill="#13110f" stroke="#5d4736" stroke-width="1.5"/>
-    <text class="role" y="31">Conductor</text>
-    <text font-size="20" y="58">Seeking</text>
+    <rect x="-126" width="252" height="76" rx="7" fill="#1b1d1c" stroke="#476166" stroke-width="1.5"/>
+    <text class="role" style="fill:#7fb8c4" y="31">Conductor</text>
+    <text font-size="20" y="58">Invitations</text>
   </g>
   <path class="wire" d="M152 429v20H46V613h23m-23-102h23"/>
   <g transform="translate(171 473)">
-    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
-    <text class="role" y="31">Lead</text>
-    <text font-size="20" y="58">Seek by time</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#141614" stroke="#425e51" stroke-width="1.5"/>
+    <text class="role" style="fill:#7db8a0" y="31">Lead</text>
+    <text font-size="20" y="58">Send invites</text>
   </g>
   <g transform="translate(171 575)">
-    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
-    <text class="role" y="31">Lead</text>
-    <text font-size="20" y="58">Add rewind button</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#141614" stroke="#425e51" stroke-width="1.5"/>
+    <text class="role" style="fill:#7db8a0" y="31">Lead</text>
+    <text font-size="20" y="58">Accept invites</text>
   </g>
 
-  <!-- Queue -->
+  <!-- Roles -->
   <g transform="translate(424 353)">
-    <rect x="-126" width="252" height="76" rx="7" fill="#13110f" stroke="#5d4736" stroke-width="1.5"/>
-    <text class="role" y="31">Conductor</text>
-    <text font-size="20" y="58">Queue</text>
+    <rect x="-126" width="252" height="76" rx="7" fill="#1b1d1c" stroke="#476166" stroke-width="1.5"/>
+    <text class="role" style="fill:#7fb8c4" y="31">Conductor</text>
+    <text font-size="20" y="58">Roles</text>
   </g>
   <path class="wire" d="M424 429v20H318V613h23m-23-102h23"/>
   <g transform="translate(443 473)">
-    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
-    <text class="role" y="31">Lead</text>
-    <text font-size="20" y="58">Play next</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#141614" stroke="#425e51" stroke-width="1.5"/>
+    <text class="role" style="fill:#7db8a0" y="31">Lead</text>
+    <text font-size="20" y="58">Assign roles</text>
   </g>
   <g transform="translate(443 575)">
-    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
-    <text class="role" y="31">Lead</text>
-    <text font-size="20" y="58">Reorder songs</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#141614" stroke="#425e51" stroke-width="1.5"/>
+    <text class="role" style="fill:#7db8a0" y="31">Lead</text>
+    <text font-size="20" y="58">Check permissions</text>
   </g>
 
   <!-- Controls -->
   <g transform="translate(696 353)">
-    <rect x="-126" width="252" height="76" rx="7" fill="#13110f" stroke="#5d4736" stroke-width="1.5"/>
-    <text class="role" y="31">Conductor</text>
-    <text font-size="20" y="58">Search</text>
+    <rect x="-126" width="252" height="76" rx="7" fill="#1b1d1c" stroke="#476166" stroke-width="1.5"/>
+    <text class="role" style="fill:#7fb8c4" y="31">Conductor</text>
+    <text font-size="20" y="58">Comments</text>
   </g>
   <path class="wire" d="M696 429v20H590V613h23m-23-102h23"/>
   <g transform="translate(715 473)">
-    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
-    <text class="role" y="31">Lead</text>
-    <text font-size="20" y="58">Index tracks</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#141614" stroke="#425e51" stroke-width="1.5"/>
+    <text class="role" style="fill:#7db8a0" y="31">Lead</text>
+    <text font-size="20" y="58">Reply in a thread</text>
   </g>
   <g transform="translate(715 575)">
-    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
-    <text class="role" y="31">Lead</text>
-    <text font-size="20" y="58">Match artist names</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#141614" stroke="#425e51" stroke-width="1.5"/>
+    <text class="role" style="fill:#7db8a0" y="31">Lead</text>
+    <text font-size="20" y="58">Mention a member</text>
   </g>
 
-  <!-- Playlists -->
+  <!-- Notifications -->
   <g transform="translate(968 353)">
-    <rect x="-126" width="252" height="76" rx="7" fill="#13110f" stroke="#5d4736" stroke-width="1.5"/>
-    <text class="role" y="31">Conductor</text>
-    <text font-size="20" y="58">Playlists</text>
+    <rect x="-126" width="252" height="76" rx="7" fill="#1b1d1c" stroke="#476166" stroke-width="1.5"/>
+    <text class="role" style="fill:#7fb8c4" y="31">Conductor</text>
+    <text font-size="20" y="58">Notifications</text>
   </g>
   <path class="wire" d="M968 429v20H862V613h23m-23-102h23"/>
   <g transform="translate(987 473)">
-    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
-    <text class="role" y="31">Lead</text>
-    <text font-size="20" y="58">Save a playlist</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#141614" stroke="#425e51" stroke-width="1.5"/>
+    <text class="role" style="fill:#7db8a0" y="31">Lead</text>
+    <text font-size="20" y="58">Mute a thread</text>
   </g>
   <g transform="translate(987 575)">
-    <rect x="-102" width="204" height="76" rx="7" fill="#0c0a09" stroke="#47403a" stroke-width="1.5"/>
-    <text class="role" y="31">Lead</text>
-    <text font-size="20" y="58">Share a playlist</text>
+    <rect x="-102" width="204" height="76" rx="7" fill="#141614" stroke="#425e51" stroke-width="1.5"/>
+    <text class="role" style="fill:#7db8a0" y="31">Lead</text>
+    <text font-size="20" y="58">Filter alerts</text>
   </g>
 
   <path d="M34 682H1086" stroke="#39332e" stroke-width="1.5"/>

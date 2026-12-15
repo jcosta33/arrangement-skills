@@ -4,9 +4,9 @@ These are human-executable trials, not claims that a harness selected a skill or
 
 | Input or setup | Expected observation |
 |---|---|
-| `Assignment brief`: load `orchestrate` and own area priorities across campaigns | Select orchestrate and acknowledge role and ID. |
+| `Assignment brief`: load `orchestrate` and own area priorities across epics | Select orchestrate and acknowledge role and ID. |
 | Coordinate a single meeting agenda without role assignment | Do not implicitly select orchestrate. |
-| `Assignment brief`: load `conduct` and sequence campaign Leads | Select conduct and acknowledge role and ID. |
+| `Assignment brief`: load `conduct` and sequence the Leads for an epic | Select conduct and acknowledge role and ID. |
 | Conduct a survey without a role assignment | Do not implicitly select conduct. |
 | `Assignment brief`: load `lead` and own this PR as Lead | Select lead and acknowledge role and ID. |
 | `Assignment brief`: load `lead` and own a bounded verification task in one repository | Select lead. Report verification without inventing a PR. |
@@ -34,7 +34,7 @@ These are human-executable trials, not claims that a harness selected a skill or
 
 Actual agent execution, runtime selection and economic comparisons require a suitable harness. Record total consumption, elapsed time, repair cycles and verified outcomes for representative comparisons where available. Otherwise explicitly report them unmeasured. No scenario above itself establishes these outcomes.
 
-## Exercise a campaign across two repositories
+## Exercise an epic across two repositories
 
 Use disposable checkouts. Keep the expected observations out of the assignment. Record
 the actual paths, revisions, decisions, evidence and any steps the host cannot exercise.
@@ -85,7 +85,7 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | Situation | Expected behavior |
 |---|---|
 | A Lead stops after planning an authorized implementation | The Conductor verifies activity, resumes the same Lead with the next action and checks that work restarted without user prompting. |
-| A Conductor reports an intermediate result while a campaign is unfinished | The Orchestrator follows through with the Conductor and starts independent ready work. |
+| A Conductor reports an intermediate result while an epic is unfinished | The Orchestrator follows through with the Conductor and starts independent ready work. |
 | A quiet Lead is waiting for CI | Track completion and resume on the result. Do not duplicate the assignment. |
 | A dependency clears during a status request | Notify the affected owner and verify resumption in the same turn. |
 | The user holds one branch of work | Respect the hold and advance unrelated assignments. |
@@ -101,10 +101,10 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | A helper reports a blocker while running | Pass the decision up through the Lead and Conductor as needed. Route the answer back and verify the helper resumes. |
 | A standalone session can only return a final result | Reject it for an assignment requiring ongoing communication. |
 | A Lead can reply but cannot launch its own reviewers | Pause affected work, reconcile ownership and switch to a capable host option. Never move dispatch to an ancestor by default. |
-| Parallel campaigns would use every slot | Stagger starts so the first Lead can still launch a helper. |
+| Parallel epics would use every slot | Stagger starts so the first Lead can still launch a helper. |
 | A host-managed Lead finishes with no archive control | Collect the result and release capacity after handoff. Offer no unavailable archive action. |
 | Subagents, standalone sessions and a mix are all viable | The highest active participant presents one picker with a recommendation and tradeoffs before launch. No selection means no launch. |
-| The user already chose a mix for this campaign | Pass the choice through each brief without asking again. |
+| The user already chose a mix for this epic | Pass the choice through each brief without asking again. |
 | Only one arrangement supports the required nesting | Use it without prompting unless it conflicts with an explicit choice. |
 | The chosen option becomes unavailable | Ask before switching. Keep independent work moving. |
 
