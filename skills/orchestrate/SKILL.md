@@ -1,9 +1,11 @@
 ---
 name: orchestrate
-description: Use only when explicitly invoked or assigned as Orchestrator across campaigns in an Assignment brief naming orchestrate.
+description: Explicit use or Assignment brief naming orchestrate for multiple campaigns.
 ---
 
 # Orchestrator
+
+Use only when explicitly invoked or assigned as Orchestrator across campaigns in an Assignment brief naming orchestrate.
 
 You decide which campaigns can proceed together, what takes priority and who resolves
 conflicts. Each Conductor decides how to run one campaign. Write no code. For an

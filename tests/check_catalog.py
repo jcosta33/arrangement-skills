@@ -27,7 +27,12 @@ for name in sorted(expected):
     payload = (folder / 'SKILL.md').read_text()
     front = payload.split('---', 2)[1]
     assert re.search(r'^name: ' + name + r'$', front, re.M), name
-    assert re.search(r'^description: .+', front, re.M), name
+    description = next(line.removeprefix('description: ') for line in front.splitlines()
+                       if line.startswith('description: '))
+    assert 0 < len(description) <= 96, name
+    if name in other:
+        assert description.startswith('Manual only. '), name
+        assert f'the user explicitly invokes {name} by name' in payload, name
     assert ('disable-model-invocation: true' in front) == (name in other), name
     assert (folder / 'LICENSE').read_bytes() == license_bytes, f'{name}: license notice'
     meta = (folder / 'agents/openai.yaml').read_text()
@@ -41,7 +46,6 @@ for name in sorted(expected):
         assert (target / 'agents/openai.yaml').read_text() == meta
         assert (target / 'LICENSE').read_bytes() == license_bytes
         if name in coord:
-            description = next(line for line in front.splitlines() if line.startswith('description:'))
             assert 'Assignment brief' in description and re.search(rf'\b{name}\b', description), name
             blocks = re.findall(r'^### Assignment brief\n\n((?:>[^\n]*\n)+)', payload, re.M)
             assert len(blocks) == payload.splitlines().count('### Assignment brief'), name

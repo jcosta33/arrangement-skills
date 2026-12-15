@@ -1,4 +1,4 @@
-# Arrangement skills
+# Composition skills
 
 Use a workflow to design a change, investigate a claim, review a patch or coordinate
 several agents. Each skill works independently. Invoke it by name using your client's syntax.
@@ -8,8 +8,8 @@ several agents. Each skill works independently. Invoke it by name using your cli
 Install the catalog globally or pick one skill.
 
 ```sh
-npx skills add jcosta33/arrangement-skills -g
-npx skills add jcosta33/arrangement-skills --skill lead -g
+npx skills add jcosta33/composition-skills -g
+npx skills add jcosta33/composition-skills --skill lead -g
 ```
 
 ## Catalog
@@ -65,9 +65,9 @@ See the [catalog decision](docs/decisions/0001-workflow-catalog.md),
 ## Related catalogs
 
 Each catalog works independently. For claim verification use
-[`yousure`](https://github.com/jcosta33/motif-skills/tree/main/skills/yousure) in Motif.
+[`yousure`](https://github.com/jcosta33/jam-skills/tree/main/skills/yousure) in Jam.
 
 | Catalog | Use | Install |
 | --- | --- | --- |
-| [motif-skills](https://github.com/jcosta33/motif-skills) | Short conversational tasks such as judging a proposal or reporting progress. | `npx skills add jcosta33/motif-skills -g` |
+| [jam-skills](https://github.com/jcosta33/jam-skills) | Short conversational tasks such as judging a proposal or reporting progress. | `npx skills add jcosta33/jam-skills -g` |
 | [corpus-skills](https://github.com/jcosta33/corpus-skills) | Durable Markdown specs, audits, research and campaign plans. | `npx skills add jcosta33/corpus-skills -g` |

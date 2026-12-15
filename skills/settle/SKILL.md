@@ -1,10 +1,14 @@
 ---
 name: settle
-description: Resolve ambiguity that stops work, by direct evidence first and by a structured choice only for what the user owns. Use only when the user asks to resolve a technical question, conflicting evidence, or an unmade choice that blocks the work. Do not use to answer the user's own factual questions.
+description: Manual only. Resolve a decision blocking work.
 disable-model-invocation: true
 ---
 
 # Settle
+
+Use only when the user explicitly invokes settle by name. Otherwise stop.
+
+Resolve ambiguity that stops work, by direct evidence first and by a structured choice only for what the user owns. Use only when the user asks to resolve a technical question, conflicting evidence, or an unmade choice that blocks the work. Do not use to answer the user's own factual questions.
 
 1. Restate the question without the answer the asker seems to prefer, and say what evidence would
    decide it. Decide on that evidence before weighing the preference.

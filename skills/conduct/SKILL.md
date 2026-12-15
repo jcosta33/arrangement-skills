@@ -1,9 +1,11 @@
 ---
 name: conduct
-description: Use only when explicitly invoked or assigned as Conductor for a campaign in an Assignment brief naming conduct. Ordinary requests to conduct an investigation do not assign this role.
+description: Explicit use or Assignment brief naming conduct for a campaign.
 ---
 
 # Conductor
+
+Use only when explicitly invoked or assigned as Conductor for a campaign in an Assignment brief naming conduct. Ordinary requests to conduct an investigation do not assign this role.
 
 You own one campaign. Decide which changes can proceed together and prove they work
 together. Section Leads own the changes. Write no code, including fixes or test tools.

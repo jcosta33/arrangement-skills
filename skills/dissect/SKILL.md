@@ -1,10 +1,14 @@
 ---
 name: dissect
-description: Trace one code path to closure, proving every entry, caller, branch, state change, and effect. Use only when the user asks who calls this, what reaches or touches it, how it flows, whether it is dead code, or to figure out what is really happening in some code. Do not use to check claims or assumptions, or to map a whole area.
+description: Manual only. Trace one code path end to end.
 disable-model-invocation: true
 ---
 
 # Dissect
+
+Use only when the user explicitly invokes dissect by name. Otherwise stop.
+
+Trace one code path to closure, proving every entry, caller, branch, state change, and effect. Use only when the user asks who calls this, what reaches or touches it, how it flows, whether it is dead code, or to figure out what is really happening in some code. Do not use to check claims or assumptions, or to map a whole area.
 
 1. Freeze one question and the repository state.
 2. Find every entry: API, command, route, event, job, callback, registry, generated binding, and

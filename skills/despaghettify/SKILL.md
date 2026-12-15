@@ -1,10 +1,14 @@
 ---
 name: despaghettify
-description: Analyze or refactor tangled code while preserving behavior. Use only when the user asks to untangle dense expressions, simplify branching, or separate mixed responsibilities in existing code. Exclude prose and changes to product behavior.
+description: Manual only. Untangle code and preserve behavior.
 disable-model-invocation: true
 ---
 
 # Despaghettify
+
+Use only when the user explicitly invokes despaghettify by name. Otherwise stop.
+
+Analyze or refactor tangled code while preserving behavior. Use only when the user asks to untangle dense expressions, simplify branching, or separate mixed responsibilities in existing code. Exclude prose and changes to product behavior.
 
 1. Inspect the named code or the current diff. Identify the decision a reader struggles to follow
    or the rule a maintainer has to change in multiple places. For an analysis request, report the
