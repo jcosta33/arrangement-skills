@@ -4,7 +4,14 @@
 Start with the smallest team that can get you there. A single pull request usually
 needs only `$lead`.
 
-![The Composer gives an Orchestrator the outcome. Conductors coordinate the export engine and reporting interface. Each Section Lead directs implementation and review. Unresolved decisions travel back up.](docs/overview.svg)
+You can direct **several Orchestrators**. Each Orchestrator coordinates
+**several Conductors**, one per campaign. Each Conductor directs **several
+Section Leads**, one per PR or task.
+
+![One Composer directs two Orchestrators for the export service and reporting app. Each Orchestrator coordinates two Conductors, and each Conductor directs two Section Leads.](docs/overview.svg)
+
+*This example shows two children per branch so you can see how the roles
+fit together. Choose the number at each level to suit the work.*
 
 ## Coordination · Where to start
 
@@ -14,9 +21,10 @@ needs only `$lead`.
 | One campaign | [`$conduct`](skills/conduct/SKILL.md) | Split export work across the API and UI. Verify that the downloaded rows match the report. |
 | Several campaigns | [`$orchestrate`](skills/orchestrate/SKILL.md) | Coordinate the export engine rollout with the reporting redesign. Agree on the filter contract before either ships. |
 
-The diagram shows the full tree, with one example task per campaign. The
-Orchestrator sets priorities across campaigns. Each Conductor assigns tasks,
-keeps them moving and checks how the results work together.
+For example, the Filtering Conductor splits the work between two Section Leads.
+One parses the date range and the other selects matching rows. Their Conductor
+checks the result across both changes. The Export Service Orchestrator coordinates
+filtering with CSV output.
 
 **Briefs travel down.** Give each participant an outcome, boundaries and a way to
 tell when the job is done. **Questions travel up.** Each parent checks the evidence

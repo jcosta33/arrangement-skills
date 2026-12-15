@@ -1,48 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 714" width="960" height="714" role="img" aria-label="Delegation for a filtered CSV export">
-<title>Delegation for a filtered CSV export</title>
-<rect x="0" y="0" width="960" height="714" rx="22" fill="#101a2d"/>
-<path d="M35 36v10" stroke="#96bcff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M42 30v22" stroke="#96bcff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M49 24v34" stroke="#96bcff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M56 32v18" stroke="#96bcff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M63 28v26" stroke="#96bcff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M70 36v10" stroke="#96bcff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<text x="89" y="48" fill="#96bcff" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="start" letter-spacing="2">COMPOSITION   /   DELEGATION</text>
-<text x="924" y="48" fill="#bfcbe0" font-family="Arial, sans-serif" font-size="17" font-weight="700" text-anchor="end" letter-spacing="2">FILTERED CSV EXPORT</text>
-<path d="M34 80H926" stroke="#50627e" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M480 176V306M252 332V323Q252 306 269 306H691Q708 306 708 323V332M252 414V456M708 414V456" stroke="#bfcbe0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<path d="M252 538V556Q252 570 236 570H154Q137 570 137 587V598M252 538V556Q252 570 268 570H352Q369 570 369 587V598" stroke="#bfcbe0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<rect x="311" y="98" width="338" height="82" rx="13" fill="#f9f6ed"/>
-<text x="480" y="132" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0">Composer  ·  You</text>
-<text x="480" y="160" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0">Choose the outcome</text>
-<rect x="311" y="209" width="338" height="82" rx="13" fill="#96bcff"/>
-<text x="480" y="243" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0">Orchestrator</text>
-<text x="480" y="271" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0">Coordinate campaigns</text>
-<text x="42" y="142" fill="#96bcff" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="start" letter-spacing="0">Briefs go down</text>
-<text x="42" y="171" fill="#bfcbe0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" text-anchor="start" letter-spacing="0">Goals and constraints</text>
-<path d="M47 191V266m-9 -10 9 10 9 -10" stroke="#96bcff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<text x="918" y="222" fill="#ffcf78" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" text-anchor="end" letter-spacing="0">Questions go up</text>
-<text x="918" y="251" fill="#bfcbe0" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" text-anchor="end" letter-spacing="0">Only if still unresolved</text>
-<path d="M912 191V114m-9 10 9 -10 9 10" stroke="#ffcf78" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
-<rect x="68" y="332" width="368" height="82" rx="13" fill="#7ee4be"/>
-<text x="252" y="366" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0">Conductor</text>
-<text x="252" y="394" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0">Export engine</text>
-<rect x="68" y="456" width="368" height="82" rx="13" fill="#ffcf78"/>
-<text x="252" y="490" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0">Section Lead</text>
-<text x="252" y="518" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0">Apply date filters</text>
-<rect x="524" y="332" width="368" height="82" rx="13" fill="#7ee4be"/>
-<text x="708" y="366" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0">Conductor</text>
-<text x="708" y="394" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0">Reporting interface</text>
-<rect x="524" y="456" width="368" height="82" rx="13" fill="#ffcf78"/>
-<text x="708" y="490" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0">Section Lead</text>
-<text x="708" y="518" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0">Add the export control</text>
-<rect x="32" y="598" width="210" height="82" rx="13" fill="#ff9778"/>
-<text x="137" y="632" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0">Implement</text>
-<text x="137" y="660" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0">Directed edits</text>
-<rect x="264" y="598" width="210" height="82" rx="13" fill="#ff9778"/>
-<text x="369" y="632" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0">Review</text>
-<text x="369" y="660" fill="#101a2d" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" text-anchor="middle" letter-spacing="0">One at a time</text>
-<text x="522" y="620" fill="#f9f6ed" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0">Inside each Section Lead’s task</text>
-<text x="522" y="650" fill="#bfcbe0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" text-anchor="start" letter-spacing="0">The lead directs helpers, judges findings</text>
-<text x="522" y="675" fill="#bfcbe0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" text-anchor="start" letter-spacing="0">and verifies the behavior.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 816" width="1120" height="816" role="img" aria-labelledby="title description">
+  <title id="title">Composition · Delegation for a filtered CSV export</title>
+  <desc id="description">The Composer sets the goal. Two Orchestrators each coordinate two Conductors. Each Conductor directs two Section Leads. Each Section Lead directs implementation, runs sequential reviews and verifies the result.</desc>
+  <style>
+    text { font-family: Arial, Helvetica, sans-serif; fill: #f1f3f6; text-anchor: middle }
+    .label { font-size: 18px; font-weight: 700; letter-spacing: 2px }
+    .role { font-size: 24px; font-weight: 600 }
+    .note { font-size: 20px; fill: #bcc5cf }
+    .accent { fill: #a4c1dd }
+    .box { fill: #20252b; stroke: #515a65; stroke-width: 1.5 }
+    .link { fill: none; stroke: #94a8bc; stroke-width: 2.5; stroke-linejoin: round }
+  </style>
+  <rect width="1120" height="816" rx="12" fill="#14171b"/>
+  <g class="label">
+    <path d="M37 36v10m7-16v22m7-28v34m7-26v18m7-22v26m7-18v10" fill="none" stroke="#a4c1dd" stroke-width="4" stroke-linecap="round"/>
+    <text x="93" y="48" class="accent" style="text-anchor:start">COMPOSITION / DELEGATION</text>
+    <text x="1085" y="48" style="text-anchor:end;fill:#bcc5cf">FILTERED CSV EXPORT</text>
+  </g>
+  <path d="M34 78H1086M34 682H1086" stroke="#393f47" stroke-width="1.5"/>
+
+  <!-- Each parent has two children in this example. -->
+  <g class="link">
+    <path d="M560 173V199M288 225V199H832V225"/>
+    <path d="M288 301V327M152 353V327H424V353"/>
+    <path d="M832 301V327M696 353V327H968V353"/>
+  </g>
+  <g transform="translate(560 97)">
+    <rect class="box" x="-183" width="366" height="76" rx="6"/>
+    <text class="role" y="32">Composer · You</text>
+    <text class="note" y="59">Choose the outcome</text>
+  </g>
+  <g font-size="21" font-weight="600">
+    <path class="link" d="M50 106v54m-8-8 8 8 8-8M1070 160v-54m-8 8 8-8 8 8"/>
+    <text class="accent" x="192" y="128">Briefs go down</text>
+    <text class="note" x="192" y="155" font-weight="400">Goals and constraints</text>
+    <text class="accent" x="928" y="128">Questions go up</text>
+    <text class="note" x="928" y="155" font-weight="400">Only if unresolved</text>
+  </g>
+  <g transform="translate(288 225)">
+    <rect class="box" x="-172" width="344" height="76" rx="6"/>
+    <text class="role" y="32">Orchestrator</text>
+    <text class="note" y="59">Export service</text>
+  </g>
+  <g transform="translate(832 225)">
+    <rect class="box" x="-172" width="344" height="76" rx="6"/>
+    <text class="role" y="32">Orchestrator</text>
+    <text class="note" y="59">Reporting app</text>
+  </g>
+
+  <!-- Filtering -->
+  <g transform="translate(152 353)">
+    <rect class="box" x="-121" width="242" height="76" rx="6"/>
+    <text class="role" y="32">Conductor</text>
+    <text class="note" y="59">Filtering</text>
+  </g>
+  <path class="link" d="M152 429v20H46V613h23m-23-102h23"/>
+  <g transform="translate(171 473)">
+    <rect class="box" x="-102" width="204" height="76" rx="6"/>
+    <text class="role" y="32">Section Lead</text>
+    <text class="note" y="59">Parse date ranges</text>
+  </g>
+  <g transform="translate(171 575)">
+    <rect class="box" x="-102" width="204" height="76" rx="6"/>
+    <text class="role" y="32">Section Lead</text>
+    <text class="note" y="59">Select rows</text>
+  </g>
+
+  <!-- CSV output -->
+  <g transform="translate(424 353)">
+    <rect class="box" x="-121" width="242" height="76" rx="6"/>
+    <text class="role" y="32">Conductor</text>
+    <text class="note" y="59">CSV output</text>
+  </g>
+  <path class="link" d="M424 429v20H318V613h23m-23-102h23"/>
+  <g transform="translate(443 473)">
+    <rect class="box" x="-102" width="204" height="76" rx="6"/>
+    <text class="role" y="32">Section Lead</text>
+    <text class="note" y="59">Map columns</text>
+  </g>
+  <g transform="translate(443 575)">
+    <rect class="box" x="-102" width="204" height="76" rx="6"/>
+    <text class="role" y="32">Section Lead</text>
+    <text class="note" y="59">Escape fields</text>
+  </g>
+
+  <!-- Report controls -->
+  <g transform="translate(696 353)">
+    <rect class="box" x="-121" width="242" height="76" rx="6"/>
+    <text class="role" y="32">Conductor</text>
+    <text class="note" y="59">Report controls</text>
+  </g>
+  <path class="link" d="M696 429v20H590V613h23m-23-102h23"/>
+  <g transform="translate(715 473)">
+    <rect class="box" x="-102" width="204" height="76" rx="6"/>
+    <text class="role" y="32">Section Lead</text>
+    <text class="note" y="59">Add date picker</text>
+  </g>
+  <g transform="translate(715 575)">
+    <rect class="box" x="-102" width="204" height="76" rx="6"/>
+    <text class="role" y="32">Section Lead</text>
+    <text class="note" y="59">Show active range</text>
+  </g>
+
+  <!-- Downloads -->
+  <g transform="translate(968 353)">
+    <rect class="box" x="-121" width="242" height="76" rx="6"/>
+    <text class="role" y="32">Conductor</text>
+    <text class="note" y="59">Downloads</text>
+  </g>
+  <path class="link" d="M968 429v20H862V613h23m-23-102h23"/>
+  <g transform="translate(987 473)">
+    <rect class="box" x="-102" width="204" height="76" rx="6"/>
+    <text class="role" y="32">Section Lead</text>
+    <text class="note" y="59">Start export</text>
+  </g>
+  <g transform="translate(987 575)">
+    <rect class="box" x="-102" width="204" height="76" rx="6"/>
+    <text class="role" y="32">Section Lead</text>
+    <text class="note" y="59">Show progress</text>
+  </g>
+
+  <text class="label accent" x="560" y="724">INSIDE EACH SECTION LEAD’S TASK</text>
+  <g font-size="22">
+    <text x="186" y="774">Direct implementation</text>
+    <text x="560" y="774">Review one risk at a time</text>
+    <text x="934" y="774">Verify the result</text>
+  </g>
+  <path class="link" d="M340 766h42m-9-8 9 8-9 8M738 766h42m-9-8 9 8-9 8"/>
 </svg>
