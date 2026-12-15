@@ -1,14 +1,12 @@
 ---
 name: panel
-description: Manual only. Compare options independently.
+description: Compare options independently.
 disable-model-invocation: true
 ---
 
 # Panel
 
-Use only when the user explicitly invokes panel by name. Otherwise stop.
-
-Recommend one option after independent analyses of real alternatives. Use only when the user asks which option to pick, X or Y, or what you recommend between approaches for a consequential technical, product, or operational choice. Do not use when evidence already decides it or the user has stated a decision.
+Compare consequential options through independent analyses. If the evidence settles the question or the user has already decided, state that decision and stop.
 
 List the options, always including keeping the current behaviour, and name each recorded decision
 (ADR, agent rule, past commit) that already bears on the choice. An option that reverses a recorded

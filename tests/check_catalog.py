@@ -30,9 +30,8 @@ for name in sorted(expected):
     description = next(line.removeprefix('description: ') for line in front.splitlines()
                        if line.startswith('description: '))
     assert 0 < len(description) <= 96, name
-    if name in other:
-        assert description.startswith('Manual only. '), name
-        assert f'the user explicitly invokes {name} by name' in payload, name
+    assert not description.startswith('Manual only.'), name
+    assert 'Use only when' not in payload.split('---', 2)[2].strip().split('\n\n')[1], name
     assert ('disable-model-invocation: true' in front) == (name in other), name
     assert (folder / 'LICENSE').read_bytes() == license_bytes, f'{name}: license notice'
     meta = (folder / 'agents/openai.yaml').read_text()
@@ -74,6 +73,10 @@ for name in sorted(expected):
                 steps = re.findall(r'^## (\d+)\. (.+)$', payload, re.M)
                 phases = 'Understand Design Implement Inspect Review Validate Deliver'.split()
                 assert steps == [(str(i), phase) for i, phase in enumerate(phases, 1)], steps
+                inspection = payload.split('## 4. Inspect', 1)[1].split('## 5. Review', 1)[0]
+                for rule in ('hidden failures', 'suppressed tests', 'out-of-scope edits',
+                             'Preserve unrelated work', 'authorization before directing a revert'):
+                    assert rule in ' '.join(inspection.split()), rule
                 validation = payload.split('## 6. Validate', 1)[1].split('## 7. Deliver', 1)[0]
                 for rule in ('both automated coverage and manual testing',
                              'manually exercise the changed behavior',

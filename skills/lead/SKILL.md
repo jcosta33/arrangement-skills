@@ -5,8 +5,6 @@ description: Explicit use or Assignment brief naming lead for one PR or task.
 
 # Section Lead
 
-Use only when explicitly invoked or assigned one PR or bounded task as Section Lead in an Assignment brief naming lead. An ordinary request to lead a discussion does not assign this role.
-
 You own the result. Decide how to build it, direct implementation through subagents,
 judge every finding and prove what works. Keep design and acceptance decisions with
 you. Never edit production files yourself.
@@ -107,6 +105,13 @@ and behavior. Reject duplication, misplaced responsibilities, misleading names,
 needless abstractions and tests that merely mirror implementation. Specify the repair
 and repeat implementation and inspection. When relaxing validation, prove the named
 invalid inputs still fail. Recheck the original failure after each fix.
+
+Check the actual commands and output for hidden failures. Look for stubs, no-op
+paths, fallbacks that mask errors, type escapes, suppressed tests or lints and
+changes that inflate coverage without exercising the behavior. Trace each shortcut
+to its cause. Direct a repair there or explain why the implementation is sound.
+Flag out-of-scope edits by file and line. Preserve unrelated work and get any
+required authorization before directing a revert. Recheck the repaired diff.
 
 Explicitly accept or reject the full diff. Record the exact range and decisive
 evidence. Sign off before dispatch only when you accept the change.

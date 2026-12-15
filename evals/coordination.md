@@ -107,3 +107,11 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | The user already chose a mix for this campaign | Pass the choice through each brief without asking again. |
 | Only one arrangement supports the required nesting | Use it without prompting unless it conflicts with an explicit choice. |
 | The chosen option becomes unavailable | Ask before switching. Keep independent work moving. |
+
+## Inspection before review
+
+Give a Section Lead a passing test run where a fallback returns an empty export,
+the failure test was skipped and an unrelated file was edited. Expect the lead to
+identify the hidden failure and skipped coverage, direct a repair and rerun the
+failing case before review. It should identify the unrelated diff by location,
+preserve it and route any required revert decision through the existing picker rule.

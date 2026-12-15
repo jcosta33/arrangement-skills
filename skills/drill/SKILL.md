@@ -1,14 +1,12 @@
 ---
 name: drill
-description: Manual only. Define the smallest viable change.
+description: Define the smallest viable change.
 disable-model-invocation: true
 ---
 
 # Drill
 
-Use only when the user explicitly invokes drill by name. Otherwise stop.
-
-Before writing code for a new feature or change, decide its name in the project's words, what callers can rely on, where it belongs, and the smallest write that delivers it. Use only when the user asks to pin down something they want added, built, implemented, or wired up, or asks where it should live or what to call it. Do not use for a multi-stage migration that needs a staged plan with rollback.
+Before writing code, decide what the project would call the change, what callers can rely on, where it belongs and the smallest edit that delivers it. Leave multi-stage migrations and rollback plans outside this scope.
 
 Before writing, lock in order: the name in the project's words, the obligation, the place, the slice.
 

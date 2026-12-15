@@ -1,14 +1,12 @@
 ---
 name: debloat
-description: Manual only. Tighten prose without losing facts.
+description: Tighten prose without losing facts.
 disable-model-invocation: true
 ---
 
 # Debloat
 
-Use only when the user explicitly invokes debloat by name. Otherwise stop.
-
-Tighten supplied prose without losing any fact, rule, or warning. Use only when the user asks to tighten, trim, or cut padding from a document, instruction file, or message. Do not use for source code, commit messages, or forms a repository prescribes.
+Tighten documents, instructions and messages. Preserve every fact, rule and warning. Leave source code, commit messages and required repository forms alone.
 
 1. Before editing, list every fact, rule, command, identifier, warning, and required heading the text
    carries.

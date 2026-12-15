@@ -1,7 +1,61 @@
 # Composition skills
 
-Use a workflow to design a change, investigate a claim, review a patch or coordinate
-several agents. Each skill works independently. Invoke it by name using your client's syntax.
+**You’re the Composer.** You choose the outcome and where the work should stop.
+Start with the smallest team that can get you there. A single pull request usually
+needs only `$lead`.
+
+![The Composer gives an Orchestrator the outcome. Conductors coordinate the export engine and reporting interface. Each Section Lead directs implementation and review. Unresolved decisions travel back up.](docs/overview.svg)
+
+## Coordination · Where to start
+
+| Scope | Start with | Example request |
+| --- | --- | --- |
+| One PR or task | [`$lead`](skills/lead/SKILL.md) | Make the CSV honor the date filter. Test it and open a draft PR. |
+| One campaign | [`$conduct`](skills/conduct/SKILL.md) | Split export work across the API and UI. Verify that the downloaded rows match the report. |
+| Several campaigns | [`$orchestrate`](skills/orchestrate/SKILL.md) | Coordinate the export engine rollout with the reporting redesign. Agree on the filter contract before either ships. |
+
+The diagram shows the full tree, with one example task per campaign. The
+Orchestrator sets priorities across campaigns. Each Conductor assigns tasks,
+keeps them moving and checks how the results work together.
+
+**Briefs travel down.** Give each participant an outcome, boundaries and a way to
+tell when the job is done. **Questions travel up.** Each parent checks the evidence
+and resolves what it can. Only the highest active participant brings a remaining
+decision to you through a picker.
+
+## Inside a Section Lead’s task
+
+1. **Design and direct.** The Section Lead chooses the approach, gives a helper precise
+   edits and reads the resulting diff. Helpers work inside the task.
+2. **Review one risk at a time.** For a typical change, choose about three distinct
+   questions. For the export, check date boundaries, access to rows and CSV escaping.
+   Use one fresh reviewer at a time. Verify each finding and repeat until a full
+   cycle produces no findings on the same revision. Adjust the count to the change.
+3. **Verify the behavior.** Run automated checks and exercise the change manually.
+   For example, filter a report, download the CSV and compare the rows, including
+   records just outside the date range.
+4. **Deliver as agreed.** The endpoint might be a verified local change, a draft PR
+   or a merge. The project decides which approvals count. Completing the review
+   cycle alone grants no permission to merge.
+
+<details>
+<summary>How assignments, sessions and subagents work</summary>
+
+Only the coordination skills accept an `Assignment brief` naming the exact receiving
+skill. An ordinary coding request leaves the role unassigned. Invoke all other
+workflows by name.
+
+Conductors and Section Leads can use standalone sessions or subagents. Parents
+and children need two-way communication and enough nesting depth for the Section
+Lead to launch implementation and review helpers. When several arrangements
+qualify, the highest active participant asks you once through a picker and passes
+your choice down the tree.
+
+Orchestrators and Conductors follow up on idle work and resume it when blockers
+clear. Where archiving is available, the highest active participant asks before
+archiving completed Conductor or Section Lead sessions.
+
+</details>
 
 ## Install
 
@@ -12,48 +66,15 @@ npx skills add jcosta33/composition-skills -g
 npx skills add jcosta33/composition-skills --skill lead -g
 ```
 
-## Catalog
+## Other workflows
+
+Use these independently, even when you're working alone.
 
 | Purpose | Skills |
-|---|---|
-| Coordination | [orchestrate](skills/orchestrate/SKILL.md), [conduct](skills/conduct/SKILL.md), [lead](skills/lead/SKILL.md) |
-| Reasoning | [dissect](skills/dissect/SKILL.md), [settle](skills/settle/SKILL.md) |
-| Review | [panel](skills/panel/SKILL.md), [revolver](skills/revolver/SKILL.md) |
-| Design and improvement | [drill](skills/drill/SKILL.md), [debloat](skills/debloat/SKILL.md), [despaghettify](skills/despaghettify/SKILL.md) |
-
-## Choose the smallest team
-
-- Use `$lead` for one PR or bounded task. The Section Lead designs the change, directs implementation through subagents, reviews one risk at a time and validates the result.
-- Use `$conduct` for a campaign. The Conductor assigns Section Leads and checks that their changes work together.
-- Use `$orchestrate` across campaigns. The Orchestrator sets priorities and resolves shared dependencies.
-
-Only these three skills can also start from a role assignment. Include an `Assignment brief`
-block naming the exact receiving skill. An ordinary coding request does not assign a Section Lead.
-The remaining workflows require explicit invocation.
-
-As Composer, the user sets intent and makes the final decisions. Delivery follows the project and
-session instructions. A verified local change, a draft PR and a merged change are
-different possible endpoints. Use the one the assignment calls for.
-
-Both `lead` and `revolver` use three distinct review stances for a typical
-medium change. Adjust the count to the risks. Run one fresh reviewer at a time
-until a complete cycle finds nothing on the same revision.
-
-A complete review and a project approval answer separate questions. The Section Lead
-checks the change and runs independent review. The project identifies who may
-approve and which verdicts count for delivery. A draft handoff can leave formal
-approval to a later reviewer. No delivery tool is required by these skills.
-
-Conductors and Section Leads can run as subagents or standalone sessions. Each
-parent and child must be able to exchange messages during work. Each parent
-must be able to launch and direct its own children through the required depth.
-Allow capacity for the Section Lead’s implementation and review subagents.
-When multiple arrangements qualify, ask the user once via a native picker
-before launch. Pass their choice down the tree and respect its scope.
-
-Orchestrators and Conductors keep authorized work moving, follow up on idle
-sessions and resume work when blockers clear. The highest active participant
-asks through a picker before archiving completed Section Lead or Conductor sessions where the host supports it.
+| --- | --- |
+| Reasoning | [dissect](skills/dissect/SKILL.md) traces a code path end to end. [settle](skills/settle/SKILL.md) resolves a decision blocking work. |
+| Review | [panel](skills/panel/SKILL.md) compares options independently. [revolver](skills/revolver/SKILL.md) reviews one risk at a time using the cycle above. |
+| Design and improvement | [drill](skills/drill/SKILL.md) defines the smallest viable change. [debloat](skills/debloat/SKILL.md) tightens prose. [despaghettify](skills/despaghettify/SKILL.md) untangles code while preserving behavior. |
 
 ## Verify
 

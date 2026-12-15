@@ -1,14 +1,12 @@
 ---
 name: revolver
-description: Manual only. Review one risk at a time.
+description: Review one risk at a time.
 disable-model-invocation: true
 ---
 
 # Revolver
 
-Use only when the user explicitly invokes revolver by name. Otherwise stop.
-
-Review code, diffs, plans, or documents through a sequential rotation of fresh reviewers, one risk stance at a time, resolving every finding before the next reviewer. Use only when the user asks to review this top to bottom, for an adversarial, skeptical, or thorough review, or to tear it apart. Do not use to check a single claim.
+Review a change or document one risk at a time. Give each risk to a fresh reviewer and resolve every finding before the next review. Keep single-claim verification separate.
 
 Stay within the review request. Review alone grants no authority to edit, publish,
 approve or merge. For a review-only request, return confirmed findings to the
