@@ -34,12 +34,17 @@ matching workspace, two-way communication and required nesting depth.
 ### Check delegation capabilities
 
 A subagent or a standalone session can own a role. Honor explicit placement
-instructions. At each level verify two-way communication while work is active.
-The child must be able to raise a blocker and receive a reply or change of
-direction before it finishes. Use the startup report and parent's acknowledgment
-to confirm the channel. A final result alone is insufficient. As the parent,
-send the acknowledgment promptly once the startup checks pass. As the child,
-report any missing capability before waiting.
+instructions. Use stable IDs. Agree on the direct parent, where to send
+reports and replies, an authorized fallback and when to check back. Verify
+two-way communication with the startup report. The parent must receive it,
+acknowledge or correct it promptly and verify the child proceeds. Stay with
+the exchange until it works or a specific blocker is reported. Both sides
+must be able to send and receive while work is in progress.
+
+A local reply counts only if the parent receives or retrieves it. If contact
+fails or a reply is overdue, inspect the other session and use the fallback.
+A shared record works only if both sides actively check it. Escalate broken
+contact through a working route. Respect the host’s messaging permissions.
 
 Each parent must be able to launch, direct, monitor and follow up with its own
 children. Verify the required nesting depth and available capacity from the
@@ -90,6 +95,9 @@ Respect project controls for publication, review, merge and cleanup.
 > Confirm two-way communication with me and your ability to direct your own
 > Leads who can manage their own subagents. Wait for my acknowledgment.
 > Verify each Lead's starting location and runtime before work begins.
+> Report to [parent ID] via [channel] at startup, on material changes or blockers
+> and at completion. Check back by [deadline]. If contact fails, use [fallback].
+> Keep watch until I accept any unfinished handoff.
 
 For a single change without a Conductor, assign a Lead directly where project rules
 allow. Use one Lead per PR or bounded task in one repository. Track the PR
@@ -104,7 +112,10 @@ Keep repairs with the same Lead and give follow-up PRs fresh Leads.
 > Use [chosen arrangement and scope] for delegated roles. Pass the choice down.
 > Confirm two-way communication with me and your ability to direct your own
 > implementation and review subagents. Wait for my acknowledgment before starting.
-> Stop if the repository or required worktree differs. Report blockers and final proof here.
+> Stop if the repository or required worktree differs.
+> Report to [parent ID] via [channel] at startup, on material changes or blockers
+> and at completion. Check back by [deadline]. If contact fails, use [fallback].
+> Keep watch until I accept any unfinished handoff.
 
 ## 3. Settle dependencies and capacity
 
@@ -119,27 +130,41 @@ while needed. Respect project approval rules for deployment, resets and removal.
 
 ### Keep work moving
 
-Own progress until the agreed outcome is verified or every remaining path is
-blocked. At startup, on resumption, after each report or dependency change and
-before waiting or finishing, check the work record and your direct sessions.
-Give every unfinished task an owner and a next action. Start ready work within
-capacity and resume affected owners as soon as a dependency clears. A status
-report or an idle session is no reason to wait for the user to say “continue”.
+**Report up.** If assigned, send your direct parent blockers, decisions needed,
+changes that affect others, cleared dependencies and final proof as they happen.
+At each agreed checkpoint and before yielding unfinished work, send the
+assignment, what changed, evidence, who acts next and when. Confirm receipt of
+blockers and handoffs by a reply or visible action. A verified automatic
+return suffices for final proof. Keep routine logs local.
 
-If a session stops short, check its latest evidence and any active operation.
-Resolve what you can, send the same owner a concrete next step and verify it
-resumed. Silence alone does not establish inactivity. Reconcile ownership before
-reassigning. Keep independent work moving and respect explicit holds, scope
-and delivery limits. Never invent work to keep a finished session busy.
+**Follow through.** At startup, on resumption, after each report, dependency
+change or timeout and before ending a turn, check every unfinished direct
+assignment. Read new messages and results, including those from idle children.
+Check live operations before intervening. Acknowledge handoffs, resolve what
+you can, relay material changes up and send decisions down. If work stopped
+early, use the host’s resume action on the same owner with a concrete next
+step and verify it resumed. Sending a message alone may leave it idle.
+Respect holds and capacity. Advance independent work. Reconcile ownership
+before reassigning.
 
-For each genuine wait, record the blocker, who can clear it and what triggers
-resumption. Use completion notifications or schedule a bounded recheck with
-the available tools. If neither is available, stay engaged while you can check
-progress and disclose any monitoring gap. Keep routine follow-up internal.
+**Keep watch.** Record one owner, a trigger and a next check time for each
+wait. Use the host’s wait until an event or that deadline. Every return,
+including a timeout or one child finishing, ends that wait. Act on the result
+and wait again for outstanding work. A running child or a note to check later
+cannot guarantee another turn. Before ending a turn with work open, verify
+what will wake you or have another active participant explicitly take over
+monitoring. Otherwise stay in the wait loop. If monitoring is impossible,
+escalate the gap immediately through the decision route.
+
+**Stop** only when you have verified and reported the agreed outcome or when
+all remaining work needs a decision raised with the user. Resume on the answer.
+A status request leaves authorized work in force unless the user pauses or
+changes it.
 
 ## 4. Keep the user informed
 
-Ask for a startup report, final proof and any change that needs your action.
+Keep internal check-ins out of user updates. When a Conductor falls silent,
+check its latest work and restore contact before assuming the epic is blocked.
 For a direct Lead, handle dependencies and handoffs yourself. Confirm the old owner
 has stopped editing before a successor accepts the checkout, revision and pending work. Leave routine
 progress with its owner. For a status request, check current evidence with your direct

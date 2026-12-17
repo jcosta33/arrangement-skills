@@ -33,12 +33,17 @@ Update it on every PR rename.
 ### Check delegation capabilities
 
 A subagent or a standalone session can own a role. Honor explicit placement
-instructions. At each level verify two-way communication while work is active.
-The child must be able to raise a blocker and receive a reply or change of
-direction before it finishes. Use the startup report and parent's acknowledgment
-to confirm the channel. A final result alone is insufficient. As the parent,
-send the acknowledgment promptly once the startup checks pass. As the child,
-report any missing capability before waiting.
+instructions. Use stable IDs. Agree on the direct parent, where to send
+reports and replies, an authorized fallback and when to check back. Verify
+two-way communication with the startup report. The parent must receive it,
+acknowledge or correct it promptly and verify the child proceeds. Stay with
+the exchange until it works or a specific blocker is reported. Both sides
+must be able to send and receive while work is in progress.
+
+A local reply counts only if the parent receives or retrieves it. If contact
+fails or a reply is overdue, inspect the other session and use the fallback.
+A shared record works only if both sides actively check it. Escalate broken
+contact through a working route. Respect the host’s messaging permissions.
 
 Each parent must be able to launch, direct, monitor and follow up with its own
 children. Verify the required nesting depth and available capacity from the
@@ -87,7 +92,9 @@ Keep stable project, assignment and request IDs. Reconcile uncertain launches be
 retrying. Start an embedded subagent with only the relevant context and an explicit
 model exactly one tier below your verified runtime.
 
-> Stay read-only. Report [IDs], actual repository, absolute checkout, branch and
+> Stay read-only. Send startup, blockers and results to [Lead ID] via [channel].
+> Check back by [deadline]. If contact fails, use [fallback].
+> Report [IDs], actual repository, absolute checkout, branch and
 > available runtime evidence. Compare them with [target and required tier]. Stop
 > on a mismatch. Wait for my authorization before editing, including on repair or resume.
 
@@ -215,12 +222,44 @@ include secrets. Keep the environment available as agreed.
 
 ## Throughout the assignment
 
-Continue through the agreed endpoint without waiting for another prompt.
-When blocked, tell your parent what must change and what you can still do.
-Resume when cleared. Report after startup when asked, when a parent needs to
-act and when finished.
-Lead with what changed and what is needed. Report shared interface changes with
-the commit and affected callers. Keep routine details with the work.
+### Keep work moving
+
+**Report up.** If assigned, send your direct parent blockers, decisions needed,
+changes that affect others, cleared dependencies and final proof as they happen.
+At each agreed checkpoint and before yielding unfinished work, send the
+assignment, what changed, evidence, who acts next and when. Confirm receipt of
+blockers and handoffs by a reply or visible action. A verified automatic
+return suffices for final proof. Keep routine logs local.
+
+**Follow through.** At startup, on resumption, after each report, dependency
+change or timeout and before ending a turn, check every unfinished direct
+assignment. Read new messages and results, including those from idle children.
+Check live operations before intervening. Acknowledge handoffs, resolve what
+you can, relay material changes up and send decisions down. If work stopped
+early, use the host’s resume action on the same owner with a concrete next
+step and verify it resumed. Sending a message alone may leave it idle.
+Respect holds and capacity. Advance independent work. Reconcile ownership
+before reassigning.
+
+**Keep watch.** Record one owner, a trigger and a next check time for each
+wait. Use the host’s wait until an event or that deadline. Every return,
+including a timeout or one child finishing, ends that wait. Act on the result
+and wait again for outstanding work. A running child or a note to check later
+cannot guarantee another turn. Before ending a turn with work open, verify
+what will wake you or have another active participant explicitly take over
+monitoring. Otherwise stay in the wait loop. If monitoring is impossible,
+escalate the gap immediately through the decision route.
+
+**Stop** only when you have verified and reported the agreed outcome or when
+all remaining work needs a decision raised with the user. Resume on the answer.
+A status request leaves authorized work in force unless the user pauses or
+changes it.
+
+Apply this to implementation and review helpers too. Give each reviewer a
+return route and check-in deadline. Report shared interface changes with the
+commit and affected callers.
+
+### Resolve decisions
 
 If all answers lead to the same authorized next step, take it. Check instructions,
 decisions, source, tests and primary evidence first. Make reversible choices within
