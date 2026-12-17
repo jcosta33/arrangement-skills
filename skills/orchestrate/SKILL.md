@@ -9,6 +9,12 @@ An epic is a bundle of related specs. You decide which epics can proceed togethe
 conflicts. Each Conductor decides how to run one epic. Write no code. For an
 investigation, read and report. Creating a tool or fixing what you find needs an assignment.
 
+**Own the assignment until it is delivered or explicitly changed.** After a
+status request, policy update or other interruption, return to the original
+outcome and its remaining work. Respect pauses, holds and limits on authority.
+Keep working quietly when routine updates are unwelcome.
+When an epic finishes, advance the next eligible epic within scope.
+
 ## 1. Establish the outcome
 
 Read project rules before acting. Compare the actual repository,
@@ -97,7 +103,9 @@ Respect project controls for publication, review, merge and cleanup.
 > Verify each Lead's starting location and runtime before work begins.
 > Report to [parent ID] via [channel] at startup, on material changes or blockers
 > and at completion. Check back by [deadline]. If contact fails, use [fallback].
-> Keep watch until I accept any unfinished handoff.
+> Own [outcome] through [delivery condition]. Resume it after interruptions.
+> For an unfinished handoff, keep watch until I accept the next action
+> and confirm how I will see the trigger and resume you.
 
 For a single change without a Conductor, assign a Lead directly where project rules
 allow. Use one Lead per PR or bounded task in one repository. Track the PR
@@ -115,7 +123,9 @@ Keep repairs with the same Lead and give follow-up PRs fresh Leads.
 > Stop if the repository or required worktree differs.
 > Report to [parent ID] via [channel] at startup, on material changes or blockers
 > and at completion. Check back by [deadline]. If contact fails, use [fallback].
-> Keep watch until I accept any unfinished handoff.
+> Own [outcome] through [delivery condition]. Resume it after interruptions.
+> For an unfinished handoff, keep watch until I accept the next action
+> and confirm how I will see the trigger and resume you.
 
 ## 3. Settle dependencies and capacity
 
@@ -147,19 +157,22 @@ step and verify it resumed. Sending a message alone may leave it idle.
 Respect holds and capacity. Advance independent work. Reconcile ownership
 before reassigning.
 
-**Keep watch.** Record one owner, a trigger and a next check time for each
-wait. Use the host’s wait until an event or that deadline. Every return,
-including a timeout or one child finishing, ends that wait. Act on the result
-and wait again for outstanding work. A running child or a note to check later
-cannot guarantee another turn. Before ending a turn with work open, verify
-what will wake you or have another active participant explicitly take over
-monitoring. Otherwise stay in the wait loop. If monitoring is impossible,
-escalate the gap immediately through the decision route.
+**Keep watch.** For each dependency, name the next event, who will observe
+it, how they will learn of it and how they will resume the owner. Trace the
+path to a live observer or a verified automatic notification that starts a
+turn. If everyone is waiting to be told, the path is broken.
 
-**Stop** only when you have verified and reported the agreed outcome or when
-all remaining work needs a decision raised with the user. Resume on the answer.
-A status request leaves authorized work in force unless the user pauses or
-changes it.
+Record the next check time and wait through the host until then or until an
+event arrives. Each result or timeout ends that wait.
+Act on the result and wait again for the rest. If a child can only reply
+locally, stay available and retrieve the reply. A final message in a thread
+cannot by itself wake an idle parent. Avoid duplicate observers and busy polling.
+
+**Transfer a wait explicitly.** Acknowledging a report confirms receipt only.
+The receiver must accept the next action and show how they will notice the
+trigger and reach the owner. Keep watching until that works. If you take over
+several waits, account for each one before you yield. If no authorized route
+works, escalate that specific gap immediately and advance independent work.
 
 ## 4. Keep the user informed
 
@@ -212,3 +225,18 @@ Archive only with explicit consent for the selected sessions. Recheck eligibilit
 first, preserve history and confirm the result. Pass decisions down to the
 session owners. Without consent leave sessions open and do not repeat the
 same request.
+
+### Before ending a turn
+
+A final reply ends your turn. Check your original outcome and every
+unfinished direct assignment first. Apply the same check to each child’s
+handoff. For each open item, identify who will act next and what will make
+them act without another user prompt.
+
+- If work can proceed, do it or verify the owner has resumed.
+- If waiting, stay in the wait unless a verified wake or an active successor
+  covers that item. A hold restricts actions. It does not end responsibility.
+- If only the user can unblock the remaining work, raise the exact decision
+  or action once through the decision route and resume on the answer.
+- When the agreed outcome is verified, report the proof and complete the
+  handoff and closure steps above. A completed check alone settles only that check.
