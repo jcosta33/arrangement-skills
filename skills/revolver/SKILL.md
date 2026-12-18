@@ -17,8 +17,12 @@ the cycle. Review a repair after publication with the cycle's scoped re-runs.
 
 ### Review cycle
 
-1. Freeze the target. For a change of medium size and complexity, start with three
-   stances. Use fewer for a narrow diff and more for broader or riskier work.
+1. Freeze the target. Scale stances with size and risk. Risk is what a mistake
+   would cost, such as a broken security boundary, lost data or a bypassed
+   required check, and how far it would spread. For a change of medium size and
+   risk, start with three stances. A small, low-risk change, such as a deletion,
+   a docs edit or a mechanical rename, needs one, or none where the project
+   already requires an independent review. Use more for broad or risky work.
    Derive them from the actual change, requirements, callers and failure modes.
    Give each stance one distinct question that concrete breakage can decide, such
    as what still running breaks or which live test was dropped. Merge overlapping
@@ -30,10 +34,13 @@ the cycle. Review a repair after publication with the cycle's scoped re-runs.
    or only the repair diff on a scoped re-run. Record your assessment privately.
    Investigate your own concerns even if reviewers miss them.
 2. Run stances strictly sequentially. For each stance, start a fresh independent
-   subagent on the cheapest adequate permitted model. Prefer different models
-   across stances when equally suitable. Reusing a model is fine. Verify the
-   runtime. Give only the exact target, neutral requirements, rules and one
-   question. Withhold prior reports and your conclusions. Ask which change would
+   subagent on the cheapest adequate permitted model, below your own tier, and
+   the lowest available for a simple check. Prefer different models across
+   stances when equally suitable. Reusing a model is fine. Verify the runtime.
+   Reviewers execute your judgment. Give only the exact target, neutral
+   requirements, rules, the probes you chose (inputs, states and the observable
+   failure to look for) and one question for anything else. Name one scratch
+   folder outside the checkout and remove it once the cycle finishes. Withhold prior reports and your conclusions. Ask which change would
    make the relevant check fail and whether the check observes the claimed result.
    Use authorized isolated probes on committed work where applicable. A check
    that still passes after the behavior breaks needs investigation.

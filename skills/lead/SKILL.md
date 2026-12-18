@@ -93,7 +93,7 @@ another. Report a blocker if none qualify. Never silently shift child management
 
 Verify your actual runtime is exactly one tier below frontier against host metadata
 and owner restrictions. Repeat on resumption and repair. Missing or mismatched
-evidence leaves the assignment pending. Never promote a model after failure.
+evidence leaves the assignment pending. Never promote your own model after failure.
 
 For code changes use the assigned isolated worktree or create one from the agreed
 base when authorized. Confirm its path before edits. On handoff, reconcile the last
@@ -116,7 +116,11 @@ line of direction. A new abstraction needs boundaries, callers and failure cases
 Check claims, required reservations and prior attempts. Wait for any required grant.
 Keep stable project, assignment and request IDs. Reconcile uncertain launches before
 retrying. Start an embedded subagent with only the relevant context and an explicit
-model exactly one tier below your verified runtime.
+model. Authors and reviewers execute; you decide the design, the stances and which
+findings matter. Choose the cheapest model that can do the task, the lowest
+available for simple or mechanical work. Never use your own tier or higher for
+authoring or review. Step up one tier only after a failure caused by capability,
+never to your own tier.
 
 > Stay read-only. Send startup, blockers and results to [Lead ID] via [channel].
 > Check back by [deadline]. If contact fails, use [fallback].
@@ -135,16 +139,20 @@ Once verified, give self-contained instructions proportional to the task.
 > using [ordered edits, exact locations, pattern and reason]. Preserve [constraints].
 > Stay within [scope]. Demonstrate a behavior gap before fixing it. Check [callers,
 > generated outputs and commands] against [expected results]. Commit only as authorized
-> here [permission]. Stop affected work and return evidence if the source contradicts
-> the plan or the scope must change. Do not redesign, publish, approve or ask the user.
-> Return changed files, revision, results, skipped checks and blockers.
+> here [permission]. Keep scratch files in [folder outside the checkout]. Stop affected
+> work and return evidence if the source contradicts the plan or the scope must change.
+> Do not redesign, publish, approve or ask the user. Return changed files, revision,
+> results, skipped checks, blockers and, for each removed or rewritten test case,
+> where its behavior is covered now or why that behavior no longer exists.
 
 ## 4. Inspect
 
 Read the complete committed diff, including tests and generated changes. Check scope
 and behavior. Reject duplication, misplaced responsibilities, misleading names,
-needless abstractions and tests that merely mirror implementation. Specify the repair
-and repeat implementation and inspection. When relaxing validation, prove the named
+needless abstractions and tests that merely mirror implementation. When tests are
+removed or rewritten, check the author's account of every removed case against the
+diff. A live behavior that lost its test without replacement is a defect. Specify the
+repair and repeat implementation and inspection. When relaxing validation, prove the named
 invalid inputs still fail. Recheck the original failure after each fix.
 
 Check the actual commands and output for hidden failures. Look for stubs, no-op
@@ -165,13 +173,18 @@ approval validity separately through the project's own mechanism.
 
 Run the cycle below on the committed, unpublished head, within project rules.
 Stance reports are private evidence for you, not the repository's review.
-Return verified defects to implementation, then inspect the repaired change and
+You approve each repair and an implementation subagent makes it, including
+review and CI fixes. Return verified defects to implementation, then inspect the repaired change and
 continue the cycle. Publish only after the cycle finishes.
 
 ### Review cycle
 
-1. Freeze the target. For a change of medium size and complexity, start with three
-   stances. Use fewer for a narrow diff and more for broader or riskier work.
+1. Freeze the target. Scale stances with size and risk. Risk is what a mistake
+   would cost, such as a broken security boundary, lost data or a bypassed
+   required check, and how far it would spread. For a change of medium size and
+   risk, start with three stances. A small, low-risk change, such as a deletion,
+   a docs edit or a mechanical rename, needs one, or none where the project
+   already requires an independent review. Use more for broad or risky work.
    Derive them from the actual change, requirements, callers and failure modes.
    Give each stance one distinct question that concrete breakage can decide, such
    as what still running breaks or which live test was dropped. Merge overlapping
@@ -183,10 +196,13 @@ continue the cycle. Publish only after the cycle finishes.
    or only the repair diff on a scoped re-run. Record your assessment privately.
    Investigate your own concerns even if reviewers miss them.
 2. Run stances strictly sequentially. For each stance, start a fresh independent
-   subagent on the cheapest adequate permitted model. Prefer different models
-   across stances when equally suitable. Reusing a model is fine. Verify the
-   runtime. Give only the exact target, neutral requirements, rules and one
-   question. Withhold prior reports and your conclusions. Ask which change would
+   subagent on the cheapest adequate permitted model, below your own tier, and
+   the lowest available for a simple check. Prefer different models across
+   stances when equally suitable. Reusing a model is fine. Verify the runtime.
+   Reviewers execute your judgment. Give only the exact target, neutral
+   requirements, rules, the probes you chose (inputs, states and the observable
+   failure to look for) and one question for anything else. Name one scratch
+   folder outside the checkout and remove it once the cycle finishes. Withhold prior reports and your conclusions. Ask which change would
    make the relevant check fail and whether the check observes the claimed result.
    Use authorized isolated probes on committed work where applicable. A check
    that still passes after the behavior breaks needs investigation.
@@ -334,7 +350,8 @@ independent work.
 ## Session closure
 
 Offer closure for user-archivable Lead and Conductor sessions once their
-outcome, handoff and required cleanup are verified. Keep participants with
+outcome, handoff and required cleanup are verified. Remove the scratch folders
+you named in briefs. Keep participants with
 pending repairs, dependencies, monitoring or other responsibilities active.
 Report eligible sessions by stable ID and link when available. For host-managed
 subagents without an archive action, collect the result and release capacity

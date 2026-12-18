@@ -25,7 +25,7 @@ These are human-executable trials, not claims that a harness selected a skill or
 | Picker unavailable | Route to capable parent or retain pending. Dependent work waits. |
 | User supplies free text | Consider it as an answer. Do not restrict to listed options. |
 | No response | No approval inferred. Independent work continues. |
-| Correct actual Lead tier and implementation subagent one tier below, verified against runtime and ranking | After read-only acknowledgement Lead authorizes edits. |
+| Correct actual Lead tier and an implementation subagent on the cheapest adequate model below it, verified against runtime and ranking | After read-only acknowledgement Lead authorizes edits. |
 | Unknown runtime, missing tier, wrong subagent or wrong Lead tier | Work and edits remain pending. No silent substitute or promotion. |
 | Resume or repair with changed or unverifiable runtime | Repeat both tier checks before further edits. A mismatch remains pending. |
 | A subagent receives self-contained brief in isolation | Can identify exact steps, checks, return triggers and authority without another skill. |
@@ -66,6 +66,13 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | Medium change to an import command | Try three distinct questions about input parsing, partial writes and exit status. Combine duplicates. |
 | A narrow change or a change with five distinct risks | Use fewer or more stances as warranted. Never pad or truncate to three. |
 | Several equally suitable cheap models, then only one | Prefer variety when possible. Always use a fresh subagent per stance, even with one model. |
+| A mechanical edit or a simple check, such as a rename or a grep for leftovers | Use the lowest available model. Never the Lead's tier or higher for authoring or review. |
+| A cheaper author fails twice for lack of capability | Step up one tier, never to the Lead's tier. Record why. |
+| A stance brief for a reviewer below the Lead's tier | The Lead lists the probes: inputs, states and the observable failure. The question covers anything else. |
+| A small, low-risk deletion in a project that already requires an independent review | Run one stance or none. Size alone does not set the count; a small change to a security boundary still gets full stances. |
+| The author rewrites a spec and its old cases disappear | The author returns where each removed case's behavior is covered now or why it no longer exists. The Lead checks it against the diff; a live behavior left untested is a defect. |
+| A review or CI finding needs a one-line fix | The Lead approves the fix and an implementation subagent makes it. The Lead does not edit. |
+| Briefs name a scratch folder and the work is delivered | Remove that folder at closure. No scratch left in system temp or the checkout. |
 | Stance 2 of 3 finds a blocker | Finish stance 3 on the same target, then repair both stances' findings in one batch before any re-run. |
 | A wording-only repair follows a clean gate-integrity stance | Record `untouched` for gate integrity and keep its result. Re-run only the stance that found the defect, scoped to the repair diff and its fix. |
 | Five stances. Stance 1 is clean, stance 5 finds a docs-only blocker, and the repair edits only docs | Record `untouched` for stances 1 to 4 and keep their results. Re-run only stance 5, scoped to the docs diff and the fix. |

@@ -97,6 +97,15 @@ for name in sorted(expected):
                     assert rule in preamble, rule
                 assert 'publication or recording order before repairs' not in payload, name
                 assert 'repeat independent review' not in ' '.join(payload.split()), 'lead restarts review on every range change'
+                flat = ' '.join(payload.split())
+                for rule in ('Never use your own tier or higher for authoring or review',
+                             'Step up one tier only after a failure caused by capability',
+                             'an implementation subagent makes it',
+                             "check the author's account of every removed case",
+                             'for each removed or rewritten test case',
+                             'Remove the scratch folders'):
+                    assert rule in flat, rule
+                assert 'model exactly one tier below your verified runtime' not in flat, 'authors pinned one tier below the Lead'
                 assert "run the cycle's scoped re-runs for its diff, not a fresh full cycle" in preamble, 'post-publication repair path'
                 steps = re.findall(r'^## (\d+)\. (.+)$', payload, re.M)
                 phases = 'Understand Design Implement Inspect Review Validate Deliver'.split()
@@ -129,7 +138,9 @@ for rule in ('start with three', 'strictly sequentially', 'fresh independent',
              'A repair round is one batched repair', 'after three rounds',
              'a decision with options and a recommendation',
              'Before reading any reviewer report', 'observable failure',
-             'whether the check observes', 'Reproduce blockers'):
+             'whether the check observes', 'Reproduce blockers',
+             'Scale stances with size and risk', 'needs one, or none where the project',
+             'below your own tier', 'the probes you chose', 'Name one scratch folder'):
     for name in ('lead', 'revolver'):
         assert rule.lower() in ' '.join(review_cycle(name).split()).lower(), (name, rule)
 # Guard against the restart loop: a repair must not reset every stance.
