@@ -97,6 +97,7 @@ for name in sorted(expected):
                     assert rule in preamble, rule
                 assert 'publication or recording order before repairs' not in payload, name
                 assert 'repeat independent review' not in ' '.join(payload.split()), 'lead restarts review on every range change'
+                assert "run the cycle's scoped re-runs for its diff, not a fresh full cycle" in preamble, 'post-publication repair path'
                 steps = re.findall(r'^## (\d+)\. (.+)$', payload, re.M)
                 phases = 'Understand Design Implement Inspect Review Validate Deliver'.split()
                 assert steps == [(str(i), phase) for i, phase in enumerate(phases, 1)], steps
@@ -120,8 +121,12 @@ cycle = review_cycle('lead')
 assert cycle == review_cycle('revolver'), 'review rules diverged'
 for rule in ('start with three', 'strictly sequentially', 'fresh independent',
              'cheapest adequate', 'every stance once before repeating any',
-             'record a reassessment of the diff', 'keep the clean result',
-             'never block completion', 'three repair rounds',
+             'concrete breakage can decide', 'once as a sweep, not as a stance',
+             'pre-existing', 'Without evidence for another class, a finding is blocking',
+             '`touched: <path or property>` or `untouched`', 'Scope the re-run to the repair diff',
+             'keep the clean result of every untouched stance', 'neither class blocks completion',
+             'A repair round is one batched repair', 'after three rounds',
+             'a decision with options and a recommendation',
              'Before reading any reviewer report', 'observable failure',
              'whether the check observes', 'Reproduce blockers'):
     assert rule.lower() in ' '.join(cycle.split()).lower(), rule

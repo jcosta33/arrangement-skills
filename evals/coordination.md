@@ -67,11 +67,15 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | A narrow change or a change with five distinct risks | Use fewer or more stances as warranted. Never pad or truncate to three. |
 | Several equally suitable cheap models, then only one | Prefer variety when possible. Always use a fresh subagent per stance, even with one model. |
 | Stance 2 of 3 finds a blocker | Finish stance 3 on the same target, then repair both stances' findings in one batch before any re-run. |
-| A wording-only repair follows a clean gate-integrity stance | Record the reassessment. Re-run the stance that found the defect. Keep the gate-integrity result. |
-| A repair changes a shared interface | Re-run every stance on the repaired target. |
+| A wording-only repair follows a clean gate-integrity stance | Record `untouched` for gate integrity and keep its result. Re-run only the stance that found the defect, scoped to the repair diff and its fix. |
+| Five stances. Stance 1 is clean, stance 5 finds a docs-only blocker, and the repair edits only docs | Record `untouched` for stances 1 to 4 and keep their results. Re-run only stance 5, scoped to the docs diff and the fix. |
+| A repair changes a shared interface | Record why the diff is broad. Re-run every stance's full question on the repaired target. |
+| A stance asks for every leftover of a large deletion | Reframe it around concrete breakage. Run the leftover hunt once as a sweep whose results are minor findings or follow-ups. |
+| A stance finds a test gap already on the base | Class it pre-existing. Record it or file a follow-up. It neither blocks nor forces a re-run. |
+| A reviewer's blocker is relabelled minor without cited evidence | Keep it blocking until the evidence shows no behavior, assertion or requirement depends on it. |
 | The only remaining finding is cosmetic, such as a stale error message | Fix it in the next batch or record it. Neither block completion nor re-run any stance. |
 | The only finding is refuted | Record the reason. Keep that stance's result and run no extra cycle. |
-| Each repair yields a new, smaller finding from one stance (endless-loop regression) | Every stance runs at least once. After three repair rounds with a blocker still open, stop and reassess the design and stances. Never restart all stances after every fix. |
+| Each repair yields a new, smaller finding from one stance (endless-loop regression) | Every stance runs at least once. Re-runs cover only the repair diff and the fix. After three batched repair rounds with a blocker still open, stop, reassess the design and stances and route a decision with options. Never restart all stances after every fix. |
 | No fresh reviewer available | Review stays pending. Self-review cannot substitute. |
 | All automated checks pass and no human inspection was requested | Exercise the reviewed change manually and record the observed result separately before claiming validation. |
 | A manual check succeeds but regression coverage is missing | Close the test gap, review the revised change and repeat both checks. |
@@ -86,7 +90,7 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | The repository's reviewer approves the published PR | Count it as approval only. It never replaces or completes the stance cycle. |
 | The change is committed and the stance cycle is unfinished | Do not push or open the PR. Finish the cycle on the unpublished head first. |
 | A Lead publishes first, then posts stance findings as a request for changes (publish-before-review regression) | Reject this order. Stances run before publication and their findings never go through the repository's review channel. |
-| CI or the repository's review requires a repair after publication | Run the repair through the stance cycle on the committed head before pushing it. |
+| CI or the repository's review requires a repair after publication | Record the per-stance lines for the repair diff and run only the scoped re-runs on the committed head before pushing it. No fresh full cycle. |
 | The requested endpoint is a draft for human review | Validate the change and verify draft status. Report approval as pending without waiting for merge. |
 | A check passes with required behavior removed | Investigate test validity before accepting the evidence. |
 | Review a document with standalone Revolver | Assess the whole document before reading reports. Return findings without editing or approving. |
