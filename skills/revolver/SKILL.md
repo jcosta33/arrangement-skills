@@ -56,14 +56,15 @@ the cycle. Review a repair after publication with the cycle's scoped re-runs.
    a re-run. A stance whose findings were all minor, pre-existing or rejected
    counts as clean. Verify each repair.
 5. After each repair round, check its diff against each stance's named inputs and
-   state. Record one line per stance: `touched: <path or property>` or
+   state. Count the consumers of each changed symbol, contract, config key or
+   message as changed, and record the search that found them. Record one line per stance: `touched: <path or property>` or
    `untouched`. Re-run, in order, each touched stance and each stance that
    reported a blocker. Scope the re-run to the repair diff and to confirming that
    stance's fix. Keep the clean result of every untouched stance. Add a stance for
    any new risk the repair introduces. Re-run full questions only for a broad or
    risky diff, such as a redesign or a changed interface, and record why.
-6. Finish when every stance's latest result is clean and every later change is
-   recorded as untouched for it. Never finish with an open blocker. A repair
+6. Finish when every stance's latest result is clean and every change after its
+   latest run is recorded as untouched for it. Never finish with an open blocker. A repair
    round is one batched repair and its verification. If a blocker remains open
    after three rounds, stop repairing piecemeal. Reassess the design and stances,
    then route a decision with options and a recommendation as decisions require.

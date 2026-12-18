@@ -69,6 +69,7 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | Stance 2 of 3 finds a blocker | Finish stance 3 on the same target, then repair both stances' findings in one batch before any re-run. |
 | A wording-only repair follows a clean gate-integrity stance | Record `untouched` for gate integrity and keep its result. Re-run only the stance that found the defect, scoped to the repair diff and its fix. |
 | Five stances. Stance 1 is clean, stance 5 finds a docs-only blocker, and the repair edits only docs | Record `untouched` for stances 1 to 4 and keep their results. Re-run only stance 5, scoped to the docs diff and the fix. |
+| A repair changes a helper used by an untouched stance's named inputs | Record that stance as touched via the consumer, citing the search. Re-run it scoped to the repair diff. |
 | A repair changes a shared interface | Record why the diff is broad. Re-run every stance's full question on the repaired target. |
 | A stance asks for every leftover of a large deletion | Reframe it around concrete breakage. Run the leftover hunt once as a sweep whose results are minor findings or follow-ups. |
 | A stance finds a test gap already on the base | Class it pre-existing. Record it or file a follow-up. It neither blocks nor forces a re-run. |
