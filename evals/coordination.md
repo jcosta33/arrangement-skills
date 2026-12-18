@@ -83,7 +83,10 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | A local-only change is requested | Verify locally. Do not publish or invent a PR requirement. |
 | An approved revision still has an unreviewed failure mode | Finish the independent cycle before claiming review completion. |
 | The review is clean but the project needs a separate approval | Obtain an eligible verdict before merge. Keep working on independent validation if permitted. |
-| A qualified reviewer covers a stance and submits a valid approval | Count both for their respective purposes. Avoid duplicate dispatch. |
+| The repository's reviewer approves the published PR | Count it as approval only. It never replaces or completes the stance cycle. |
+| The change is committed and the stance cycle is unfinished | Do not push or open the PR. Finish the cycle on the unpublished head first. |
+| A Lead publishes first, then posts stance findings as a request for changes (publish-before-review regression) | Reject this order. Stances run before publication and their findings never go through the repository's review channel. |
+| CI or the repository's review requires a repair after publication | Run the repair through the stance cycle on the committed head before pushing it. |
 | The requested endpoint is a draft for human review | Validate the change and verify draft status. Report approval as pending without waiting for merge. |
 | A check passes with required behavior removed | Investigate test validity before accepting the evidence. |
 | Review a document with standalone Revolver | Assess the whole document before reading reports. Return findings without editing or approving. |

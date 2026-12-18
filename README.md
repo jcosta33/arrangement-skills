@@ -40,12 +40,15 @@ decision to you through a picker.
    questions. For muting, check per-user isolation, alert delivery and keyboard access.
    Use one fresh reviewer at a time and run every question once before repeating
    any. Repair confirmed findings together, then recheck only the questions the
-   repair could affect. Adjust the count to the change.
+   repair could affect. Adjust the count to the change. This happens on the
+   committed head before anything is published.
 3. **Verify the behavior.** Run automated checks and exercise the change manually.
    Mute one thread, then reply from another account. Confirm that the reply
    stays visible and alerts still arrive for other threads.
-4. **Deliver as agreed.** The endpoint might be a verified local change, a draft PR
-   or a merge. The project decides which approvals count. Completing the review
+4. **Deliver as agreed.** Publish only after the stance review is finished. The
+   repository's own review and CI follow and never replace it. Stance findings are
+   never posted as that review. The endpoint might be a verified local change, a
+   draft PR or a merge. The project decides which approvals count. Completing the review
    cycle alone grants no permission to merge.
 
 <details>

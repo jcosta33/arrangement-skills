@@ -85,6 +85,17 @@ for name in sorted(expected):
                 assert 'verify it resumed' in ' '.join(payload.split()), name
             if name == 'lead':
                 assert '\n# Lead\n' in payload, name
+                # Stance review precedes publication and is read before step 1.
+                preamble = ' '.join(payload.split('## 1. Understand', 1)[0].split())
+                order = ['Implement and inspect', 'Run the stance cycle on the committed, unpublished head',
+                         'Publish, such as by pushing or opening the PR, only once that cycle is finished',
+                         "Then follow the repository's own review, CI and delivery"]
+                assert all(step in preamble for step in order), 'review-before-publish order'
+                assert [preamble.index(step) for step in order] == sorted(preamble.index(step) for step in order)
+                for rule in ("Never post stance findings through the repository's review channel",
+                             "never replaces or completes the stance cycle"):
+                    assert rule in preamble, rule
+                assert 'publication or recording order before repairs' not in payload, name
                 steps = re.findall(r'^## (\d+)\. (.+)$', payload, re.M)
                 phases = 'Understand Design Implement Inspect Review Validate Deliver'.split()
                 assert steps == [(str(i), phase) for i, phase in enumerate(phases, 1)], steps

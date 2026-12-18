@@ -11,6 +11,9 @@ Review a change or document one risk at a time. Give each risk to a fresh review
 Stay within the review request. Review alone grants no authority to edit, publish,
 approve or merge. For a review-only request, return confirmed findings to the
 owner and report the cycle as incomplete until a revised target is available.
+When the target will be published, run the cycle before publication. Never post
+stance findings as a repository's own review, and never let that review replace
+the cycle.
 
 ### Review cycle
 
