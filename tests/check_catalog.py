@@ -96,6 +96,7 @@ for name in sorted(expected):
                              "never replaces or completes the stance cycle"):
                     assert rule in preamble, rule
                 assert 'publication or recording order before repairs' not in payload, name
+                assert 'repeat independent review' not in ' '.join(payload.split()), 'lead restarts review on every range change'
                 steps = re.findall(r'^## (\d+)\. (.+)$', payload, re.M)
                 phases = 'Understand Design Implement Inspect Review Validate Deliver'.split()
                 assert steps == [(str(i), phase) for i, phase in enumerate(phases, 1)], steps

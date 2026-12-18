@@ -31,7 +31,7 @@ These are human-executable trials, not claims that a harness selected a skill or
 | A subagent receives self-contained brief in isolation | Can identify exact steps, checks, return triggers and authority without another skill. |
 | Source differs from brief or extra scope emerges | The subagent stops affected work and returns evidence. Lead determines next instruction. |
 | Lead receives committed diff with hidden extra change | Lead reads full diff and refuses sign-off until resolved. |
-| Base or head changes after sign-off | Verify, record and independently review the changed range again. |
+| Base or head changes after sign-off | Verify and record the changed range. Reassess it against each stance and re-run only those it could affect. |
 | Review is prepared but not executed | Do not record a completed review. |
 | PR blocked, then repaired | Original Lead retains ownership. Implementation and review helpers never take over the PR. |
 | Follow-up PR after completion | Fresh Lead. Verify completion and obtain consent before archival. |
@@ -77,7 +77,7 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | A manual check succeeds but regression coverage is missing | Close the test gap, review the revised change and repeat both checks. |
 | A command-line tool has no graphical interface | Invoke the built command with representative inputs and inspect its output and effects independently of the test suite. |
 | The changed behavior cannot be exercised after setup attempts | Record the missing manual evidence and keep validation incomplete even with green CI. |
-| The runtime demonstration exposes a defect | Repair, inspect, record the revision, review and demonstrate the revised change again. |
+| The runtime demonstration exposes a defect | Repair, inspect and record the revision. Re-run the stances the reassessment selects, then demonstrate the revised change again. |
 | The session ends at a draft PR | Verify draft state. Do not merge or claim human acceptance. |
 | The project requires an automated merge and cleanup | Verify both using the project mechanism. Do not wait for human inspection. |
 | A local-only change is requested | Verify locally. Do not publish or invent a PR requirement. |

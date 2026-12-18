@@ -156,7 +156,8 @@ required authorization before directing a revert. Recheck the repaired diff.
 Explicitly accept or reject the full diff. Record the exact range and decisive
 evidence. Sign off before dispatch only when you accept the change.
 Use the project’s revision identifiers and evidence format. When the reviewed
-range changes, inspect and verify it again and repeat independent review. Check
+range changes, inspect and verify the new diff. Then re-run only the stances the
+review cycle's reassessment selects, not the whole cycle. Check
 approval validity separately through the project's own mechanism.
 
 ## 5. Review
