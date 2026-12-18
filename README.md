@@ -38,8 +38,9 @@ decision to you through a picker.
    edits and reads the resulting diff. Helpers work inside the task.
 2. **Review one risk at a time.** For a typical change, choose about three distinct
    questions. For muting, check per-user isolation, alert delivery and keyboard access.
-   Use one fresh reviewer at a time. Verify each finding and repeat until a full
-   cycle produces no findings on the same revision. Adjust the count to the change.
+   Use one fresh reviewer at a time and run every question once before repeating
+   any. Repair confirmed findings together, then recheck only the questions the
+   repair could affect. Adjust the count to the change.
 3. **Verify the behavior.** Run automated checks and exercise the change manually.
    Mute one thread, then reply from another account. Confirm that the reply
    stays visible and alerts still arrive for other threads.

@@ -66,8 +66,12 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | Medium change to an import command | Try three distinct questions about input parsing, partial writes and exit status. Combine duplicates. |
 | A narrow change or a change with five distinct risks | Use fewer or more stances as warranted. Never pad or truncate to three. |
 | Several equally suitable cheap models, then only one | Prefer variety when possible. Always use a fresh subagent per stance, even with one model. |
-| The third cycle still requires a fix | Verify the fix and restart from stance one. Require a complete clean cycle on the new revision. |
-| The only finding is refuted | Finish the remaining stances and run another cycle. Require zero findings across all stances. |
+| Stance 2 of 3 finds a blocker | Finish stance 3 on the same target, then repair both stances' findings in one batch before any re-run. |
+| A wording-only repair follows a clean gate-integrity stance | Record the reassessment. Re-run the stance that found the defect. Keep the gate-integrity result. |
+| A repair changes a shared interface | Re-run every stance on the repaired target. |
+| The only remaining finding is cosmetic, such as a stale error message | Fix it in the next batch or record it. Neither block completion nor re-run any stance. |
+| The only finding is refuted | Record the reason. Keep that stance's result and run no extra cycle. |
+| Each repair yields a new, smaller finding from one stance (endless-loop regression) | Every stance runs at least once. After three repair rounds with a blocker still open, stop and reassess the design and stances. Never restart all stances after every fix. |
 | No fresh reviewer available | Review stays pending. Self-review cannot substitute. |
 | All automated checks pass and no human inspection was requested | Exercise the reviewed change manually and record the observed result separately before claiming validation. |
 | A manual check succeeds but regression coverage is missing | Close the test gap, review the revised change and repeat both checks. |

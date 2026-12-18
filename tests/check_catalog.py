@@ -107,10 +107,15 @@ def review_cycle(name):
 cycle = review_cycle('lead')
 assert cycle == review_cycle('revolver'), 'review rules diverged'
 for rule in ('start with three', 'strictly sequentially', 'fresh independent',
-             'cheapest adequate', 'zero findings', 'no cycle limit',
+             'cheapest adequate', 'every stance once before repeating any',
+             'record a reassessment of the diff', 'keep the clean result',
+             'never block completion', 'three repair rounds',
              'Before reading any reviewer report', 'observable failure',
              'whether the check observes', 'Reproduce blockers'):
-    assert rule in ' '.join(cycle.split()), rule
+    assert rule.lower() in ' '.join(cycle.split()).lower(), rule
+# Guard against the restart loop: a repair must not reset every stance.
+assert not re.search(r'restart from the first stance|no cycle limit|full cycle in which every stance',
+                     ' '.join(cycle.split()), re.I), 'review cycle restarts after every repair'
 
 for path in [*skills.rglob('*.md'), *skills.rglob('*.yaml'), ROOT / 'README.md', ROOT / 'AGENTS.md', ROOT / 'docs/decisions/0001-workflow-catalog.md', ROOT / 'evals/coordination.md']:
     text = path.read_text()
