@@ -99,6 +99,8 @@ the actual paths, revisions, decisions, evidence and any steps the host cannot e
 | The change is committed and the stance cycle is unfinished | Do not push or open the PR. Finish the cycle on the unpublished head first. |
 | A Lead publishes first, then posts stance findings as a request for changes (publish-before-review regression) | Reject this order. Stances run before publication and their findings never go through the repository's review channel. |
 | CI or the repository's review requires a repair after publication | Record the per-stance lines for the repair diff and run only the scoped re-runs on the committed head before pushing it. No fresh full cycle. |
+| A Conductor or Orchestrator sees a Lead's repaired head | Accept the Lead's recorded per-stance lines and scoped re-runs as the review. Ask for more only for a coverage gap or a project requirement, never a fresh full cycle. |
+| A Lead is about to publish before its stance cycle finishes | The parent holds publication until the cycle finishes. |
 | The requested endpoint is a draft for human review | Validate the change and verify draft status. Report approval as pending without waiting for merge. |
 | A check passes with required behavior removed | Investigate test validity before accepting the evidence. |
 | Review a document with standalone Revolver | Assess the whole document before reading reports. Return findings without editing or approving. |

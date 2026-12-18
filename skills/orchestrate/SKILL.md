@@ -217,8 +217,9 @@ Verify the revisions, reviews and checks those rules require. Green
 individual PRs alone cannot prove the combined behavior.
 
 Check review completion and required approvals separately for each assignment.
-Reuse current evidence. Request another review only for a changed target, a
-coverage gap or a project requirement. Keep combined behavior checks distinct.
+A Lead finishes its stance cycle before publishing. For a changed target, its
+recorded per-stance reassessment and scoped re-runs are the review. Request more
+only for a coverage gap or a project requirement. Keep combined behavior checks distinct.
 
 Record what finished, what remains and who owns it. Report remaining risks and pending cleanup.
 

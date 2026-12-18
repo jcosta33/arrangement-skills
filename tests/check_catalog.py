@@ -82,6 +82,10 @@ for name in sorted(expected):
             assert 'Archive only with explicit consent' in payload, name
             if name in {'conduct', 'orchestrate'}:
                 assert '### Keep work moving' in payload, name
+                flat = ' '.join(payload.split())
+                assert 'finishes its stance cycle before publishing' in flat, name
+                assert 'recorded per-stance reassessment and scoped re-runs are the review' in flat, name
+                assert 'Request another review only for a changed target' not in flat, (name, 'parent forces full re-review')
                 assert 'verify it resumed' in ' '.join(payload.split()), name
             if name == 'lead':
                 assert '\n# Lead\n' in payload, name

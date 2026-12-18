@@ -207,8 +207,9 @@ can be released. Check capacity and reuse it where suitable. Each Lead still tes
 its own change. Coordinate competing epics with the Orchestrator.
 
 Check review completion and required approvals separately for each assignment.
-Reuse current evidence. Request another review only for a changed target, a
-coverage gap or a project requirement. Keep combined behavior checks distinct.
+A Lead finishes its stance cycle before publishing. For a changed target, its
+recorded per-stance reassessment and scoped re-runs are the review. Request more
+only for a coverage gap or a project requirement. Keep combined behavior checks distinct.
 
 Verify each outcome against the project’s and session’s delivery instructions.
 Check the final revision and any required reviews and checks. When human inspection
