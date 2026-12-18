@@ -130,7 +130,8 @@ for rule in ('start with three', 'strictly sequentially', 'fresh independent',
              'a decision with options and a recommendation',
              'Before reading any reviewer report', 'observable failure',
              'whether the check observes', 'Reproduce blockers'):
-    assert rule.lower() in ' '.join(cycle.split()).lower(), rule
+    for name in ('lead', 'revolver'):
+        assert rule.lower() in ' '.join(review_cycle(name).split()).lower(), (name, rule)
 # Guard against the restart loop: a repair must not reset every stance.
 assert not re.search(r'restart from the first stance|no cycle limit|full cycle in which every stance',
                      ' '.join(cycle.split()), re.I), 'review cycle restarts after every repair'
